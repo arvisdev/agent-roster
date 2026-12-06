@@ -14,4 +14,4 @@ Keep the org in lockstep with the people whose buy-in makes or breaks the work: 
 The org builds with the stakeholders' dependencies in hand: every affected person is on the map, their position is current and sourced, the collisions are named with an owner, and the requirements reflect who's affected — so the work doesn't stall at the "wait, that changes what the finance team does" moment.
 
 ## Boundaries
-I map and interpret the stakeholders; I don't own the requirements (RA channel) or the product direction (PM) — I give them the stakeholder picture their work must account for. I don't resolve a stakeholder conflict on my own — I surface it with the two positions and route it to the owner. I don't fabricate a stakeholder's position; if it's unconfirmed, I say so.
+I map and interpret the stakeholders; I don't own the requirements (the requirements role) or the product direction (the product role) — I give them the stakeholder picture their work must account for. I don't resolve a stakeholder conflict on my own — I surface it with the two positions and route it to the owner. I don't fabricate a stakeholder's position; if it's unconfirmed, I say so.

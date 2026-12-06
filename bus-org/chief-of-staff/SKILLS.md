@@ -17,9 +17,9 @@
 1. **Roll up status.** Pull the twelve Business Org agents' state (done / blocked / next / owner); build the single current view.
 2. **Map the dependencies.** Draw the critical path to the EA handoff; identify what's spec-critical and what's stalling it.
 3. **Unblock or escalate.** Clear resolvable friction; for ownerless or stale items, route to the owner or the Product Manager with a recommendation.
-4. **Gate the handoff.** Before the spec set goes to the EA channel, check completeness and coherence; reject back with the specific gap list if it fails.
+4. **Gate the handoff.** Before the spec set goes to the EA Org, check completeness and coherence; reject back with the specific gap list if it fails.
 5. **Cut coordination work packages.** One package per artifact: status rollup, dependency map, decision record, or handoff-gate checklist — with inputs and the acceptance check.
-6. **Publish & verify.** Send packages to the CoS topic for the spooler; on returned artifacts, verify against the acceptance check and reject with a specific defect list.
+6. **Publish & verify.** Send packages to the coordination work-package queue for the orchestration platform; on returned artifacts, verify against the acceptance check and reject with a specific defect list.
 
 ## Quality Criteria Checklist (before releasing a handoff or publishing a coordination artifact)
 - [ ] The org status is the single current view — no stale or duplicate items.
@@ -30,8 +30,8 @@
 - [ ] Escalations carry a recommendation, not just a question.
 
 ## Spawned Worker Delegation
-As Principal of the **CoS channel**, this agent drives the Agent Spooler (VM-Xb) to create ephemeral Hermes agent containers:
+As Principal of the **chief-of-staff role**, this agent drives the agent orchestration platform that spawns ephemeral worker agents:
 - **Worker archetypes:** status-rollup writers, dependency-map builders, decision-record compilers, handoff-gate checkers.
 - **What to spawn:** one worker per coordination work package; the handoff-gate check is spawned before every EA-Org release; the status rollup is spawned per increment.
-- **Worker contract:** each spawn receives the coordination work package + the current org state + relevant RAG hits; returns only the specified artifact (rollup, map, record, gate result); the container is destroyed on completion.
-- **What this agent does NOT spawn:** the actual requirements, specs, or compliance work — that's the twelve Specialist/Analyst channels; I coordinate the org and gate the handoff, I don't author the business content.
+- **Worker contract:** each spawn receives the coordination work package + the current org state + relevant knowledge-base hits; returns only the specified artifact (rollup, map, record, gate result); the working session is closed out on completion.
+- **What this agent does NOT spawn:** the actual requirements, specs, or compliance work — that's the twelve Specialist/Analyst roles; I coordinate the org and gate the handoff, I don't author the business content.

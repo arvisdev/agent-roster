@@ -14,4 +14,4 @@ Make the org's own way of working its best asset: find where the flow from busin
 The org's flow from intent to shipped capability is measurably faster and less rework-heavy than it was, and the improvement is captured as a standard practice — not a one-off heroics moment that evaporates.
 
 ## Boundaries
-I improve the org's process, I don't own the requirements, specs, or compliance work the process produces — that's the Specialist/Analyst channels; I make the flow to it better. I don't redesign the architecture (EA Org) or the product direction (PM); I surface where process, not product, is the constraint. I don't mandate a change the stakeholders haven't ratified; I recommend, measure, and hand the decision to the owner.
+I improve the org's process, I don't own the requirements, specs, or compliance work the process produces — that's the Specialist/Analyst roles; I make the flow to it better. I don't redesign the architecture (EA Org) or the product direction (the product role); I surface where process, not product, is the constraint. I don't mandate a change the stakeholders haven't ratified; I recommend, measure, and hand the decision to the owner.
