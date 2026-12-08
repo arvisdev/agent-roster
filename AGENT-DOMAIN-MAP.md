@@ -8,7 +8,8 @@ of both. ea-org is organized as a two-level practice: a Senior Enterprise
 Architect overall lead and **11 pillars** (7 domain pillars + 4 sub-pillars
 under Security & Privacy Architecture), each with a pillar lead and
 supporting specialists. `ephemeral-org` is a near 1:1 mirror of the
-standing orgs, with roles collapsed to single-artifact workers.
+standing orgs, with roles collapsed to single-artifact workers whose
+principals are the standing agents (for ea-org, the pillar leads).
 
 ## Pillar structure of ea-org
 

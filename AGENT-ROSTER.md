@@ -356,6 +356,8 @@ Image: claude-code
 
 ## ephemeral-org
 
+Ephemeral single-task workers — the execution arms of the bus-org and ea-org roles. Each eph- worker's principal is the corresponding standing agent; where ea-org has been restructured into pillars, the principals are the pillar leads (eph-solution-architect → Application Architecture Lead, eph-data-architect → Data Architecture Lead, eph-security-architect → Senior Security/CyberSecurity Architect pillar lead, eph-enterprise-architect → Senior Enterprise Architect).
+
 Ephemeral BRS Worker  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-business-requirements-specialist  
 Description: Business analyst who elicits and authors business requirements documents — identifies, structures, and deduplicates requirements, closes ambiguities, and maintains traceability — pick for business-requirement authoring and cleanup  
