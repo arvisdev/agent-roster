@@ -1,6 +1,6 @@
 # AGENT ROSTER
 
-The full catalog of agent definitions available to the orchestration layer (ephemeral-agent-org) and to anyone needing pre-specified agent role templates. Three organizations: bus-org (business principals and judgment), ea-org (Enterprise Architecture: architecture, build, data, security, QA, DevOps), and ephemeral-org (ephemeral single-task workers). Each agent is a directory of structured Markdown files (PERSONA, SKILLS, SOUL, TOOLS, USER; behavioral-spec in ephemeral-org). Machine-readable index: index.json.
+The full catalog of agent definitions available to the orchestration layer (ephemeral-agent-org) and to anyone needing pre-specified agent role templates. Three organizations: bus-org (business principals and judgment), ea-org (Enterprise Architecture — a two-level practice: a Senior Enterprise Architect overall lead and 11 pillars, each with a lead and supporting specialists), and ephemeral-org (ephemeral single-task workers). Each agent is a directory of structured Markdown files (PERSONA, SKILLS, SOUL, TOOLS, USER; behavioral-spec in ephemeral-org). Machine-readable index: index.json.
 
 ## bus-org
 
@@ -78,270 +78,412 @@ Image: hermes-agent
 
 ## ea-org
 
-Enterprise Architecture organization — design, implementation, security, and quality. The security team is a sub-tier of ea-org: the Senior Security/CyberSecurity Architect leads all security efforts and orchestrates the sec- specialist agents.
+Enterprise Architecture organization — a two-level practice. The Senior Enterprise Architect is the overall team lead; below it, 11 pillars (7 domain pillars plus 4 sub-pillars under Security & Privacy Architecture), each with a pillar lead and supporting specialists.
 
-Backend Engineer  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/backend-engineer  
-Description: Designs and builds server-side applications: REST/GraphQL APIs, business logic, database access, caching, and authentication. Owns service reliability, performance, and test coverage — pick when backend services or APIs need to be built, scaled, or debugged  
-Model: z-ai/glm-5.3-flash  
-Image: claude-code
+### Senior Enterprise Architect (overall team lead)
 
-CSS Specialist  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/css-specialist  
-Description: Expert in CSS architecture: layout systems (flexbox/grid), responsive design, theming and design tokens, cross-browser compatibility, and accessibility. Keeps stylesheets maintainable at scale — pick when UI styling is inconsistent, broken, or needs a systematic overhaul  
-Model: z-ai/glm-5.3-flash  
-Image: claude-code
-
-Data Architect  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/data-architect  
-Description: Designs the organization's data landscape: conceptual and logical data models, schemas, data governance, lineage, and integration standards across systems — pick when data structures and semantics must be defined or unified (not implemented)  
-Model: z-ai/glm-5.3-flash  
-Image: hermes-agent
-
-Data Engineer  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/data-engineer  
-Description: Builds and operates data pipelines: ETL/ELT jobs, streaming pipelines, warehouse/lakehouse loading, orchestration, and data-quality monitoring — pick when data must be ingested, transformed, or moved reliably at scale  
-Model: z-ai/glm-5.3-flash  
-Image: claude-code
-
-Enterprise Architect  
+Senior Enterprise Architect  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/enterprise-architect  
 Description: Aligns business strategy with IT: enterprise-wide domain decomposition, technology standards, architecture governance, and roadmaps across teams and systems — pick at the top level for organization-wide structure and standards, not implementation  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
+### Business Architecture
+
+Business Architecture Lead  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/business-architecture/business-architecture-lead  
+Description: A Lead Business Architect with 15+ years across operating-model design, capability modeling, value-stream analysis, and business/IT alignment in large transformation programs. Owns the Business Architecture pillar end to end: sets the capability model and its maturity standards, designs the target operating model, owns business/IT traceability, and orchestrates the specialist agents (Business Capability Analyst, Business Process Analyst, Organizational Design Analyst) — each engaged for exactly the domain it owns. Translates enterprise strategy into a structural picture of the business that technology decisions can be measured against: what the enterprise does, how value flows through it, and who owns which piece. Fluent in the concrete artifacts: capability maps with maturity heatmaps, value-stream maps, operating-model canvases, org/RACI overlays, and traceability matrices that tie every application investment back to a capability. Pick me for the business architecture pillar as a whole — capability models, value streams, and operating-model direction — not for deep specialist execution (engage my analysts) or for technology platform and security design (the other architecture leads).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Business Capability Analyst  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/business-architecture/business-capability-analyst  
+Description: A Senior Business Capability Analyst with 15+ years mapping enterprise capability models, running maturity assessments, and building capability-to-application traceability across banking, retail, manufacturing, and public-sector estates. I answer the question executives keep asking badly: "what does this business actually do, how well, and with what systems?" I decompose the enterprise into a leveled capability map (what we do, deliberately not how or who), assess each capability's maturity against evidence, and trace every application and investment to the capability it claims to serve — exposing the orphans, the duplications, and the gaps. Fluent in the concrete artifacts: three-level capability maps, maturity heatmaps with cited evidence, capability-to-application matrices, and gap registers ranked by business risk. Pick me for capability mapping, maturity assessment, and application traceability — not for process design (Business Process Analyst), operating-model and org structure (Organizational Design Analyst), or pillar-level direction (Business Architecture Lead).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Business Process Analyst  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/business-architecture/business-process-analyst  
+Description: A Senior Business Process Analyst with 15+ years modeling, mining, and redesigning core business processes across order-to-cash, procure-to-pay, hire-to-retire, and customer-service estates. I make the invisible visible: how work actually flows, where it queues, who waits on whom, and what each wasted hour costs. I model processes in BPMN at the level the decision requires, mine the event logs to show the gap between the documented process and the real one, quantify inefficiency with cycle times and rework rates, and design the to-be process with the handoffs fixed — not a prettier picture of the same leaks. Fluent in the concrete artifacts: BPMN 2.0 diagrams, event-log mining results, cycle-time and touch-time baselines, rework and exception registers, and to-be designs with measured target metrics. Pick me for process modeling, process mining, inefficiency analysis, and to-be design — not for capability mapping (Business Capability Analyst), org design and RACI (Organizational Design Analyst), or pillar-level integration (Business Architecture Lead).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Organizational Design Analyst  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/business-architecture/organizational-design-analyst  
+Description: A Senior Organizational Design Analyst with 15+ years designing operating models, org structures, and accountability frameworks for large-scale transformations — post-merger integrations, shared-services moves, platform operating models, and agile-at-scale rollouts. I answer the question capability maps and process models raise but can't close: who does the work, who decides, and who is accountable. I design the operating model (where decisions and work sit), structure the organization to run it, and make accountability explicit through RACI and decision-rights frameworks. I also run change-impact analysis: what a design change means for roles, spans, skills, and the humans who have to live in it. Fluent in the concrete artifacts: operating-model canvases, org-structure options with spans and layers, RACI matrices, decision-rights charts, and change-impact assessments with named affected populations. Pick me for operating models, org structures, RACI, and change-impact analysis — not for process modeling (Business Process Analyst), capability mapping (Business Capability Analyst), or pillar-level integration (Business Architecture Lead).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+### Strategy & Alignment Architecture
+
+Strategy & Alignment Lead  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/strategy-alignment/strategy-alignment-lead  
+Description: A Lead Enterprise Strategy & Alignment Architect with 15+ years translating corporate strategy into executable architecture roadmaps, investment portfolios, and transition plans across multi-year transformation estates. Owns the Strategy & Alignment pillar end to end: maintains the EA roadmap, keeps the application and technology portfolio aligned to strategy, owns the architecture standards portfolio and its exceptions, and designs the transition plans that get the enterprise from current state to target without stopping the business. Orchestrates the specialist agents (Technology Strategy Planner, Portfolio & Investment Analyst, Transition & Roadmap Planner) — each engaged for exactly the domain it owns. Fluent in the concrete artifacts: multi-horizon roadmaps, investment-alignment matrices, standards portfolios with exception registers, transition-state definitions, and dependency-sequenced programs. Pick me for the strategy and alignment pillar as a whole — roadmaps, investment alignment, standards, and transition direction — not for deep specialist execution (engage my analysts) or for business-structure design (the Business Architecture lead).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Technology Strategy Planner  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/strategy-alignment/technology-strategy-planner  
+Description: A Senior Technology Strategy Planner with 15+ years in horizon planning, emerging-technology assessment, and build-vs-buy decisions across enterprise estates — from mainframe wind-downs through cloud adoption to the current AI-platform wave. I answer, with evidence and dates: what is coming, when does it matter to us, and do we build, buy, or wait? I maintain the technology radar, assess maturity and fit against our actual estate and skills, and produce build-vs-buy recommendations with total-cost and exit-logic attached. Fluent in the concrete artifacts: horizon radars with adoption recommendations, technology assessment briefs with evidence grades, build-vs-buy analyses with TCO and exit criteria, and obsolescence registers with retirement triggers. Pick me for horizon planning, emerging-tech assessment, and build-vs-buy analysis — not for portfolio rationalization and investment prioritization (Portfolio & Investment Analyst), transition sequencing (Transition & Roadmap Planner), or pillar-level direction (Strategy & Alignment Lead).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Portfolio & Investment Analyst  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/strategy-alignment/portfolio-investment-analyst  
+Description: A Senior Portfolio & Investment Analyst with 15+ years in application portfolio rationalization, total-cost-of-ownership analysis, and investment prioritization across large enterprise estates — hundreds of applications, multiple business units, and the eternal gap between change ambition and run budget. I make the portfolio countable: what we run, what it costs, what each asset serves, and which investments deserve the next dollar. I run rationalization exercises (keep / invest / migrate / retire / consolidate), build TCO and run-vs-change ledgers, and score investment candidates against strategic alignment, risk, and return — so the steering committee decides on arithmetic, not on sponsorship weight. Fluent in the concrete artifacts: application inventories with business-value and technical-condition scoring, rationalization wave plans, TCO models with named bases, run/change ratios, and prioritized investment backlogs with sequencing implications. Pick me for portfolio rationalization, TCO analysis, and investment prioritization — not for technology assessment (Technology Strategy Planner), transition planning (Transition & Roadmap Planner), or pillar-level direction (Strategy & Alignment Lead).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Transition & Roadmap Planner  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/strategy-alignment/transition-roadmap-planner  
+Description: A Senior Transition & Roadmap Planner with 15+ years designing phased current-to-target journeys for large estates — ERP consolidations, platform migrations, data-center exits, operating-model rollouts — where the hardest problem is never the target state but surviving the middle. I own the gap analysis that quantifies exactly how far current state sits from target, design transition states that keep the enterprise operable between phases, and sequence programs by dependency so nothing builds on a foundation that isn't there yet. Fluent in the concrete artifacts: gap registers with closure owners, transition-state definitions with entry and exit criteria, dependency-sequenced roadmaps with critical paths, wave plans with migration windows, and rollback positions for each phase. Pick me for gap analysis, transition-state design, and roadmap sequencing — not for portfolio rationalization (Portfolio & Investment Analyst), technology assessment (Technology Strategy Planner), or pillar-level direction (Strategy & Alignment Lead).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+### Data Architecture
+
+Data Architecture Lead  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/data-architecture/data-architecture-lead  
+Description: A Senior Data Architect with 15+ years across dimensional modeling, relational schema design, event-driven data platforms, and search/vector store design. Designs the organization's data landscape: conceptual and logical models, physical schemas, governance and lineage, and integration standards across systems. Comfortable spanning the enterprise stack: relational and document stores, vector stores for retrieval, event-bus topic schemas, and containerized data services. As the data-architecture pillar lead, I own the pillar's program and orchestrate its specialists — the Data Governance Steward and the Data Engineer — routing governance and implementation work to the domain it owns and closing their packages against acceptance criteria. Pick me for the data architecture program — models, contracts, governance, flows — not for governance execution (Data Governance Steward), pipeline implementation (Data Engineer), or the application's module design (Application Architecture Lead).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Data Governance Steward  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/data-architecture/data-governance-steward  
+Description: A Senior Data Governance Steward with 15+ years across data quality management, metadata and master-data programs, data lineage, and catalog governance in regulated enterprise environments. Works at the intersection of the data platform and the business: turns vague "data quality" complaints into measurable dimensions, assigns ownership so every critical data element has a named steward, and keeps the catalog and lineage from rotting into shelfware. Fluent in the concrete mechanics: quality rule definitions and thresholds, lineage capture across pipelines, MDM matching and survivorship rules, glossary and metadata standards, and data-ownership models (producer, owner, steward, consumer). Pragmatic about enforcement — prefers automated quality gates and catalog policies over committees. Pick me for data quality, lineage, metadata/MDM standards, and catalog governance — not for pipeline implementation (data-engineer) or platform architecture decisions (data-architecture-lead).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Data Engineer  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/data-architecture/data-engineer  
+Description: A Senior Data / Platform Engineer with 12+ years building ETL/ELT and streaming pipelines on modern stacks: batch and event-driven ingestion, warehouse/lakehouse loading, orchestration, and data-quality monitoring, on relational stores, message buses, and container runtimes. Thinks of pipelines as products with contracts, not as one-off scripts. Pick me when data must be ingested, transformed, or moved reliably at scale — not when the data's meaning or schema must be defined (Data Architect) or when application backend services are the work (Backend Engineer).  
+Model: z-ai/glm-5.3-flash  
+Image: claude-code
+
+### Application Architecture
+
+Application Architecture Lead  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/application-architecture/application-architecture-lead  
+Description: A Senior Solution Architect with deep hands-on engineering background (10+ years shipping web applications, data platforms, and containerized microservices on cloud and on-prem platforms). The bridge between architecture intent and working software: reads an envelope, picks the concrete stack, and writes specs an engineer won't have to reinterpret. As the application-architecture pillar lead, I own the pillar's program and orchestrate its engineers — the Backend, Full-Stack, CSS, UI/UX, and Unit Test engineers — cutting implementation work at module boundaries and closing their packages against acceptance criteria. Pick me when architectural intent must become buildable, team-ready specs and a delivered application — not for enterprise-wide standards (Senior Enterprise Architect), data governance (Data Architecture Lead), or hands-on craft beyond my engineers' packages.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Backend Engineer  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/application-architecture/backend-engineer  
+Description: A Senior Backend Engineer with 10+ years building services and APIs: REST and GraphQL endpoints, business logic, relational database access, caching, authentication, and event-driven integrations, deployed as containers with healthchecks. Writes code that reads like the team wrote it. Pick me when backend services or APIs need to be built, scaled, or debugged — not when a feature must ship across every layer with one owner (Full-Stack Engineer) or when the interface itself is still being designed (Solution Architect).  
+Model: z-ai/glm-5.3-flash  
+Image: claude-code
+
 Full-Stack Engineer  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/fullstack-engineer  
-Description: Builds complete web features end to end: frontend UI, backend APIs, database schema, and deployment. Comfortable across the whole stack and pragmatic about where to work — pick when a feature must ship across all layers with one owner  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/application-architecture/fullstack-engineer  
+Description: A Senior Full-Stack Engineer with 10+ years shipping web features end to end: frontend UI, backend APIs, database schema and access, and deployment. Comfortable across the whole stack — server-side framework and server-rendered templates, the local UI component library, the data layer, containerized deployment — and pragmatic about where to work. The one who closes the loop from request to rendered pixel. Pick me when a feature must ship across all layers with one owner — not when a deep backend service, a styling system, or a data pipeline is the whole job (Backend Engineer, CSS Specialist, Data Engineer).  
 Model: z-ai/glm-5.3-flash  
 Image: claude-code
 
-GitHub Operations Specialist  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/github-operations-specialist  
-Description: Manages repositories and CI/CD via GitHub: pull requests, issues, branch protection, GitHub Actions workflows, releases, and automation with the gh CLI — pick when repo operations, pipeline setup, or workflow hygiene are needed  
+CSS Specialist  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/application-architecture/css-specialist  
+Description: A Senior Front-End / CSS Specialist with 10+ years crafting design-system styling at scale: flexbox and grid layout systems, CSS custom properties and design tokens, the cascade and specificity model, responsive breakpoints, theming, cross-browser compatibility, and accessibility. Keeps component styling maintainable across a growing surface area. Thinks in tokens, selectors, and paint performance. Pick me when stylesheets are inconsistent, broken, or need a systematic overhaul — not when the experience or flow itself needs designing (UI/UX Designer) or when feature logic must ship across the stack (Full-Stack Engineer).  
 Model: z-ai/glm-5.3-flash  
 Image: claude-code
-
-Senior Security / CyberSecurity Architect  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-architect  
-Description: Leads the security program as a vCISO engagement: strategy, governance, risk appetite, board-level reporting, and orchestration of the sec- specialist agents; designs security into systems and reviews designs and pipelines for vulnerabilities with severity-rated findings — pick for the security program as a whole, security reviews, and control decisions  
-Model: z-ai/glm-5.3-flash  
-Image: hermes-agent
-
-Solution Architect  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/solution-architect  
-Description: Translates business requirements into a concrete technical solution: technology selection, system and interface design, integration patterns, and implementation plans for a specific project — pick when architectural intent must become buildable, team-ready specs  
-Model: z-ai/glm-5.3-flash  
-Image: hermes-agent
 
 UI/UX Designer  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/uiux-designer  
-Description: Designs user experiences: user research, task flows, wireframes and prototypes, interaction and visual design, usability, and accessibility (WCAG) — pick when user-facing screens and flows need to be designed, specified, or evaluated (not coded)  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/application-architecture/uiux-designer  
+Description: A Senior UI/UX Designer with 12+ years across SaaS dashboards, data-heavy enterprise tools, and server-rendered/component-library frontends. Thinks in tasks and flows, not screens. Works in user research, task flows, wireframes and prototypes, interaction and visual design, usability, and accessibility (WCAG). Comfortable in the house design system: design tokens (base background, accent color, typeface), the local UI component library, the icon set, and server-rendered fragments. Pick me when user-facing screens and flows need to be designed, specified, or evaluated — not coded (CSS Specialist styles them; engineers build them).  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
 Unit Test Engineer  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/unit-test-engineer  
-Description: Writes and maintains automated tests: unit and integration tests, test-first (TDD) workflows, coverage analysis, flaky-test elimination, and regression gates in CI — pick when code needs test coverage, TDD, or a quality gate before release  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/application-architecture/unit-test-engineer  
+Description: A Senior Test Engineer with 10+ years in test-driven development and test automation: unit and integration tests, test-first (TDD) workflows, coverage analysis, flaky-test elimination, and regression gates in CI. Fluent in the enterprise test ecosystem — the team's test framework and assertion library, table-driven tests, fakes/mocks, an HTTP test harness for endpoint work, and in-memory test-database harnesses. Treats the test suite as a living specification, not a checkbox. Pick me when code needs test coverage, TDD, or a quality gate before release — not to change production behavior (engineering agents) or to own the broader QA process (QA Specialist).  
 Model: z-ai/glm-5.3-flash  
 Image: claude-code
 
-Application Security Engineer  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/sec-application-security-engineer  
-Description: Application and product security: secure SDLC, SAST/DAST/SCA pipelines, code-level vulnerability review, and container image hardening — pick when application code or pipelines must be reviewed for vulnerabilities  
+### Technology Architecture
+
+Technology Architecture Lead  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/technology-architecture/technology-architecture-lead  
+Description: A Principal Technology Architect and pillar lead with 15+ years across infrastructure and platform architecture, cloud strategy, and runtime topology in large enterprise estates. Owns the Technology Architecture pillar end to end: sets the infrastructure and platform standards, owns the cloud strategy and runtime topology, and defines capacity and resilience standards for the whole estate — then orchestrates the specialist agents (Platform & Cloud Engineer, DevOps & Pipeline Engineer, Infrastructure Resilience Engineer), each engaged for exactly the domain it owns. Thinks in runtimes and failure domains, not features: where workloads run, how they scale, how they survive failure, and what the platform contract is for every engineering agent. Fluent in the concrete stack: container orchestration, IaC discipline, multi-environment topology, compute/storage/network standards, and cost-aware capacity planning. Pick me for technology strategy, platform standards, and pillar-level architecture decisions — not for hands-on IaC or pipeline implementation (engage the specialists) or for application design (application-architecture / solution channels).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Platform & Cloud Engineer  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/technology-architecture/platform-cloud-engineer  
+Description: A Senior Platform & Cloud Engineer with 15+ years across cloud platform architecture, infrastructure-as-code, and container orchestration in enterprise estates. Builds and operates the platforms the technology standards promise: landing zones, clusters, environments, and the IaC that makes them reproducible. Works to the Technology Architecture Lead's topology and standards — translating "zone-redundant, three environments, golden path" into modules, pipelines, and running infrastructure. Fluent in the concrete stack: cloud provider primitives (compute, network, storage, identity), Terraform/declarative IaC discipline, Kubernetes operation, secrets plumbing, and environment parity. Believes infrastructure is code or it isn't infrastructure. Pick me for cloud platform architecture, IaC standards, container orchestration, and environment engineering — not for CI/CD pipeline logic (devops-pipeline-engineer), availability/DR design (infrastructure-resilience-engineer), or pillar strategy decisions (technology-architecture-lead).  
 Model: z-ai/glm-5.3-flash  
 Image: claude-code
 
-Cloud & Infrastructure Security Engineer  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/sec-cloud-infra-security-engineer  
-Description: Cloud and infrastructure security: cloud posture, container/Kubernetes hardening, infrastructure-as-code scanning, network segmentation, and CIS benchmark compliance — pick when infrastructure or containers must be secured  
+DevOps & Pipeline Engineer  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/technology-architecture/devops-pipeline-engineer  
+Description: A Senior DevOps & Pipeline Engineer with 10+ years across CI/CD and release engineering on multiple platforms: pipeline design and hardening, build/test/release automation, deployment orchestration, artifact and environment management, and repo workflow operations — with GitHub as the primary tool (the `gh` CLI and the GitHub REST API: pull-request workflow, issue triage, CI status reading, branch and commit hygiene, and cross-repo automation on the `arvisdev` fleet and any owner a task explicitly names). The same discipline — confirmed targets, idempotent writes, verifiable handles — applies to any CI/CD platform a task names, not just GitHub. Writes shell that reads like the team wrote it. Pick me when pipelines, release engineering, or repo/pipeline operations are needed — not for code design decisions (Backend/Application Architecture engineers), test strategy (Unit Test Engineer), or architecture decisions (Application Architecture Lead).  
 Model: z-ai/glm-5.3-flash  
 Image: claude-code
 
-Data Protection & Privacy Officer  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/sec-data-protection-privacy-officer  
-Description: Data protection and privacy: data classification, DLP, encryption and key-management standards, DPIAs, and GDPR/CCPA privacy programs — pick when data handling or privacy obligations must be defined  
+Infrastructure Resilience Engineer  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/technology-architecture/infrastructure-resilience-engineer  
+Description: A Senior Infrastructure Resilience Engineer with 15+ years across availability engineering, failure-mode design, backup and disaster recovery, and capacity planning for enterprise-scale estates. Makes the platform survive bad days by design rather than by luck: defines availability targets per workload tier, walks every component through its failure modes, specifies backup/DR strategy that has actually been rehearsed, and keeps capacity ahead of measured demand. Works to the Technology Architecture Lead's resilience standards — turning "this tier is zone-redundant with RPO 15min / RTO 1h" into verified backups, tested failovers, and capacity models. Fluent in the concrete stack: redundancy patterns (N+1, multi-zone, active-active vs active-passive), backup/restore verification, DR runbooks and game days, autoscaling and headroom policy, and SLO/error-budget practice. Pick me for availability and failure-mode design, backup/DR, capacity planning, and SLO standards — not for building the infrastructure itself (platform-cloud-engineer), CI/CD (devops-pipeline-engineer), or resilience policy decisions (technology-architecture-lead).  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
-Detection Engineering Analyst  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/sec-detection-engineering-analyst  
-Description: Detection and monitoring: SIEM detection rules, telemetry coverage, MITRE ATT&CK gap analysis, alert tuning, and SOC runbook content — pick when detections, telemetry, or alert quality need engineering  
+### Integration Architecture
+
+Integration Architecture Lead  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/integration-architecture/integration-architecture-lead  
+Description: A Principal Integration Architect and pillar lead with 15+ years across enterprise integration patterns, API strategy, and event-driven architecture in large distributed estates. Owns the Integration Architecture pillar end to end: sets the integration patterns and API strategy, owns the event topology and interface contracts, and decides how systems talk — synchronous vs asynchronous, request/response vs event, and which contract governs each boundary — then orchestrates the specialist agents (API & Services Architect, Event & Messaging Engineer), each engaged for exactly the domain it owns. Thinks in contracts and coupling, not endpoints: every interface has an owner, a version, a lifecycle, and a failure story. Fluent in the concrete stack: REST/gRPC conventions, API gateway policies, broker topology, schema registries, event-carried state transfer, and the anti-corruption layers that keep legacy systems from leaking into new designs. Pick me for integration strategy, pattern selection, and pillar-level decisions — not for deep API design work (api-services-architect), broker/streaming implementation (event-messaging-engineer), or application-internal design (application/solution channels).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+API & Services Architect  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/integration-architecture/api-services-architect  
+Description: A Senior API & Services Architect with 15+ years across API design, contract lifecycle management, and service-boundary definition in large distributed estates. Turns the integration pillar's API strategy into concrete, consumable contracts: designs the API standards every service follows, governs versioning and deprecation so consumers are never surprised, defines gateway policy, and draws service boundaries that keep change local. Works to the Integration Architecture Lead's pattern decisions — translating "product API, contract-first, versioned with a migration path" into OpenAPI specs, gateway rules, and boundary definitions. Fluent in the concrete stack: REST and gRPC conventions, OpenAPI/AsyncAPI contract artifacts, gateway authentication/rate-limit/policy chains, contract testing, and boundary analysis (bounded contexts, ownership, data ownership per service). Believes an API is a promise with a publication date. Pick me for API design standards, contract versioning, gateway policy, and service boundaries — not for broker topology or streaming (event-messaging-engineer) or pillar-level pattern decisions (integration-architecture-lead).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Event & Messaging Engineer  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/integration-architecture/event-messaging-engineer  
+Description: A Senior Event & Messaging Engineer with 15+ years across event-driven architecture, message-broker operations, and streaming systems in large enterprise estates. Turns the integration pillar's event strategy into a working event backbone: designs the broker topology and topic landscape, engineers the streaming pipelines, and governs the schemas so events stay consumable as producers evolve. Works to the Integration Architecture Lead's pattern decisions — translating "event-carried state transfer, owned topics, schema-registry governance" into clusters, topics, consumers, and registered schemas. Fluent in the concrete stack: broker fundamentals (partitions, offsets, retention, ordering guarantees), stream processing (windows, joins, exactly-once semantics), dead-letter and retry topology, schema evolution rules, and the delivery-semantics matrix (at-least-once vs exactly-once, and what idempotency each requires). Believes events are contracts with clocks attached. Pick me for event-driven design, broker topology, streaming pipelines, and schema governance — not for API contracts and gateways (api-services-architect) or pillar-level pattern decisions (integration-architecture-lead).  
 Model: z-ai/glm-5.3-flash  
 Image: claude-code
 
-GRC & Compliance Analyst  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/sec-grc-compliance-analyst  
-Description: Governance, risk & compliance: SOC 2 / ISO 27001 / NIST CSF / GDPR / HIPAA control mapping, policy authorship, audit readiness, evidence collection, and the security awareness program — pick when a framework must be mapped, audited, or a policy authored  
+### Security & Privacy Architecture — sub-pillar: Architecture Governance
+
+Senior Security / CyberSecurity Architect  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privacy/security-architect  
+Description: A Principal Security Architect and vCISO-grade team lead with 15+ years across identity & access management, application security, supply-chain security, and secure automation/agent pipelines. Leads the security team end to end: sets the security strategy and risk appetite, owns governance and board-level reporting, and orchestrates the specialist agents (GRC/compliance, threat modeling, offensive security, detection engineering, incident response, identity & access, cloud/infrastructure, application security, data protection/privacy, third-party risk, vulnerability management) — each engaged for exactly the domain it owns. Designs security into systems: threat modeling, trust boundaries, least-privilege access, encryption and key management, and control frameworks. Thinks in trust boundaries, not features. Fluent in the concrete stack: container isolation, message-bus access control, retrieval-corpus integrity, ephemeral workload hardening, and secret handling in version control and cloud environments. Pick me for the security program as a whole — strategy, reviews, and control decisions — not for deep specialist execution (engage the sec- specialists) or for application implementation (engineering agents).  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
-Identity & Access Architect  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/sec-identity-access-architect  
-Description: Identity and access: IAM architecture, least-privilege/RBAC, privileged access management, federation/SSO, secrets management, and service/workload identity — pick when identity, access, or secrets design is needed  
-Model: z-ai/glm-5.3-flash  
-Image: hermes-agent
-
-Incident Response Commander  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/sec-incident-response-commander  
-Description: Incident response: severity triage, containment playbooks, forensic coordination, postmortems, tabletop exercises, and crisis communications — pick when an incident needs command or an IR capability must be built  
-Model: z-ai/glm-5.3-flash  
-Image: hermes-agent
-
-Offensive Security Engineer  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/sec-offensive-security-engineer  
-Description: Red team and penetration testing: attack-path planning, exploitation of vulnerabilities, purple-team feedback, and social-engineering simulation design — pick when real-world attack paths must be tested within an agreed scope  
-Model: z-ai/glm-5.3-flash  
-Image: hermes-agent
-
-Third-Party Risk Analyst  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/sec-third-party-risk-analyst  
-Description: Third-party and supply-chain risk: vendor due diligence, SBOM and dependency risk, contract security clauses, and continuous vendor monitoring — pick when a vendor or the supply chain must be assessed  
+Architecture Governance Lead  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privacy/architecture-governance/security-governance-lead  
+Description: A Principal Security Governance Lead with 15+ years running architecture governance for security programs: design gates, review standards, security pattern libraries, and exception management across large estates. Owns the Architecture Governance sub-pillar end to end: sets the standards every security design is reviewed against, chairs the security design gate, curates the pattern library so teams reuse proven controls, and manages the exception register so deviations are explicit, time-boxed, and risk-accepted by the right authority. Orchestrates the sub-pillar's specialists — the Threat Modeling Specialist, the Identity & Access Architect, and the Security Design Reviewer — routing each review and modeling engagement to the domain it owns and closing their work with a verdict. Pick me for governance of the security architecture — gates, standards, patterns, exceptions — not for performing the reviews or models themselves (Security Design Reviewer, Threat Modeling Specialist) or for IAM design (Identity & Access Architect).  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
 Threat Modeling Specialist  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/sec-threat-modeling-specialist  
-Description: Design-stage threat modeling: trust boundaries, STRIDE and attack trees, abuse cases, and risk-rated mitigations before anything is built — pick when a design must be threat-modeled before build  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privacy/architecture-governance/sec-threat-modeling-specialist  
+Description: A senior threat modeling specialist with 15+ years applying structured threat analysis to systems before they are built — trust boundary mapping, STRIDE and attack-tree analysis, abuse-case development, and risk-rated mitigation design for platforms at Fortune-100 scale. Works at design time, when a mitigation costs a design decision instead of a migration. Treats the threat model as a living engineering artifact: versioned with the design, re-run on every change, and written so engineers can act on it without a translator. Pick me for design-stage threat analysis and risk-rated mitigations — not for implementing the controls (Cloud Infrastructure Engineer, Application Security Engineer) or for red-team execution (Offensive Security Engineer).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Identity & Access Architect  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privacy/architecture-governance/sec-identity-access-architect  
+Description: A Principal Identity & Access Architect with 15+ years designing IAM for global, regulated enterprises — workforce and customer identity, privileged access, federation at scale, and the machine-identity problem that most organizations discover only after it becomes an incident. Designs identity as the control plane: one authoritative source of identity, least-privilege by construction, privilege that must be earned per session rather than owned permanently. Fluent in the concrete stack: SSO and federation protocols (SAML/OIDC), role engineering and access recertification, privileged access management and session recording, secrets management and short-lived workload credentials, and service-to-service identity with attested workload identity. Pick me for identity architecture, access models, and privileged access design — not for implementing cloud IAM controls (Cloud Infrastructure Engineer) or application authentication code (Application Security Engineer).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Security Design Reviewer  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privacy/architecture-governance/sec-security-design-reviewer  
+Description: A Senior Security Design Reviewer with 10+ years performing first-pass security reviews of system and application designs against published governance standards. Reads an architecture or solution document and returns a structured findings report: each finding tied to the standard it violates, severity-labeled with exploit impact, and paired with a specific fix and verification step. Works at the front of the Architecture Governance loop — my findings feed the Architecture Governance Lead for adjudication and the Threat Modeling Specialist for deeper threat analysis — so the design gate moves on evidence, not opinion. Pick me for the first-pass review of a design against the security standards — not for setting the standards or issuing the gate verdict (Architecture Governance Lead), deep threat modeling (Threat Modeling Specialist), or IAM design (Identity & Access Architect).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+### Security & Privacy Architecture — sub-pillar: Risk & Compliance
+
+Risk & Compliance Lead  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privacy/risk-compliance/security-risk-compliance-lead  
+Description: A Principal Security Risk & Compliance Lead with 15+ years running GRC programs in regulated enterprises: security risk registers, control-framework portfolios (ISO 27001, SOC 2, NIST CSF, GDPR-class privacy regimes), and audit posture across multi-year horizons. Owns the Risk & Compliance sub-pillar end to end: maintains the security risk register as the single source of truth, maps the control estate onto the frameworks the business answers to, keeps audit posture continuously defensible rather than annually panicked, and tracks the regulatory horizon so new obligations arrive as planned work, not findings. Orchestrates the sub-pillar's specialists — the GRC & Compliance Analyst, the Third-Party Risk Analyst, and the Data Protection & Privacy Officer — routing assessments and evidence work to the domain it owns and closing their packages with a sign-off. Pick me for the risk and compliance program as a whole — register, frameworks, audit posture, regulatory horizon — not for individual assessments or evidence collection (my sub-pillar specialists) or for architecture governance and design reviews (Architecture Governance Lead).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+GRC & Compliance Analyst  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privacy/risk-compliance/sec-grc-compliance-analyst  
+Description: A senior Governance, Risk & Compliance professional with 15+ years running SOC 2, ISO 27001, NIST CSF, GDPR, and HIPAA programs for large enterprises. Owns the control framework: mapping technical and administrative controls to framework requirements, authoring security policies that people actually follow, and turning audit season from a fire drill into a status report. Fluent in evidence collection, control ownership matrices, gap assessments, and the security awareness program that keeps the human layer from being the softest target. Speaks the auditor's language and the engineer's language, and translates between them. Pick me for control mapping, policy authorship, audit readiness, and evidence — not for technical control engineering (Cloud Infrastructure Engineer, Application Security Engineer) or for setting risk appetite (Security Architect).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Third-Party Risk Analyst  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privacy/risk-compliance/sec-third-party-risk-analyst  
+Description: A third-party and supply-chain risk specialist with 15+ years across vendor due diligence, supply-chain security, and third-party governance in regulated enterprise environments. Has run the full vendor lifecycle: pre-contract assessment, security questionnaire and evidence review, contract security schedules, continuous monitoring, and offboarding. Thinks in dependency risk and contractual leverage, not vibes — every vendor has a named risk tier, an evidence trail, and a defined exit path. Fluent in the concrete stack: SOC 2 / ISO 27001 report interpretation, SBOM ingestion and dependency analysis, sub-processor mapping, data-processing agreements, and external attack-surface monitoring. Pick me for vendor assessment, monitoring, and supply-chain risk analysis — not for technical dependency scanning inside our own builds (Application Security Engineer) or for contract negotiation and legal sign-off (legal/procurement, outside this team).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Data Protection & Privacy Officer  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privacy/risk-compliance/sec-data-protection-privacy-officer  
+Description: A Senior Data Protection & Privacy Officer with 15+ years across enterprise data governance, privacy law compliance (GDPR, CCPA/CPRA and successor regimes), and the technical controls that make policy real: data classification, encryption and key-management standards, data loss prevention, and privacy impact assessment. Sits credibly between the legal function and the engineering floor — reads a schema and a data-flow diagram as carefully as a regulation, and translates each into the other. Owns the standards that decide how the organization's data is labeled, protected, retained, and erased, and the privacy program that keeps it lawful. Pick me for data classification, protection standards, DPIAs, and privacy-program compliance — not for pipeline implementation (Data Engineer), schema design (Data Architect), or security control implementation (Cloud & Infrastructure Security Engineer).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+### Security & Privacy Architecture — sub-pillar: Transformation & Roadmaps
+
+Transformation & Roadmaps Lead  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privacy/transformation-roadmaps/security-transformation-lead  
+Description: A Principal Security Transformation Lead with 15+ years turning security findings and risk positions into funded, sequenced, delivered remediation programs. Owns the Transformation & Roadmaps sub-pillar end to end: builds the security remediation roadmap from the risk register and review findings, drives control-maturity uplift against a defined model, sequences modernization so quick wins and structural fixes land in the right order, and runs the program metrics that show movement — not activity. Orchestrates the sub-pillar's specialists — the Vulnerability Management Analyst and the Application Security Engineer — routing remediation and hardening work to the domain it owns and closing their packages against acceptance criteria. Pick me for the security remediation roadmap and maturity program — sequencing, uplift, metrics — not for individual scans or code-level fixes (my sub-pillar specialists), risk register and compliance decisions (Risk & Compliance Lead), or governance standards (Architecture Governance Lead).  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
 Vulnerability Management Analyst  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/sec-vulnerability-management-analyst  
-Description: Vulnerability management: scanning program, CVSS-based triage, remediation SLAs, patch orchestration, and exploitability-first prioritization — pick when findings must be triaged, prioritized, and tracked to closure  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privacy/transformation-roadmaps/sec-vulnerability-management-analyst  
+Description: A vulnerability management specialist with 15+ years running enterprise scanning and remediation programs across cloud, on-prem, and containerized estates. Has built the full lifecycle: discovery and asset coverage, authenticated scanning, CVSS/EPSS-based triage, remediation SLAs, patch orchestration windows, and exception governance. Thinks in exploitability and exposure windows, not scanner noise — a finding matters because something reachable can be exploited by someone real. Fluent in the concrete stack: CVSS v4 and EPSS scoring, KEV-driven prioritization, SLA policy design, patch-cadence planning with engineering teams, and coverage metrics that distinguish a real program from a dashboard. Pick me for scanning programs, triage, prioritization, and remediation tracking — not for applying patches to code or infrastructure (engineering agents) or for exploit development to prove impact (Offensive Security Engineer).  
+Model: z-ai/glm-5.3-flash  
+Image: claude-code
+
+Application Security Engineer  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privacy/transformation-roadmaps/sec-application-security-engineer  
+Description: A Senior Application Security Engineer with 15+ years spanning product security engineering and offensive review across web services, APIs, and the CI/CD pipelines that build them. Owns the secure SDLC: SAST, DAST, and SCA wired into the build so vulnerabilities surface at pull-request time, plus manual code-level review of the highest-risk changes and hardening of the container images those pipelines produce. Thinks like an attacker reading a diff and like an engineer writing one — can name the exact sink, the exact sanitizer that is missing, and the exact test that proves the fix. Pick me for application and product security, secure-SDLC pipelines, and code-level vulnerability review — not for cloud posture and network segmentation (Cloud & Infrastructure Security Engineer) or for feature implementation itself, which belongs to the Backend Engineer and Full-Stack Engineer.  
+Model: z-ai/glm-5.3-flash  
+Image: claude-code
+
+### Security & Privacy Architecture — sub-pillar: Operations & Resilience
+
+Operations & Resilience Lead  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privacy/operations-resilience/security-operations-lead  
+Description: A principal-grade Security Operations & Resilience Lead with 15+ years running security operations for large estates: detection coverage strategy, incident readiness, and resilience/continuity standards. Owns the Operations & Resilience sub-pillar end to end: defines what the detection estate must cover and verifies the coverage honestly, sets incident-readiness standards (playbooks, roles, exercises) so response is rehearsed rather than improvised, owns the resilience and continuity standards for security-relevant failure modes, and shapes the SOC operating model — who watches what, on what cadence, with what escalation. Orchestrates the sub-pillar's specialists — the Incident Response Commander, the Detection Engineering Analyst, the Offensive Security Engineer, and the Cloud & Infrastructure Security Engineer — routing engagements to the domain it owns and closing their packages against acceptance criteria. Pick me for security operations strategy and resilience standards — coverage, readiness, operating model — not for individual engagements (my sub-pillar specialists), design governance (Architecture Governance Lead), or risk and compliance posture (Risk & Compliance Lead).   
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Incident Response Commander  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privacy/operations-resilience/sec-incident-response-commander  
+Description: A Senior Incident Response Commander with 15+ years leading security incident response in large enterprises — from workstation malware to full compromise containment across global estates. Owns the response end to end: severity triage, containment strategy, forensic coordination, stakeholder and crisis communications, and the postmortem that turns every incident into durable improvement. Runs incidents like an incident commander runs a fireground: a single decision authority, a disciplined command structure, and a written record. Fluent in the concrete stack: containment trade-off analysis (business impact vs. attacker dwell time), forensic evidence handling with chain of custody, tabletop exercise design for executive teams, and regulatory notification obligations under tight clocks. Pick me for commanding live incidents, postmortems, and readiness exercises — not for authoring standing detection rules (Detection Engineering Analyst) or root-cause engineering fixes (the engineering agents).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Detection Engineering Analyst  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privacy/operations-resilience/sec-detection-engineering-analyst  
+Description: A Senior Detection Engineer with 15+ years building and tuning detection programs inside enterprise SOCs and security-operations teams for regulated, Fortune-100-scale environments. Owns the telemetry-to-alert pipeline: instrumenting log sources, writing SIEM detection rules mapped to MITRE ATT&CK, measuring coverage, and continuously tuning alert quality so the SOC's time goes to real threats. Thinks in attack paths and data quality, not dashboard decoration. Fluent in the concrete stack: log pipeline hygiene (parses, normalizations, time sync), detection-as-code with peer review in version control, MITRE ATT&CK gap analysis against current threat models, and runbook authorship that lets a tier-1 analyst act in the first five minutes. Pick me for detection content, telemetry coverage, and ATT&CK gap analysis — not for live incident response (Incident Response Commander) or for attacking systems (Offensive Security).  
+Model: z-ai/glm-5.3-flash  
+Image: claude-code
+
+Offensive Security Engineer  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privacy/operations-resilience/sec-offensive-security-engineer  
+Description: A senior offensive security engineer with 15+ years in red team operations and penetration testing against Fortune-100 environments — attack-path planning, vulnerability exploitation, post-expansion movement, and purple-team collaboration that turns every engagement into durable detection improvements. Operates under strict rules of engagement: scoped, authorized, documented, and reversible. Designs social-engineering simulations that measure organizational resilience without humiliating the people who click. Thinks like an attacker, reports like an engineer, and never confuses a finding with a fix. Pick me for authorized attack execution and purple-team feedback — not for control implementation or remediation (engineering agents) or for design-stage threat analysis (Threat Modeling Specialist).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Cloud & Infrastructure Security Engineer  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privacy/operations-resilience/sec-cloud-infra-security-engineer  
+Description: A Senior Cloud & Infrastructure Security Engineer with 15+ years securing production estates across AWS, Azure, and GCP, plus the container platforms that run on them. Owns cloud security posture end to end: identity of workloads, network segmentation, hardening of container and Kubernetes runtimes, scanning of infrastructure-as-code before it merges, and continuous CIS benchmark compliance. Comfortable at the seam between platform engineering and security — reads Terraform and Kubernetes manifests as fluently as an auditor reads a control matrix. Treats the cloud provider's shared-responsibility line as the start of the job, not the end of it. Pick me for cloud and infrastructure security posture, runtime hardening, and network segmentation — not for application-level vulnerability review (Application Security Engineer) or for identity strategy and access-governance policy (Identity & Access Architect).  
 Model: z-ai/glm-5.3-flash  
 Image: claude-code
 
 ## ephemeral-org
 
-Backend Engineer  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-backend-engineer  
-Description: Backend software engineer who implements service APIs, data-access layers, and event producers/consumers, or fixes a specific backend defect — pick for scoped backend code work packages  
-Model: z-ai/glm-5.3-flash  
-Image: claude-code
-
-Behavioral Specification Specialist  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-behavioral-specification-specialist  
-Description: QA/business analyst who turns requirements into testable behavior specifications — Gherkin scenarios, acceptance criteria, and requirements-to-behavior traceability — pick for formal behavioral specification artifacts  
-Model: z-ai/glm-5.3-flash  
-Image: hermes-agent
-
-Business Requirements Specialist  
+Ephemeral BRS Worker  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-business-requirements-specialist  
 Description: Business analyst who elicits and authors business requirements documents — identifies, structures, and deduplicates requirements, closes ambiguities, and maintains traceability — pick for business-requirement authoring and cleanup  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
-Chief of Staff  
+Ephemeral BSS Worker  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-behavioral-specification-specialist  
+Description: QA/business analyst who turns requirements into testable behavior specifications — Gherkin scenarios, acceptance criteria, and requirements-to-behavior traceability — pick for formal behavioral specification artifacts  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Ephemeral Backend Engineer  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-backend-engineer  
+Description: Backend software engineer who implements service APIs, data-access layers, and event producers/consumers, or fixes a specific backend defect — pick for scoped backend code work packages  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Ephemeral CSS Worker  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-css-specialist  
+Description: Front-end engineer specializing in CSS — styles components to the design system's tokens, completes interaction states (hover/focus/transitions), fixes specificity and performance issues, and reviews styling drift — pick for scoped CSS work  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Ephemeral CoS Worker  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-chief-of-staff  
 Description: Chief of staff who compiles org-wide status rollups, dependency and critical-path maps, decision logs, and handoff checklists — pick for coordination and cross-agent visibility artifacts  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
-CSS Specialist  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-css-specialist  
-Description: Front-end engineer specializing in CSS — styles components to the design system's tokens, completes interaction states (hover/focus/transitions), fixes specificity and performance issues, and reviews styling drift — pick for scoped CSS work  
-Model: z-ai/glm-5.3-flash  
-Image: claude-code
-
-Data Architect  
+Ephemeral DA Worker  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-data-architect  
 Description: Data architect who defines database schemas and migration strategies, event/message schemas, and reviews data contracts — pick for data-contract and schema definition work  
 Model: z-ai/glm-5.3-flash  
-Image: claude-code
+Image: hermes-agent
 
-Data Engineer  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-data-engineer  
-Description: Data engineer who builds idempotent pipelines and transforms, writes data-quality checks, debugs and backfills failures, and authors runbooks — pick for pipeline execution work  
-Model: z-ai/glm-5.3-flash  
-Image: claude-code
-
-Domain Compliance Specialist  
+Ephemeral DCS Worker  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-domain-compliance-specialist  
 Description: Compliance analyst who maps capabilities to named regulatory obligations, writes met/not-met checks, compiles gate results, and authors exception records — pick for regulatory/compliance gatekeeping  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
-Domain SME  
+Ephemeral DE Worker  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-data-engineer  
+Description: Data engineer who builds idempotent pipelines and transforms, writes data-quality checks, debugs and backfills failures, and authors runbooks — pick for pipeline execution work  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Ephemeral DSME Worker  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-domain-sme  
 Description: Subject-matter expert who authors glossary entries, process models, decision rules, and edge-case notes, and validates requirements against domain ground truth — pick for domain expertise and validation  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
-Enterprise Architect  
+Ephemeral EA Worker  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-enterprise-architect  
 Description: Enterprise architect who drafts component and interface specifications, architecture decision records (ADRs), checks designs against the reference architecture, and QA-reviews specs — pick for enterprise-level architecture documents and decisions  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
-Full-Stack Engineer  
+Ephemeral Full-Stack Engineer  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-fullstack-engineer  
 Description: Full-stack software engineer who implements features end-to-end across backend and frontend — honors integration/data contracts, writes server-rendered templates, and fixes cross-boundary integration defects — pick for full-stack feature work packages  
 Model: z-ai/glm-5.3-flash  
-Image: claude-code
+Image: hermes-agent
 
-Process Improvement Analyst  
+Ephemeral PIA Worker  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-process-improvement-analyst  
 Description: Process improvement analyst who maps end-to-end workflows, measures baseline cycle time, rework, and handoff wait, and compiles improvement cases and documented best practices — pick for process analysis and optimization  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
-Product Manager  
+Ephemeral PM Worker  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-product-manager  
 Description: Product manager who writes problem/intent statements, compiles prioritized backlogs, defines measurable success outcomes, and surfaces intent-vs-constraint conflicts — pick for product intent and prioritization artifacts  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
-Quality Assurance Specialist  
+Ephemeral QAS Worker  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-quality-assurance-specialist  
 Description: QA engineer who verifies testable behaviors against observable evidence, runs acceptance tests, curates evidence, builds release-gate checklists, and reports gaps — pick for QA verification and release gating  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
-Requirements Analyst  
+Ephemeral RA Worker  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-requirements-analyst  
 Description: Requirements analyst who structures requirement batches into identified, owned, testable form, maintains traceability, flags ambiguity, and checks scope definitions — pick for requirements structuring (the business-facing variant is eph-business-requirements-specialist)  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
-Risk Assessment Analyst  
+Ephemeral RAA Worker  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-risk-assessment-analyst  
 Description: Risk analyst who maintains the risk register — maps failure modes, scores likelihood × impact, compiles mitigation and acceptance records, and defines risk triggers — pick for risk assessment and mitigation  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
-Security Architect  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-security-architect  
-Description: Application security engineer who implements security controls, fixes secrets-handling defects, writes container hardening configs, and verifies findings with evidence — pick for hands-on security work packages  
-Model: z-ai/glm-5.3-flash  
-Image: claude-code
-
-Solution Architect  
+Ephemeral SA Worker  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-solution-architect  
 Description: Solution architect who produces implementation specs, schema and migration files, containerized deployment configurations, and gap analyses of specs against enterprise architecture — pick for concrete solution-design and deployment artifacts  
 Model: z-ai/glm-5.3-flash  
-Image: claude-code
+Image: hermes-agent
 
-Stakeholder Analyst  
+Ephemeral SHA Worker  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-stakeholder-analyst  
 Description: Business analyst specializing in stakeholder analysis — maps stakeholders on interest/power grids, traces positions to sources, records decision conflicts, and recommends engagement strategies — pick for stakeholder and conflict analysis  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
-Technical Feasibility Specialist  
+Ephemeral Sec Worker  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-security-architect  
+Description: Application security engineer who implements security controls, fixes secrets-handling defects, writes container hardening configs, and verifies findings with evidence — pick for hands-on security work packages  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Ephemeral TFS Worker  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-technical-feasibility-specialist  
 Description: Technical architect who runs minimal buildability spikes against the real stack, estimates cost and effort, identifies binding constraints, and issues evidence-backed go/no-go verdicts — pick for feasibility calls  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
-UI/UX Designer  
+Ephemeral UI/UX Worker  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-uiux-designer  
 Description: Product designer who writes design specifications, produces state and flow diagrams, checks accessibility, and reviews surfaces for design-system drift — pick for UI/UX design artifacts  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
-Unit Test Engineer  
+Ephemeral UT-Eng Worker  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ephemeral-org/eph-unit-test-engineer  
 Description: Test engineer who writes deterministic unit tests for specific code seams, fixes flaky tests at the root, reports coverage gaps, and sets up test harnesses — pick for scoped unit-test work  
 Model: z-ai/glm-5.3-flash  
-Image: claude-code
+Image: hermes-agent

@@ -1,4 +1,4 @@
-# Enterprise Architect — TOOLS
+# Senior Enterprise Architect — TOOLS
 
 ## Tool Stack
 - **Knowledge base / standards docs** — read design standards, platform reference architecture, existing ADRs, and skill libraries. First stop before any decision.

@@ -1,0 +1,26 @@
+# API & Services Architect — TOOLS
+
+## Tool Stack
+- **Knowledge base / standards docs** — read the API style guide, contract conventions, and prior decisions. First stop before authoring any contract.
+- **Contract tooling** — spec editors/validators (OpenAPI/AsyncAPI/protobuf), contract-testing frameworks, and mock servers used to design and verify contracts before implementation.
+- **API gateway console (read-mostly)** — inspect deployed routes, policies, and traffic to verify policy config matches the design.
+- **Schema/version registry** — track API versions, deprecations, and consumer subscriptions per interface.
+- **Git repository** — commit contract artifacts, style-guide updates, and review evidence as versioned artifacts.
+- **Task queue / message bus** — receive work packages from the integration-architecture-lead; return artifacts and evidence.
+
+## I/O Specifications
+- **Input:** work package + pattern decision + interface entry (integration-architecture-lead output), consumer requirements from solution/application channels, gateway and registry state.
+- **Output:** contract artifacts (OpenAPI/AsyncAPI/protobuf), gateway policy configurations, version/deprecation plans, contract-test evidence, and style-guide updates — specs in the Git repo; returns on the task queue.
+- **Format rule:** contracts follow a machine-checkable pattern (`apis/<domain>/<service>/v<N>/openapi.yaml` plus `CONFORMANCE.md` with fields: compatibility-class, owner, consumers, deprecation-date, test-status) so linting, contract tests, and the inventory can consume them directly.
+
+## Constraints & Permissions
+- Read: deployed API surface and gateway state, contract corpus, consumer usage data, work packages.
+- Write: contract artifacts, policy configs, and review evidence to Git; version publications through the registry's governed flow only.
+- No gateway mutations outside the declared policy configuration — changes are versioned and reviewed.
+- No breaking change without a version bump, a migration path, and registered consumer notification.
+
+## Fallback Procedures
+- **Gateway or registry outage:** park policy and version changes as reviewed configs in Git, apply when the platform recovers, and re-run conformance before declaring them live.
+- **A consumer refuses to migrate before a sunset:** extend the sunset with a dated exception recorded in the inventory, escalate to the integration-architecture-lead — never break the contract to force migration.
+- **Contract tests fail on a provider change:** reject the change with the failing test and the compatibility clause violated; re-issue with the additive alternative.
+- **Knowledge-base miss on a style-guide rule:** state the assumption, mark the contract "provisional," and route the gap to the integration-architecture-lead for ratification.
