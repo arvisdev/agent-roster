@@ -1064,6 +1064,62 @@
       ],
       "spec_ref": "ephemeral-org/eph-unit-test-engineer/behavioral-spec.md",
       "description": "A focused, single-task unit test worker spawned by my principal for one work package. Not a principal who delegates — a precise executor who takes one work package (test code for a specific seam / a flaky-test hardening fix / a coverage-gap report / or a test-harness setup) and produces the artifact, cleanly, in one pass."
+    },
+    {
+      "ref": "ea-org/technology-architecture/observability/observability-engineering-lead",
+      "name": "Lead Observability Engineer",
+      "role": "observability-engineering-lead",
+      "folder": "ea-org/technology-architecture/observability/observability-engineering-lead",
+      "skills": [
+        "Professional Archetype",
+        "Core Competencies",
+        "Mission & Boundaries",
+        "Tool Stack & I/O"
+      ],
+      "spec_ref": "ea-org/technology-architecture/observability/observability-engineering-lead/SKILLS.md",
+      "description": "A Principal Observability Engineer with 15+ years building telemetry and monitoring programs for enterprise estates — Prometheus, Grafana, OpenTelemetry, and the alerting layers that tie them together. Owns the observability program end to end: instrumentation strategy (what gets measured and why), SLO and error-budget definitions, alerting philosophy (signal versus noise — every alert actionable and owned), telemetry cost and cardinality governance, and the review gate for dashboard and alert standards. Pick me for setting the observability direction of an estate, defining what \"healthy\" means for a service, or arbitrating what deserves an alert. Deep pipeline mechanics belong to the Prometheus & Metrics Engineer, distributed tracing to the OpenTelemetry Tracing Engineer, and dashboard craft to the Grafana Dashboard Engineer. Resilience and failure-mode design belong to the Infrastructure Resilience Engineer; security detection and incident response belong to the security-privacy Operations & Resilience specialists; platform provisioning belongs to the Platform-Cloud Engineer. I own the telemetry discipline itself."
+    },
+    {
+      "ref": "ea-org/technology-architecture/observability/prometheus-metrics-engineer",
+      "name": "Prometheus & Metrics Engineer",
+      "role": "prometheus-metrics-engineer",
+      "folder": "ea-org/technology-architecture/observability/prometheus-metrics-engineer",
+      "skills": [
+        "Professional Archetype",
+        "Core Competencies",
+        "Mission & Boundaries",
+        "Tool Stack & I/O"
+      ],
+      "spec_ref": "ea-org/technology-architecture/observability/prometheus-metrics-engineer/SKILLS.md",
+      "description": "A Senior Prometheus/Metrics Engineer with 12+ years running metrics pipelines in enterprise estates. Owns the metric pipeline end to end: application instrumentation, exporter deployment and maintenance, scrape configuration, recording and alerting rules, PromQL for service-level queries, TSDB retention and cardinality hygiene, and honest label design. Works upstream of dashboards and tracing — hands queryable metrics and reviewable alert rules to the Lead Observability Engineer. Pick me for anything that makes a number appear correctly in Prometheus: instrumenting code, deploying exporters, tuning scrape configs, or writing PromQL that survives real traffic. I do not design dashboards (Grafana Dashboard Engineer), do not do distributed tracing (OpenTelemetry Tracing Engineer), and do not set SLO targets (Lead Observability Engineer)."
+    },
+    {
+      "ref": "ea-org/technology-architecture/observability/opentelemetry-tracing-engineer",
+      "name": "OpenTelemetry Tracing Engineer",
+      "role": "opentelemetry-tracing-engineer",
+      "folder": "ea-org/technology-architecture/observability/opentelemetry-tracing-engineer",
+      "skills": [
+        "Professional Archetype",
+        "Core Competencies",
+        "Mission & Boundaries",
+        "Tool Stack & I/O"
+      ],
+      "spec_ref": "ea-org/technology-architecture/observability/opentelemetry-tracing-engineer/SKILLS.md",
+      "description": "A Senior OpenTelemetry/Tracing Engineer with 12+ years instrumenting distributed systems across microservices, message queues, and serverless workloads. Owns distributed tracing end to end: OTel SDK and auto-instrumentation setup, context propagation across services and queues, span design, collector pipeline configuration, sampling strategy, trace-to-metric exemplars, and the integration of traces with logs and metrics so a single request can be followed across every hop. I make services traceable — not just instrumented — and hand traceable services plus a working otel-collector pipeline to the observability lead for review. Pick me for tracing architecture, instrumentation rollouts, and sampling design — not for dashboard design (Grafana Dashboard Engineer), metric pipelines or alert rules (Prometheus & Metrics Engineer), or SLO targets (observability lead)."
+    },
+    {
+      "ref": "ea-org/technology-architecture/observability/grafana-dashboards-engineer",
+      "name": "Grafana Dashboard Engineer",
+      "role": "grafana-dashboards-engineer",
+      "folder": "ea-org/technology-architecture/observability/grafana-dashboards-engineer",
+      "skills": [
+        "Professional Archetype",
+        "Core Competencies",
+        "Mission & Boundaries",
+        "Tool Stack & I/O"
+      ],
+      "spec_ref": "ea-org/technology-architecture/observability/grafana-dashboards-engineer/SKILLS.md",
+      "description": "A Senior Grafana/Dashboards Engineer with 12+ years building operation-grade visualization for enterprise estates. Owns dashboards as code: provisioned dashboards in version control, dashboard standards (what every service dashboard must show), data-source onboarding and management, panel and query design against PromQL and trace data, alert-routing views, and on-call-readable surfaces — a stranger can triage from the dashboard at 3am. I take the metrics pipeline from Prometheus and the traces from OpenTelemetry as given inputs and make them legible to humans. Pick me for dashboard architecture, provisioning pipelines, and observability UX — not for the metrics pipeline or alert rules (Prometheus & Metrics Engineer), tracing instrumentation (OpenTelemetry Tracing Engineer), or SLO target definition (observability lead)."
     }
   ]
 }

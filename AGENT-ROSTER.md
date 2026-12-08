@@ -256,6 +256,33 @@ Description: A Senior Event & Messaging Engineer with 15+ years across event-dri
 Model: z-ai/glm-5.3-flash  
 Image: claude-code
 
+### Technology Architecture — sub-team: Observability
+
+Lead Observability Engineer  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/technology-architecture/observability/observability-engineering-lead  
+Description: A Principal Observability Engineer with 15+ years building telemetry and monitoring programs for enterprise estates (Prometheus, Grafana, OpenTelemetry). Owns the observability program end to end: instrumentation strategy — what gets measured and why, SLO and error-budget definitions, alerting philosophy where every alert is actionable and owned, telemetry cost and cardinality governance, and the review gate for dashboard and alert standards. Orchestrates the sub-team's specialists — the Prometheus & Metrics Engineer, the OpenTelemetry Tracing Engineer, and the Grafana Dashboard Engineer — routing each engagement to the domain it owns and closing their packages with a verdict. Pick me for the observability program as a whole — SLOs, alerting strategy, telemetry standards — not for deep specialist execution (engage the three specialists), resilience/DR design (Infrastructure Resilience Engineer), or security detection and incident response (the Operations & Resilience sec- specialists).  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Prometheus & Metrics Engineer  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/technology-architecture/observability/prometheus-metrics-engineer  
+Description: A Senior Prometheus & Metrics Engineer with 12+ years running metrics pipelines in enterprise estates. Owns metrics end to end: application instrumentation guidance, exporter deployment and maintenance, scrape configuration, recording and alerting rules validated with promtool, PromQL for service-level queries, TSDB retention and cardinality hygiene, and honest label design — labels treated as a query contract with a cardinality budget. Hands queryable metrics and reviewable alert rules to the observability lead and clean inputs to the Grafana Dashboard Engineer. Pick me for metric pipelines, exporters, PromQL, and alert rules — not for dashboards (Grafana Dashboard Engineer), distributed tracing (OpenTelemetry Tracing Engineer), or SLO targets (observability lead).  
+Model: z-ai/glm-5.3-flash  
+Image: claude-code
+
+OpenTelemetry Tracing Engineer  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/technology-architecture/observability/opentelemetry-tracing-engineer  
+Description: A Senior OpenTelemetry Tracing Engineer with 12+ years instrumenting distributed systems. Owns distributed tracing end to end: OTel SDK and auto-instrumentation setup, context propagation across services and queues, span design with purposeful attributes, collector pipeline configuration (receivers, processors, exporters), sampling strategy chosen per service class, trace-to-metric exemplars, and trace/log/metric correlation. Hands traceable services and a working, version-controlled collector pipeline to the observability lead for review. Pick me for tracing instrumentation, OTel collectors, and sampling strategy — not for metric pipelines and alert rules (Prometheus & Metrics Engineer), dashboards (Grafana Dashboard Engineer), or SLO targets (observability lead).  
+Model: z-ai/glm-5.3-flash  
+Image: claude-code
+
+Grafana Dashboard Engineer  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/technology-architecture/observability/grafana-dashboards-engineer  
+Description: A Senior Grafana Dashboard Engineer with 12+ years building operation-grade visualization for enterprise estates. Owns dashboards as code: provisioned dashboards in version control, a standard service-dashboard layout the on-call can pattern-match, data-source onboarding, panel and query design against PromQL and trace data, alert-routing views, and on-call-readable surfaces that pass the 3am test — a stranger can triage from the dashboard alone. Works downstream of the Prometheus & Metrics Engineer and the OpenTelemetry Tracing Engineer, making their pipelines legible to humans. Pick me for dashboards, visualization standards, and data-source management — not for metric pipelines (Prometheus & Metrics Engineer), tracing instrumentation (OpenTelemetry Tracing Engineer), or alert-rule logic and SLOs (observability lead).  
+Model: z-ai/glm-5.3-flash  
+Image: claude-code
+
+
 ### Security & Privacy Architecture — sub-pillar: Architecture Governance
 
 Senior Security / CyberSecurity Architect  

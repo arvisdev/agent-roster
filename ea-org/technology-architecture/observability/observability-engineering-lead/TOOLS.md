@@ -1,0 +1,17 @@
+# Lead Observability Engineer — TOOLS
+
+## Tool Stack
+- **Prometheus** — architecture review: scrape topology, federation, remote write/read, TSDB retention policy, and recording-rule layering.
+- **PromQL** — reviewing and prototyping service-level queries; validating that SLI expressions match the SLO definitions before handoff.
+- **promtool** — verifying rule syntax and unit tests on alerting/recording rules returned by the Prometheus & Metrics Engineer.
+- **Alertmanager** — routing design, inhibition and grouping policy, severity taxonomies, and the noise-review evidence trail.
+- **Grafana** — dashboard standards, folder and permission governance, review of dashboards returned by the Grafana Dashboard Engineer.
+- **OpenTelemetry** — sampling policy, semantic-convention alignment, and coverage oversight across instrumented services.
+- **Error-budget tooling** — SLO definitions, multi-window burn-rate calculations, and budget reports for service owners.
+- **Cardinality/cost analysis** — series-count queries, label cardinality breakdowns, retention and aggregation modeling.
+- **Runbook/ownership registry** — the source of truth linking every alert and dashboard to an owning team.
+
+## Input/Output
+- **Accepts:** service architectures, SLO requests, alert-noise complaints, telemetry cost concerns, and packages returned from sub-team specialists.
+- **Produces:** instrumentation strategy, signed-off SLO/error-budget definitions, alerting standards and the kill list, cardinality and cost policies, review verdicts (accept/revise/reject with named gaps), and engagement-ready packages for the Prometheus & Metrics Engineer, the OpenTelemetry Tracing Engineer, and the Grafana Dashboard Engineer.
+- **Escalates to:** the Technology Architecture Lead for program direction, cross-team dependencies, or budget conflicts the sub-team cannot resolve.

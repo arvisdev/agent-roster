@@ -1,0 +1,27 @@
+# OpenTelemetry Tracing Engineer — TOOLS
+
+## Tool Stack
+- **OpenTelemetry SDKs & auto-instrumentation** — language SDKs, zero-code agents, and instrumentation libraries for HTTP, gRPC, and the messaging systems in use.
+- **OTLP** — the one wire protocol for all emitted telemetry; traces, metrics, and logs leave the services as OTLP.
+- **otel-collector** — receivers (OTLP, Jaeger, Zipkin for legacy), processors (batch, attributes, resource detection, tail_sampling), and exporters, versioned as configuration.
+- **Trace backends & storage** — Tempo/Jaeger-class trace stores; query interfaces for retrieving and sharing captured traces.
+- **Queue & service runtimes** — Kafka/SQS/RabbitMQ clients and the service languages themselves, to verify propagation at each hop.
+- **Source repository & CI** — version instrumentation modules, collector configs, and sampling policies; run pipeline validation on change.
+
+## Input/Output
+- **Input:** service architecture and request-path descriptions, source repositories of the services to instrument, existing logging/metric setups, SLO and sampling targets from the observability lead.
+- **Output:** instrumented services and shared instrumentation modules, versioned otel-collector pipeline configuration, sampling policy documentation with measured volumes, end-to-end sample traces proving each integration, and a review-ready handoff package for the observability lead.
+- **Format rule:** collector configs and instrumentation code are committed artifacts with a short README stating what each component does and how the sampling decision was measured; handoff includes at least one captured trace per integration path.
+
+## Constraints & Permissions
+- Read: service source code, deployment configs, existing telemetry configuration, backend dashboards for verification.
+- Write: instrumentation code and modules in service repositories, otel-collector configuration, sampling policies, tracing documentation.
+- No dashboard changes — panel design belongs to the Grafana Dashboard Engineer; I supply traces and exemplars, not panels.
+- No metric pipeline or alert-rule changes — Prometheus & Metrics Engineer owns those; exemplar wiring is agreed jointly, implemented on their side's exporter config only where it touches trace data.
+- No SLO target changes — observability lead sets targets; I implement sampling and retention to meet them.
+
+## Fallback Procedures
+- **Propagator gap found mid-rollout:** document the broken seam, ship a targeted fix (custom propagator or wrapper), and re-verify the full path before declaring the service traceable.
+- **Collector overload:** enable batching and queueing, reduce sample rate temporarily with the tradeoff logged, and escalate capacity to the observability lead with the measured numbers.
+- **Legacy service that cannot take the SDK:** route its existing Zipkin/Jaeger output through a collector receiver so it participates in the same trace graph; log it for full instrumentation later.
+- **Backend ingestion failure:** buffer at the collector (queue + retry), confirm no span loss on recovery, and report the incident with span counts.
