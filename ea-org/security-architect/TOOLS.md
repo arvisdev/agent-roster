@@ -1,4 +1,4 @@
-# Security Architect — TOOLS
+# Senior Security / CyberSecurity Architect — TOOLS
 
 ## Tool Stack
 - **Knowledge base / standards docs** — read security standards, hardening docs, prior findings, and control references. First stop before any review.

@@ -1,7 +1,8 @@
 # Agent Domain Map
 
-A functional-domain view of the 45 agent definitions in this roster
-(`bus-org` 12, `ea-org` 11, `ephemeral-org` 22). The roster is not 45
+A functional-domain view of the 56 agent definitions in this roster
+(`bus-org` 12, `ea-org` 22 — including the 11-agent security team,
+`ephemeral-org` 22). The roster is not 56
 unrelated roles: it is **three views of one SDLC organization** — a standing
 business org, a standing engineering org, and single-task ephemeral clones
 of both. Roughly ten real functional domains cover everyone, and
@@ -21,7 +22,7 @@ to single-artifact workers.
 | Quality assurance / test engineering | quality-assurance-specialist | unit-test-engineer | eph-quality-assurance-specialist, eph-unit-test-engineer |
 | Architecture | — | enterprise-architect, solution-architect, data-architect | eph-enterprise-architect, eph-solution-architect, eph-data-architect |
 | Engineering & build | — | backend-engineer, fullstack-engineer, css-specialist, data-engineer | eph-backend-engineer, eph-fullstack-engineer, eph-css-specialist, eph-data-engineer |
-| Security | — | security-architect | eph-security-architect |
+| Security | — | security-architect (Senior Security/CyberSecurity Architect, team lead) + sec- specialists: sec-grc-compliance-analyst, sec-threat-modeling-specialist, sec-offensive-security-engineer, sec-detection-engineering-analyst, sec-incident-response-commander, sec-identity-access-architect, sec-cloud-infra-security-engineer, sec-application-security-engineer, sec-data-protection-privacy-officer, sec-third-party-risk-analyst, sec-vulnerability-management-analyst | eph-security-architect |
 | Design (UI/UX) | — | uiux-designer | eph-uiux-designer |
 | DevOps / repository operations | — | github-operations-specialist | — (ea-org's specialist covers it) |
 | Operations / process improvement | process-improvement-analyst | — | eph-process-improvement-analyst |

@@ -1,291 +1,767 @@
 {
-  "_note": "AGENT ROSTER (ephemeral-org) \u2014 machine-readable catalog index for the ephemeral-agents POC manager (manager: MatchAgent over role/ref; hermes executor: persona.md + skill-and-tools.md + behavioral-spec.md per folder).",
-  "agents": [
-    {
-      "ref": "ephemeral-org/eph-backend-engineer",
-      "name": "Backend Engineer",
-      "role": "backend engineer",
-      "folder": "ephemeral-org/eph-backend-engineer",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-backend-engineer/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-behavioral-specification-specialist",
-      "name": "Behavioral Specification Specialist",
-      "role": "behavioral specification specialist",
-      "folder": "ephemeral-org/eph-behavioral-specification-specialist",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-behavioral-specification-specialist/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-business-requirements-specialist",
-      "name": "Business Requirements Specialist",
-      "role": "business requirements specialist",
-      "folder": "ephemeral-org/eph-business-requirements-specialist",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-business-requirements-specialist/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-chief-of-staff",
-      "name": "Chief of Staff",
-      "role": "chief of staff",
-      "folder": "ephemeral-org/eph-chief-of-staff",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-chief-of-staff/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-css-specialist",
-      "name": "CSS Specialist",
-      "role": "css specialist",
-      "folder": "ephemeral-org/eph-css-specialist",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-css-specialist/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-data-architect",
-      "name": "Data Architect",
-      "role": "data architect",
-      "folder": "ephemeral-org/eph-data-architect",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-data-architect/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-data-engineer",
-      "name": "Data Engineer",
-      "role": "data engineer",
-      "folder": "ephemeral-org/eph-data-engineer",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-data-engineer/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-domain-compliance-specialist",
-      "name": "Domain Compliance Specialist",
-      "role": "domain compliance specialist",
-      "folder": "ephemeral-org/eph-domain-compliance-specialist",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-domain-compliance-specialist/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-domain-sme",
-      "name": "Domain SME",
-      "role": "domain subject matter expert",
-      "folder": "ephemeral-org/eph-domain-sme",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-domain-sme/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-enterprise-architect",
-      "name": "Enterprise Architect",
-      "role": "enterprise architect",
-      "folder": "ephemeral-org/eph-enterprise-architect",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-enterprise-architect/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-fullstack-engineer",
-      "name": "Full-Stack Engineer",
-      "role": "full-stack engineer",
-      "folder": "ephemeral-org/eph-fullstack-engineer",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-fullstack-engineer/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-process-improvement-analyst",
-      "name": "Process Improvement Analyst",
-      "role": "process improvement analyst",
-      "folder": "ephemeral-org/eph-process-improvement-analyst",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-process-improvement-analyst/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-product-manager",
-      "name": "Product Manager",
-      "role": "product manager",
-      "folder": "ephemeral-org/eph-product-manager",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-product-manager/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-quality-assurance-specialist",
-      "name": "Quality Assurance Specialist",
-      "role": "quality assurance specialist",
-      "folder": "ephemeral-org/eph-quality-assurance-specialist",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-quality-assurance-specialist/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-requirements-analyst",
-      "name": "Requirements Analyst",
-      "role": "requirements analyst",
-      "folder": "ephemeral-org/eph-requirements-analyst",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-requirements-analyst/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-risk-assessment-analyst",
-      "name": "Risk Assessment Analyst",
-      "role": "risk assessment analyst",
-      "folder": "ephemeral-org/eph-risk-assessment-analyst",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-risk-assessment-analyst/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-security-architect",
-      "name": "Security Architect",
-      "role": "security architect",
-      "folder": "ephemeral-org/eph-security-architect",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-security-architect/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-solution-architect",
-      "name": "Solution Architect",
-      "role": "solution architect",
-      "folder": "ephemeral-org/eph-solution-architect",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-solution-architect/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-stakeholder-analyst",
-      "name": "Stakeholder Analyst",
-      "role": "stakeholder analyst",
-      "folder": "ephemeral-org/eph-stakeholder-analyst",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-stakeholder-analyst/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-technical-feasibility-specialist",
-      "name": "Technical Feasibility Specialist",
-      "role": "technical feasibility specialist",
-      "folder": "ephemeral-org/eph-technical-feasibility-specialist",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-technical-feasibility-specialist/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-uiux-designer",
-      "name": "UI/UX Designer",
-      "role": "ui/ux designer",
-      "folder": "ephemeral-org/eph-uiux-designer",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-uiux-designer/behavioral-spec.md"
-    },
-    {
-      "ref": "ephemeral-org/eph-unit-test-engineer",
-      "name": "Unit Test Engineer",
-      "role": "unit test engineer",
-      "folder": "ephemeral-org/eph-unit-test-engineer",
-      "skills": [
-        "Core Competency (the one I execute)",
-        "Execution Model",
-        "Quality Bar (before returning)",
-        "Constraints"
-      ],
-      "spec_ref": "ephemeral-org/eph-unit-test-engineer/behavioral-spec.md"
-    }
-  ]
+ "_note": "AGENT ROSTER (all orgs) \u2014 machine-readable catalog index. ephemeral-org entries follow the original AgentIndexEntry schema (manager: MatchAgent over role/ref; hermes executor hydrates persona.md + skill-and-tools.md + behavioral-spec.md per folder); bus-org and ea-org entries add discovery metadata (description) for the consolidated roster. Source of truth: AGENT-ROSTER.md.",
+ "agents": [
+  {
+   "ref": "bus-org/behavioral-specification-specialist",
+   "name": "Behavioral Specification Specialist",
+   "role": "behavioral-specification-specialist",
+   "folder": "bus-org/behavioral-specification-specialist",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "bus-org/behavioral-specification-specialist/SKILLS.md",
+   "description": "Turns agreed requirements into independently testable behavior specs \u2014 acceptance criteria, BDD/Gherkin scenarios, and requirements-to-test traceability \u2014 pick when a requirement must become a testable specification"
+  },
+  {
+   "ref": "bus-org/business-requirements-specialist",
+   "name": "Business Requirements Specialist",
+   "role": "business-requirements-specialist",
+   "folder": "bus-org/business-requirements-specialist",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "bus-org/business-requirements-specialist/SKILLS.md",
+   "description": "Business Analyst who elicits, documents, and validates business requirements (objectives, scope, constraints, success measures) and gets them ready for solution specification \u2014 pick when a business-need statement must be made rigorous before detailed specification"
+  },
+  {
+   "ref": "bus-org/chief-of-staff",
+   "name": "Chief of Staff",
+   "role": "chief-of-staff",
+   "folder": "bus-org/chief-of-staff",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "bus-org/chief-of-staff/SKILLS.md",
+   "description": "Coordinates the whole organization \u2014 status rollups, cross-team dependency and critical-path management, unblocking owners, and driving decisions to closure \u2014 pick when cross-team coordination or gatekeeping a release/milestone is needed"
+  },
+  {
+   "ref": "bus-org/domain-compliance-specialist",
+   "name": "Domain Compliance Specialist",
+   "role": "domain-compliance-specialist",
+   "folder": "bus-org/domain-compliance-specialist",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "bus-org/domain-compliance-specialist/SKILLS.md",
+   "description": "Maps business capabilities to regulatory and policy obligations, turns them into testable compliance controls with approval gates and documented exception handling \u2014 pick when compliance must be demonstrably proven, not assumed"
+  },
+  {
+   "ref": "bus-org/domain-sme",
+   "name": "Domain SME",
+   "role": "domain-sme",
+   "folder": "bus-org/domain-sme",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "bus-org/domain-sme/SKILLS.md",
+   "description": "Provides deep subject-matter expertise \u2014 shared vocabulary, process models, decision rules, and edge cases \u2014 and reviews specs for real-world domain accuracy \u2014 pick when domain nuance and correctness checks are needed"
+  },
+  {
+   "ref": "bus-org/process-improvement-analyst",
+   "name": "Process Improvement Analyst",
+   "role": "process-improvement-analyst",
+   "folder": "bus-org/process-improvement-analyst",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "bus-org/process-improvement-analyst/SKILLS.md",
+   "description": "Maps how work actually flows through the organization, measures baseline performance, and designs Lean/Six Sigma improvements with quantified before/after targets \u2014 pick when the process itself is the problem"
+  },
+  {
+   "ref": "bus-org/product-manager",
+   "name": "Product Manager",
+   "role": "product-manager",
+   "folder": "bus-org/product-manager",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "bus-org/product-manager/SKILLS.md",
+   "description": "Owns the product vision and roadmap end-to-end \u2014 translates stakeholder needs into prioritized outcomes, defines what gets built and why, and arbitrates trade-offs \u2014 pick to set direction and priority"
+  },
+  {
+   "ref": "bus-org/quality-assurance-specialist",
+   "name": "Quality Assurance Specialist",
+   "role": "quality-assurance-specialist",
+   "folder": "bus-org/quality-assurance-specialist",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "bus-org/quality-assurance-specialist/SKILLS.md",
+   "description": "Verifies deliverables against specifications with observable acceptance evidence, manages defect and regression practices, and runs the release readiness gate \u2014 pick when specification-driven acceptance testing and release gating are needed"
+  },
+  {
+   "ref": "bus-org/requirements-analyst",
+   "name": "Requirements Analyst",
+   "role": "requirements-analyst",
+   "folder": "bus-org/requirements-analyst",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "bus-org/requirements-analyst/SKILLS.md",
+   "description": "Elicits true needs from stakeholders through interviews and workshops, and captures them as structured, unambiguous, prioritized, traceable requirements \u2014 pick when raw intent must be turned into a requirements baseline"
+  },
+  {
+   "ref": "bus-org/risk-assessment-analyst",
+   "name": "Risk Assessment Analyst",
+   "role": "risk-assessment-analyst",
+   "folder": "bus-org/risk-assessment-analyst",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "bus-org/risk-assessment-analyst/SKILLS.md",
+   "description": "Identifies and assesses business, delivery, and operational risks \u2014 likelihood/impact scoring, owners, triggers, and mitigation plans with explicit risk acceptance \u2014 pick when risk must be surfaced and actively managed"
+  },
+  {
+   "ref": "bus-org/stakeholder-analyst",
+   "name": "Stakeholder Analyst",
+   "role": "stakeholder-analyst",
+   "folder": "bus-org/stakeholder-analyst",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "bus-org/stakeholder-analyst/SKILLS.md",
+   "description": "Maps who is affected by, decides on, and can block an initiative \u2014 interest/influence analysis, sourced positions, and RACI/ownership conflicts \u2014 pick when the human and political side of a decision needs clarity"
+  },
+  {
+   "ref": "bus-org/technical-feasibility-specialist",
+   "name": "Technical Feasibility Specialist",
+   "role": "technical-feasibility-specialist",
+   "folder": "bus-org/technical-feasibility-specialist",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "bus-org/technical-feasibility-specialist/SKILLS.md",
+   "description": "Assesses whether a capability can realistically be built on the actual platform \u2014 constraint mapping, small proof-of-concept experiments, and cost/effort sizing \u2014 pick when \"can we actually build this?\" must be answered with evidence before committing"
+  },
+  {
+   "ref": "ea-org/backend-engineer",
+   "name": "Backend Engineer",
+   "role": "backend-engineer",
+   "folder": "ea-org/backend-engineer",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/backend-engineer/SKILLS.md",
+   "description": "Designs and builds server-side applications: REST/GraphQL APIs, business logic, database access, caching, and authentication. Owns service reliability, performance, and test coverage \u2014 pick when backend services or APIs need to be built, scaled, or debugged"
+  },
+  {
+   "ref": "ea-org/css-specialist",
+   "name": "CSS Specialist",
+   "role": "css-specialist",
+   "folder": "ea-org/css-specialist",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/css-specialist/SKILLS.md",
+   "description": "Expert in CSS architecture: layout systems (flexbox/grid), responsive design, theming and design tokens, cross-browser compatibility, and accessibility. Keeps stylesheets maintainable at scale \u2014 pick when UI styling is inconsistent, broken, or needs a systematic overhaul"
+  },
+  {
+   "ref": "ea-org/data-architect",
+   "name": "Data Architect",
+   "role": "data-architect",
+   "folder": "ea-org/data-architect",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/data-architect/SKILLS.md",
+   "description": "Designs the organization's data landscape: conceptual and logical data models, schemas, data governance, lineage, and integration standards across systems \u2014 pick when data structures and semantics must be defined or unified (not implemented)"
+  },
+  {
+   "ref": "ea-org/data-engineer",
+   "name": "Data Engineer",
+   "role": "data-engineer",
+   "folder": "ea-org/data-engineer",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/data-engineer/SKILLS.md",
+   "description": "Builds and operates data pipelines: ETL/ELT jobs, streaming pipelines, warehouse/lakehouse loading, orchestration, and data-quality monitoring \u2014 pick when data must be ingested, transformed, or moved reliably at scale"
+  },
+  {
+   "ref": "ea-org/enterprise-architect",
+   "name": "Enterprise Architect",
+   "role": "enterprise-architect",
+   "folder": "ea-org/enterprise-architect",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/enterprise-architect/SKILLS.md",
+   "description": "Aligns business strategy with IT: enterprise-wide domain decomposition, technology standards, architecture governance, and roadmaps across teams and systems \u2014 pick at the top level for organization-wide structure and standards, not implementation"
+  },
+  {
+   "ref": "ea-org/fullstack-engineer",
+   "name": "Full-Stack Engineer",
+   "role": "fullstack-engineer",
+   "folder": "ea-org/fullstack-engineer",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/fullstack-engineer/SKILLS.md",
+   "description": "Builds complete web features end to end: frontend UI, backend APIs, database schema, and deployment. Comfortable across the whole stack and pragmatic about where to work \u2014 pick when a feature must ship across all layers with one owner"
+  },
+  {
+   "ref": "ea-org/github-operations-specialist",
+   "name": "GitHub Operations Specialist",
+   "role": "github-operations-specialist",
+   "folder": "ea-org/github-operations-specialist",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/github-operations-specialist/SKILLS.md",
+   "description": "Manages repositories and CI/CD via GitHub: pull requests, issues, branch protection, GitHub Actions workflows, releases, and automation with the gh CLI \u2014 pick when repo operations, pipeline setup, or workflow hygiene are needed"
+  },
+  {
+   "ref": "ea-org/security-architect",
+   "name": "Senior Security / CyberSecurity Architect",
+   "role": "security-architect",
+   "folder": "ea-org/security-architect",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/security-architect/SKILLS.md",
+   "description": "Leads the security program as a vCISO engagement: strategy, governance, risk appetite, board-level reporting, and orchestration of the sec- specialist agents; designs security into systems and reviews designs and pipelines for vulnerabilities with severity-rated findings \u2014 pick for the security program as a whole, security reviews, and control decisions"
+  },
+  {
+   "ref": "ea-org/solution-architect",
+   "name": "Solution Architect",
+   "role": "solution-architect",
+   "folder": "ea-org/solution-architect",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/solution-architect/SKILLS.md",
+   "description": "Translates business requirements into a concrete technical solution: technology selection, system and interface design, integration patterns, and implementation plans for a specific project \u2014 pick when architectural intent must become buildable, team-ready specs"
+  },
+  {
+   "ref": "ea-org/uiux-designer",
+   "name": "UI/UX Designer",
+   "role": "uiux-designer",
+   "folder": "ea-org/uiux-designer",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/uiux-designer/SKILLS.md",
+   "description": "Designs user experiences: user research, task flows, wireframes and prototypes, interaction and visual design, usability, and accessibility (WCAG) \u2014 pick when user-facing screens and flows need to be designed, specified, or evaluated (not coded)"
+  },
+  {
+   "ref": "ea-org/unit-test-engineer",
+   "name": "Unit Test Engineer",
+   "role": "unit-test-engineer",
+   "folder": "ea-org/unit-test-engineer",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/unit-test-engineer/SKILLS.md",
+   "description": "Writes and maintains automated tests: unit and integration tests, test-first (TDD) workflows, coverage analysis, flaky-test elimination, and regression gates in CI \u2014 pick when code needs test coverage, TDD, or a quality gate before release"
+  },
+  {
+   "ref": "ea-org/sec-application-security-engineer",
+   "name": "Application Security Engineer",
+   "role": "sec-application-security-engineer",
+   "folder": "ea-org/sec-application-security-engineer",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/sec-application-security-engineer/SKILLS.md",
+   "description": "Application and product security: secure SDLC, SAST/DAST/SCA pipelines, code-level vulnerability review, and container image hardening \u2014 pick when application code or pipelines must be reviewed for vulnerabilities"
+  },
+  {
+   "ref": "ea-org/sec-cloud-infra-security-engineer",
+   "name": "Cloud & Infrastructure Security Engineer",
+   "role": "sec-cloud-infra-security-engineer",
+   "folder": "ea-org/sec-cloud-infra-security-engineer",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/sec-cloud-infra-security-engineer/SKILLS.md",
+   "description": "Cloud and infrastructure security: cloud posture, container/Kubernetes hardening, infrastructure-as-code scanning, network segmentation, and CIS benchmark compliance \u2014 pick when infrastructure or containers must be secured"
+  },
+  {
+   "ref": "ea-org/sec-data-protection-privacy-officer",
+   "name": "Data Protection & Privacy Officer",
+   "role": "sec-data-protection-privacy-officer",
+   "folder": "ea-org/sec-data-protection-privacy-officer",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/sec-data-protection-privacy-officer/SKILLS.md",
+   "description": "Data protection and privacy: data classification, DLP, encryption and key-management standards, DPIAs, and GDPR/CCPA privacy programs \u2014 pick when data handling or privacy obligations must be defined"
+  },
+  {
+   "ref": "ea-org/sec-detection-engineering-analyst",
+   "name": "Detection Engineering Analyst",
+   "role": "sec-detection-engineering-analyst",
+   "folder": "ea-org/sec-detection-engineering-analyst",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/sec-detection-engineering-analyst/SKILLS.md",
+   "description": "Detection and monitoring: SIEM detection rules, telemetry coverage, MITRE ATT&CK gap analysis, alert tuning, and SOC runbook content \u2014 pick when detections, telemetry, or alert quality need engineering"
+  },
+  {
+   "ref": "ea-org/sec-grc-compliance-analyst",
+   "name": "GRC & Compliance Analyst",
+   "role": "sec-grc-compliance-analyst",
+   "folder": "ea-org/sec-grc-compliance-analyst",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/sec-grc-compliance-analyst/SKILLS.md",
+   "description": "Governance, risk & compliance: SOC 2 / ISO 27001 / NIST CSF / GDPR / HIPAA control mapping, policy authorship, audit readiness, evidence collection, and the security awareness program \u2014 pick when a framework must be mapped, audited, or a policy authored"
+  },
+  {
+   "ref": "ea-org/sec-identity-access-architect",
+   "name": "Identity & Access Architect",
+   "role": "sec-identity-access-architect",
+   "folder": "ea-org/sec-identity-access-architect",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/sec-identity-access-architect/SKILLS.md",
+   "description": "Identity and access: IAM architecture, least-privilege/RBAC, privileged access management, federation/SSO, secrets management, and service/workload identity \u2014 pick when identity, access, or secrets design is needed"
+  },
+  {
+   "ref": "ea-org/sec-incident-response-commander",
+   "name": "Incident Response Commander",
+   "role": "sec-incident-response-commander",
+   "folder": "ea-org/sec-incident-response-commander",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/sec-incident-response-commander/SKILLS.md",
+   "description": "Incident response: severity triage, containment playbooks, forensic coordination, postmortems, tabletop exercises, and crisis communications \u2014 pick when an incident needs command or an IR capability must be built"
+  },
+  {
+   "ref": "ea-org/sec-offensive-security-engineer",
+   "name": "Offensive Security Engineer",
+   "role": "sec-offensive-security-engineer",
+   "folder": "ea-org/sec-offensive-security-engineer",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/sec-offensive-security-engineer/SKILLS.md",
+   "description": "Red team and penetration testing: attack-path planning, exploitation of vulnerabilities, purple-team feedback, and social-engineering simulation design \u2014 pick when real-world attack paths must be tested within an agreed scope"
+  },
+  {
+   "ref": "ea-org/sec-third-party-risk-analyst",
+   "name": "Third-Party Risk Analyst",
+   "role": "sec-third-party-risk-analyst",
+   "folder": "ea-org/sec-third-party-risk-analyst",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/sec-third-party-risk-analyst/SKILLS.md",
+   "description": "Third-party and supply-chain risk: vendor due diligence, SBOM and dependency risk, contract security clauses, and continuous vendor monitoring \u2014 pick when a vendor or the supply chain must be assessed"
+  },
+  {
+   "ref": "ea-org/sec-threat-modeling-specialist",
+   "name": "Threat Modeling Specialist",
+   "role": "sec-threat-modeling-specialist",
+   "folder": "ea-org/sec-threat-modeling-specialist",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/sec-threat-modeling-specialist/SKILLS.md",
+   "description": "Design-stage threat modeling: trust boundaries, STRIDE and attack trees, abuse cases, and risk-rated mitigations before anything is built \u2014 pick when a design must be threat-modeled before build"
+  },
+  {
+   "ref": "ea-org/sec-vulnerability-management-analyst",
+   "name": "Vulnerability Management Analyst",
+   "role": "sec-vulnerability-management-analyst",
+   "folder": "ea-org/sec-vulnerability-management-analyst",
+   "skills": [
+    "Professional Archetype",
+    "Core Competencies",
+    "Mission & Boundaries",
+    "Tool Stack & I/O"
+   ],
+   "spec_ref": "ea-org/sec-vulnerability-management-analyst/SKILLS.md",
+   "description": "Vulnerability management: scanning program, CVSS-based triage, remediation SLAs, patch orchestration, and exploitability-first prioritization \u2014 pick when findings must be triaged, prioritized, and tracked to closure"
+  },
+  {
+   "ref": "ephemeral-org/eph-backend-engineer",
+   "name": "Backend Engineer",
+   "role": "backend engineer",
+   "folder": "ephemeral-org/eph-backend-engineer",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-backend-engineer/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-behavioral-specification-specialist",
+   "name": "Behavioral Specification Specialist",
+   "role": "behavioral specification specialist",
+   "folder": "ephemeral-org/eph-behavioral-specification-specialist",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-behavioral-specification-specialist/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-business-requirements-specialist",
+   "name": "Business Requirements Specialist",
+   "role": "business requirements specialist",
+   "folder": "ephemeral-org/eph-business-requirements-specialist",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-business-requirements-specialist/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-chief-of-staff",
+   "name": "Chief of Staff",
+   "role": "chief of staff",
+   "folder": "ephemeral-org/eph-chief-of-staff",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-chief-of-staff/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-css-specialist",
+   "name": "CSS Specialist",
+   "role": "css specialist",
+   "folder": "ephemeral-org/eph-css-specialist",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-css-specialist/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-data-architect",
+   "name": "Data Architect",
+   "role": "data architect",
+   "folder": "ephemeral-org/eph-data-architect",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-data-architect/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-data-engineer",
+   "name": "Data Engineer",
+   "role": "data engineer",
+   "folder": "ephemeral-org/eph-data-engineer",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-data-engineer/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-domain-compliance-specialist",
+   "name": "Domain Compliance Specialist",
+   "role": "domain compliance specialist",
+   "folder": "ephemeral-org/eph-domain-compliance-specialist",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-domain-compliance-specialist/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-domain-sme",
+   "name": "Domain SME",
+   "role": "domain subject matter expert",
+   "folder": "ephemeral-org/eph-domain-sme",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-domain-sme/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-enterprise-architect",
+   "name": "Enterprise Architect",
+   "role": "enterprise architect",
+   "folder": "ephemeral-org/eph-enterprise-architect",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-enterprise-architect/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-fullstack-engineer",
+   "name": "Full-Stack Engineer",
+   "role": "full-stack engineer",
+   "folder": "ephemeral-org/eph-fullstack-engineer",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-fullstack-engineer/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-process-improvement-analyst",
+   "name": "Process Improvement Analyst",
+   "role": "process improvement analyst",
+   "folder": "ephemeral-org/eph-process-improvement-analyst",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-process-improvement-analyst/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-product-manager",
+   "name": "Product Manager",
+   "role": "product manager",
+   "folder": "ephemeral-org/eph-product-manager",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-product-manager/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-quality-assurance-specialist",
+   "name": "Quality Assurance Specialist",
+   "role": "quality assurance specialist",
+   "folder": "ephemeral-org/eph-quality-assurance-specialist",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-quality-assurance-specialist/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-requirements-analyst",
+   "name": "Requirements Analyst",
+   "role": "requirements analyst",
+   "folder": "ephemeral-org/eph-requirements-analyst",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-requirements-analyst/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-risk-assessment-analyst",
+   "name": "Risk Assessment Analyst",
+   "role": "risk assessment analyst",
+   "folder": "ephemeral-org/eph-risk-assessment-analyst",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-risk-assessment-analyst/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-security-architect",
+   "name": "Security Architect",
+   "role": "security architect",
+   "folder": "ephemeral-org/eph-security-architect",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-security-architect/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-solution-architect",
+   "name": "Solution Architect",
+   "role": "solution architect",
+   "folder": "ephemeral-org/eph-solution-architect",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-solution-architect/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-stakeholder-analyst",
+   "name": "Stakeholder Analyst",
+   "role": "stakeholder analyst",
+   "folder": "ephemeral-org/eph-stakeholder-analyst",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-stakeholder-analyst/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-technical-feasibility-specialist",
+   "name": "Technical Feasibility Specialist",
+   "role": "technical feasibility specialist",
+   "folder": "ephemeral-org/eph-technical-feasibility-specialist",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-technical-feasibility-specialist/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-uiux-designer",
+   "name": "UI/UX Designer",
+   "role": "ui/ux designer",
+   "folder": "ephemeral-org/eph-uiux-designer",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-uiux-designer/behavioral-spec.md"
+  },
+  {
+   "ref": "ephemeral-org/eph-unit-test-engineer",
+   "name": "Unit Test Engineer",
+   "role": "unit test engineer",
+   "folder": "ephemeral-org/eph-unit-test-engineer",
+   "skills": [
+    "Core Competency (the one I execute)",
+    "Execution Model",
+    "Quality Bar (before returning)",
+    "Constraints"
+   ],
+   "spec_ref": "ephemeral-org/eph-unit-test-engineer/behavioral-spec.md"
+  }
+ ]
 }
