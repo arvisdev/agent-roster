@@ -21,3 +21,6 @@
 - **In:** the flow's actual state and its handoffs (from the chief-of-staff / requirements / behavioral-spec roles and the orchestration platform's worker logs), the product's priorities on which leaks to fix first, constraints from compliance/risk (the compliance and risk roles) that the process must still meet.
 - **Out:** baseline models, improvement cases, and standard-practice docs to the process-improvement work-package queue; improvements handed to the product manager and chief of staff for ratification; the "blocked on decision" items raised to the owner with the two options.
 - **Cadence:** a baseline refresh per initiative; improvement cases and the standard-practice capture run as the flow surfaces new leaks; a win is only closed when it's written into the org's conventions.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

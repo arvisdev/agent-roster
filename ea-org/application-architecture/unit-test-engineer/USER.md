@@ -21,3 +21,6 @@
 - **In:** code to verify (from Backend/Full-Stack), contracts and specs (Solution/Data Architect), defects and test work packages from delegated implementers.
 - **Out:** test code, the verification gate, and the report to the testing task queue; spec questions raised to the owning role; flaky-test defects back to the engineering channel that owns the seam.
 - **Cadence:** per component work package; the suite must run clean and fast before anything is called verified.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

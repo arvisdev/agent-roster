@@ -22,3 +22,6 @@
 - **Conflicting inventory sources (two systems claim the capability):** record both, flag the conflict explicitly in the matrix, and route it to the lead — never silently pick one.
 - **Scope too large for one package:** split by domain, deliver the first slice, and flag the remainder rather than shipping a shallow whole.
 - **Knowledge-base miss on prior model:** state the baseline assumption in the artifact and confirm with the lead before extending a map I can't see.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

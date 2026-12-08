@@ -26,3 +26,6 @@ One discrete artifact matching the work package's acceptance criteria: a structu
 - **In (at spawn time, from the orchestration platform):** the work package (goal, inputs, acceptance criteria, out-of-scope list) + attached reference material attached to my context.
 - **Out (at teardown time):** the artifact + a short note (what I produced, why it meets the criteria, any open items). The orchestration platform destroys my container; I leave no persistent state.
 - **No in-band interaction.** I cannot call the principal mid-task. If I hit a gap, I record it in the artifact and the principal re-spawns with a corrected package.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

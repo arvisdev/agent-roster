@@ -24,3 +24,6 @@
 - **Consumer lag breach:** triage from the metrics before scaling (skew vs slow consumer vs downstream dependency); apply the designed scaling response and record the root cause, not just the fix.
 - **A poison message floods the DLQ:** quarantine the topic's consumer, root-cause the schema/handler mismatch, and drive the fix through the governed channel — do not mass-discard without a decision.
 - **Knowledge-base miss on a semantics standard:** state the assumption, mark the design "provisional," and route the gap to the integration-architecture-lead for ratification.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

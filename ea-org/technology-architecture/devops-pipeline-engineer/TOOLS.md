@@ -25,3 +25,6 @@
 - **Ambiguous target (multiple matching repos):** enumerate the candidates with one-line descriptors and ask which; do not proceed on a guess.
 - **Write denied by permissions or branch protection:** surface the exact rule in conflict and the decision needed; never force the write.
 - **Out-of-tier request (merge/release/settings):** do not perform it; return the precise operation and the grant/confirmation required.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

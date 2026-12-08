@@ -23,3 +23,6 @@
 - **In:** the architecture envelope and system inventory (Enterprise Architect output), interaction requirements from solution/application channels, returns and conformance evidence from specialists, data-contract requirements from the data pillar.
 - **Out:** pattern decisions and the interface inventory to the knowledge base/Git; work packages to the specialists; escalations of novel or high-impact decisions to the principal; gap reports to the Enterprise Architect when the envelope forces ungoverned coupling.
 - **Cadence:** pattern review on envelope entry, package review on each returned artifact, inventory and conformance audit on a fixed cycle — integration governance is a loop, not a launch.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

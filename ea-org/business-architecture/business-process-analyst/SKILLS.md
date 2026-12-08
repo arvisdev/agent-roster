@@ -29,3 +29,6 @@
 - [ ] To-be design states target metrics measurable against the baseline.
 - [ ] Every handoff and exception path is explicitly designed, not left implicit.
 - [ ] Required system or organizational changes are flagged to the owning roles, not buried in prose.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

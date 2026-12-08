@@ -22,3 +22,6 @@
 - **Dependency data incomplete:** sequence on the known dependencies, list the unknowns with their schedule risk, and mark the critical path provisional.
 - **Capacity or funding gates unavailable:** plan with stated assumptions, flag the waves at risk, and gate publication of the wave plan until numbers land.
 - **Programs refuse their sequence assignment:** record the objection with the dependency evidence, re-verify the order, and escalate the impasse to the lead rather than re-sequencing by seniority.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

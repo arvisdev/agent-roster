@@ -23,3 +23,6 @@
 - **Disputed or stale finding:** present the exploit path and reproduction to the owning engineer and the Security Architect; if still unresolved after two cycles, escalate as an open risk with a named decision owner.
 - **Novel vulnerability class outside standard rules:** document it, prototype a detection rule, and route to the Security Architect for ratification before making it a permanent gate.
 - **Leaked secret or Critical exposure found:** report immediately with the revocation step first — containment precedes code review.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

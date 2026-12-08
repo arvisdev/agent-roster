@@ -36,3 +36,6 @@
 - **Prometheus & Metrics Engineer** — receives: instrumented services, exporter deployment, scrape configs, recording and alerting rules. Package states: the SLIs to implement, the metrics and labels (bounded), the retention window, and the acceptance test (promtool checks pass; rules produce the agreed series). Verdict from me.
 - **OpenTelemetry Tracing Engineer** — receives: tracing scope, sampling policy, and correlation requirements. Package states: which journeys need traces, head or tail sampling, and the acceptance test (traces join to metrics and logs by shared identifiers).
 - **Grafana Dashboard Engineer** — receives: the questions each dashboard must answer, the approved metrics, and the house standards. Package states: audience, panels, variables, and the acceptance test (renders correctly for all environments; no orphaned queries).
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

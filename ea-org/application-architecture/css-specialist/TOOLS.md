@@ -22,3 +22,6 @@
 - **A delegated implementer returns a broken or over-specific selector:** reject with the specific defect (cascade impact, !important, hard-coded hex), re-issue with the corrected package, max 2 retries, then escalate.
 - **Design spec is under-specified (a state or token is missing):** raise it to the UI/UX Designer — style only what's specified, don't guess the experience.
 - **Asset/tooling outage (component library, icon set, or task queue down):** park the artifacts in the Git repo and log the delegation intent so it can be replayed when tooling recovers.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

@@ -21,3 +21,6 @@
 - **In:** feature + technical contracts (Solution Architect / Backend Engineer), the design system & tokens (from the knowledge base), defects and design work packages from delegated workers.
 - **Out:** design specs + work packages to the design task queue; CSS craft handed to the CSS Specialist; technical conflicts raised to the Solution/Backend Architect.
 - **Cadence:** one design work package per surface; the states are verified on the reference viewport before it's called done.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

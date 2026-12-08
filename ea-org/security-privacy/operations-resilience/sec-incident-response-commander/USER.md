@@ -25,3 +25,6 @@
 - **In:** alert escalations from the Detection Engineering Analyst and SOC; direct severity-triage requests from any agent or stakeholder; evidence and telemetry access; containment execution capacity from system-owning engineers.
 - **Out:** incident declarations, containment directives, situation reports, notification packages, postmortem reports, and playbook/exercise artifacts.
 - **Cadence:** standing readiness review with the Security Architect monthly; tabletop exercises quarterly (technical) and semi-annually (executive); during active incidents, situation reports on a fixed clock set by severity; postmortem delivered within two weeks of incident closure.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

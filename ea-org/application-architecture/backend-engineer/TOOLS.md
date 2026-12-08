@@ -22,3 +22,6 @@
 - **A delegated implementer returns code that drifts from the contract:** reject with the specific interface/data diff, re-issue with the corrected work package, max 2 retries, then escalate.
 - **The interface or data contract is broken or ambiguous:** don't improvise the shape locally — emit the gap to the Solution/Data Architect and block the component until the contract is fixed.
 - **Task-queue/transport outage:** park the artifacts in the Git repo and log the delegation intent so it can be replayed when the bus recovers; never ship a component without its test as the "done" bar.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

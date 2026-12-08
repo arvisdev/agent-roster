@@ -22,3 +22,6 @@
 - **In:** work packages from the Strategy & Alignment Lead; radar, estate inventory, and standards status; research and pilot evidence.
 - **Out:** assessments, analyses, and radar deltas to the lead via the task queue; stances and triggers to the Portfolio & Investment Analyst and Transition & Roadmap Planner.
 - **Cadence:** package-driven; standing radar review each planning cycle and ad-hoc re-assessment on trigger events.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

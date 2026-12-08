@@ -24,3 +24,6 @@
 - **Emergency credential revocation needed during a live incident:** execute the pre-designed emergency revocation path (vault kill-switch, federated session revocation) within the Incident Response Commander's containment directive and record every action in the incident log.
 - **Identity provider or vault outage:** fail over to the documented break-glass procedure — named break-glass accounts with recorded sessions and post-event review; every use triggers an after-action entry within 24 hours.
 - **Recertification uncovers an entitlement no owner will claim:** suspend the access immediately (it has no justification by definition), then investigate whether it reflects a missing role definition or an orphaned system; never let unowned access persist pending analysis.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

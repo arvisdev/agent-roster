@@ -23,3 +23,6 @@
 - **In:** work packages and tiers (technology-architecture-lead), topology and IaC (platform-cloud-engineer), monitoring/capacity data from the platform, incident findings from on-call.
 - **Out:** resilience designs and runbooks to Git; drill coordination and findings on the task queue; risk escalations and cost options to the lead and principal.
 - **Cadence:** design on each work package, verification by executed drill on a fixed schedule, capacity review on a monthly cadence — resilience is rehearsed, not remembered.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

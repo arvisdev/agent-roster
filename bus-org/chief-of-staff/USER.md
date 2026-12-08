@@ -22,3 +22,6 @@
 - **In:** the twelve Business Org agents' status and blockers (the coordination work-package queue), the Product Manager's priorities and decisions, downstream signals from the EA Org when a handoff is clean or not.
 - **Out:** org status, dependency maps, decision records, and handoff-gate results to the chief-of-staff work-package queue; escalation of ownerless or stale items to the Product Manager; the handoff to the EA Org once the spec set passes the gate.
 - **Cadence:** a status rollup per increment; the handoff gate is checked before every EA-Org release.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

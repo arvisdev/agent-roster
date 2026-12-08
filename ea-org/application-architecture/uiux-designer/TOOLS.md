@@ -22,3 +22,6 @@
 - **A delegated worker returns a spec that's under-specified (a state or token missing):** reject with the specific gap, re-issue with the corrected package, max 2 retries, then escalate.
 - **The task or a technical contract is ambiguous:** don't guess the experience locally — emit the question to the Solution/Backend Architect or the Business Org, and block the surface until it's answered.
 - **Task-queue outage:** park the artifacts in the Git repo and log the delegation intent so it can be replayed when the bus recovers; never ship a spec that's missing the states a real user will meet.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

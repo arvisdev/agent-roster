@@ -22,3 +22,6 @@
 - **In:** business intent and priorities (the product role), the captured/structured first-draft requirements (the requirements role), compliance constraints (the compliance role), domain ground truth (the domain role), open requirements questions from spawned workers (the business-requirements work-package queue).
 - **Out:** the spec-ready requirements set + traceability matrix to the business-requirements work-package queue; the set handed to the behavioral-spec Specialist for the behavioral spec; completeness gaps and open items raised to the product; conflicts with compliance routed to the compliance role.
 - **Cadence:** one requirements increment per capability; the completeness and trace checks run as the spec is being written, so the behavioral-spec Specialist isn't filling in my gaps at the last minute.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

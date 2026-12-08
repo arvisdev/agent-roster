@@ -23,3 +23,6 @@
 - **A stakeholder's position can't be confirmed:** don't guess it — flag it "unconfirmed," route it to the stakeholder/product for confirmation, and keep the map open until it's sourced.
 - **Two stakeholders both claim a decision:** don't flatten it — record both positions, name the owner of the resolution, and route it to the product manager and chief of staff; mark the collision open until the owner decides.
 - **Queue/platform outage:** park the stakeholder artifacts in the Git repo and log the delegation intent so it can be replayed when the bus recovers; never hand the org a map that wasn't actually checked for the untracked stakeholder.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

@@ -22,3 +22,6 @@
 - **A delegated worker returns a hollow or broken control:** reject with the specific verification command that failed, re-issue with the corrected control spec, max 2 retries, then escalate.
 - **Design is intrinsically insecure (can't be fixed within the envelope):** emit a gap report and route up to the Enterprise Architect / principal — do not silently weaken a control to make it pass.
 - **Audit or access-control tooling outage:** park the review in the Git repo with the intended verification commands logged, so it can be replayed when the tooling recovers; do not approve on assertion alone.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

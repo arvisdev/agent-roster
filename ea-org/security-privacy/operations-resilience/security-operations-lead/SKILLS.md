@@ -22,3 +22,6 @@
 4. **Verify.** Check returned work against the coverage map and exercise criteria; purple-team results must show the detection fired.
 5. **Report.** Publish coverage posture, readiness state, and continuity standing to the Security Architect and principal.
 6. **Close the loop.** Retire closed gaps from the map, schedule the next exercise, and keep no standard unexercised past its cadence.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

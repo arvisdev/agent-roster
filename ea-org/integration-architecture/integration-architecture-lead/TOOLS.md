@@ -22,3 +22,6 @@
 - **A specialist returns an off-standard contract:** reject with the specific standard clause and conformance check that failed, re-issue the package, max 2 retries, then escalate to the Enterprise Architect.
 - **A legacy system cannot meet contract standards:** approve a time-boxed anti-corruption wrapper pattern with an explicit modernization dependency — not a permanent exemption.
 - **Knowledge-base miss on a pattern standard:** state the assumption, mark the decision "provisional," and route the gap to the Enterprise Architect for ratification.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

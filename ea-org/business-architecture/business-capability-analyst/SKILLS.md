@@ -29,3 +29,6 @@
 - [ ] The traceability matrix is complete in both directions; orphans are listed, not omitted.
 - [ ] Gap register entries carry business consequence and risk, ranked — not an unordered list.
 - [ ] Version delta notes explain what changed from the previous map and why.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

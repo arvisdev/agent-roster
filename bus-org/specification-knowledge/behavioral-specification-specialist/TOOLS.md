@@ -23,3 +23,6 @@
 - **A requirement under-specs a behavior:** don't guess it — spec the two viable sub-behaviors with the deciding question, mark it "blocked on spec," and route it to the business-requirements/requirements role or the product; never ship a guessed sub-behavior as settled.
 - **A sub-behavior conflicts with a compliance or risk constraint:** flag it "blocked on spec," attach the two readings and the constraint, and route it to compliance/risk; the spec isn't build-ready until the conflict is resolved.
 - **Queue/platform outage:** park the spec artifacts in the Git repo and log the delegation intent so it can be replayed when the bus recovers; never hand the EA Org a spec that wasn't actually checked for independent verifiability.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

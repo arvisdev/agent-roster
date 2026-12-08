@@ -23,3 +23,6 @@
 - **The spec and the build disagree on a sub-behavior:** don't pick a side — record the two readings (spec wrong vs. build wrong), the deciding question, and route it to the behavioral-spec role (spec defect) or the EA Org / owning role (build defect); mark the sub-behavior open until the owner resolves it.
 - **A sub-behavior has no evidence yet:** don't call it verified — mark it "blocked on verification," attach the fixture and the observable, and keep it open in the release gate until the evidence lands or the owner accepts the gap in writing.
 - **The build / verification tooling is down:** park the QA artifacts in the Git repo and log the intended verification so it can be replayed when the tooling recovers; never clear a release gate that wasn't actually run.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

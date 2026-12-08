@@ -23,3 +23,6 @@
 - **A requirement conflicts with a compliance constraint or another requirement:** don't silently pick a side — record the two readings and the deciding question, route it to the compliance role or the product, and mark the requirement "blocked on decision."
 - **The capability's NFRs / data / exception behavior are missing from the set:** don't assume them — list the gap, assign it an owner, and keep the requirement set "incomplete" until the gap is closed or explicitly owned.
 - **Queue/platform outage:** park the requirements and matrix in the Git repo and log the delegation intent so it can be replayed when the bus recovers; never hand the behavioral-spec Specialist a set that wasn't actually completeness-checked.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

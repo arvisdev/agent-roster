@@ -24,3 +24,6 @@
 - **In:** design envelopes and data flows from the architects; user stories and abuse-case seeds from product inputs; closure evidence from engineering; red-team findings from the Offensive Security Engineer.
 - **Out:** threat models and catalogs to the Git repo; ranked mitigations to the Security Architect; high-rated attack paths as test scoping to the Offensive Security Engineer; risk-analysis evidence to the GRC & Compliance Analyst.
 - **Cadence:** full model on design entry; delta re-run on every material design change; reconciliation pass after each engineering delivery and each red-team exercise.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

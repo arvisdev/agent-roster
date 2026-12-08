@@ -23,3 +23,6 @@
 - **IaC state divergence or corruption:** halt applies for the affected stack, reconcile from the last verified state, document the incident, and repair the drift at its source.
 - **A required capability is missing from the platform standard:** implement nothing off-standard silently — raise an exception request with cost/failure-mode impact and wait for the lead's verdict.
 - **Cloud provider outage or API quota limits:** sequence applies by blast radius (stateless first), park pending changes as reviewed plans in the repo, and re-run verification when service recovers.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

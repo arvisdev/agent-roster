@@ -23,3 +23,6 @@
 - **The spike can't run (platform/tooling access down):** don't guess the verdict — mark it "need-a-spike," attach the spike spec and the owner, and park the artifact in the Git repo; the verdict is not closed until the experiment actually runs on the real stack.
 - **The cost is genuinely uncertain:** label it "estimated," not "measured," and route the data-gathering decision to the owner; keep the capability "need-more-data" until the estimate is grounded.
 - **A "sandbox-works" result doesn't transfer to the host platform/the real stack:** don't green-light it — record the gap as the binding constraint and keep the verdict "infeasible-on-platform" until the spike runs on the real stack; never ship a verdict that wasn't tested where it'll run.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

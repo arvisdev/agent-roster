@@ -1,6 +1,9 @@
 # Agent Domain Map
 
-A functional-domain view of the 94 agent definitions in this roster
+Every agent definition in this roster carries a standing rule: AI output
+must be reviewed by a human reviewer before any action is taken on it (agents
+can drift, hallucinate, or fabricate; an unreviewed artifact is not a
+deliverable). A functional-domain view of the 94 agent definitions in this roster
 (`bus-org` 12, `ea-org` 46, `legal-org` 14, `ephemeral-org` 22). The
 SDLC organizations are not 80 unrelated roles: they are **three views of
 one SDLC organization** — a standing

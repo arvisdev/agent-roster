@@ -24,3 +24,6 @@
 - **In:** vendor onboarding requests with data scope (business owners); contract drafts for security-clause review (legal/procurement); monitoring alerts and breach intel (feeds); component findings and SBOM requests (Application Security Engineer); program priorities (Security Architect).
 - **Out:** decision records and assessment reports (business owners and Security Architect); security schedules (legal/procurement); register updates and evidence extracts (compliance & audit); escalations on material vendor risk (Security Architect).
 - **Cadence:** assessment on every onboarding request; monitoring triage weekly; register review quarterly or on material events; re-assessment at contract renewal or on any upstream change to a tier-1 vendor.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

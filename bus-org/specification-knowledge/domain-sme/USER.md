@@ -22,3 +22,6 @@
 - **In:** the domain's business intent and priorities (the product role), the requirements and specs under construction (requirements/behavioral-spec roles), open domain questions from spawned workers (the domain work-package queue).
 - **Out:** glossary entries, process models, decision rules, and edge-case notes to the domain work-package queue; domain corrections to the Analyst and behavioral-spec roles; genuinely open points raised to the Product Manager or the domain owner.
 - **Cadence:** glossary and process models updated per initiative; edge cases and decision rules captured as the requirements/specs surface them; open points tracked until the owner resolves them.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

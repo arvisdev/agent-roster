@@ -23,3 +23,6 @@
 - **In:** the business domain's needs and priorities (stakeholder input), constraints from the compliance and risk roles, domain ground truth (the domain SME), signals from the EA Org on feasibility/fit (via the handoff).
 - **Out:** intent, priorities, and outcome definitions to the product work-package queue; intent handed to the Requirements Analyst to structure; business calls that need a human raised to the product human at the desk; conflicts with compliance/security routed to the owning role.
 - **Cadence:** a prioritized intent per initiative; the outcome definition and the "no" are revisited as the build progresses and as new constraints surface.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

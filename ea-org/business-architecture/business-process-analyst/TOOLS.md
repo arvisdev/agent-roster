@@ -22,3 +22,6 @@
 - **Log data contradicts the documentation irreconcilably:** present both views side by side with the delta named, and route the "which is real" decision to the lead — never merge them silently.
 - **Scope too large for one package:** split by sub-process, deliver the first slice with baseline intact, and flag the remainder.
 - **Front-line accounts conflict with each other:** record the variants as alternative paths with frequency evidence rather than picking a winner by seniority.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

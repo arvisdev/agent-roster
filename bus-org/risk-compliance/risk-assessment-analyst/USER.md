@@ -22,3 +22,6 @@
 - **In:** the business intent and the requirements/spec under construction (product/requirements/behavioral-spec roles), the compliance and security controls that count as mitigations (the compliance and security roles), open risk questions from spawned workers (the risk work-package queue).
 - **Out:** the risk register, the sizing, the mitigation/acceptance records, and the trigger definitions to the risk work-package queue; top-risk mitigations handed to the requirements and behavioral-spec roles; an acceptance raised to the owning authority when we're not mitigating; a "blocked on risk decision" flag on any artifact that touches an unowned top risk.
 - **Cadence:** the register refreshes per initiative and whenever a new requirement surfaces; mitigations and acceptances are tracked to closure; an accepted risk stays open in the register with its owner and residual until it's retired or re-decided.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

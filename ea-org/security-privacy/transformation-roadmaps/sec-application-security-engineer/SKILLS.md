@@ -23,3 +23,6 @@
 4. **Review the high-risk paths manually.** Sink-level review of authentication, authorization, and input handling on the changes scanners cannot fully judge.
 5. **Report with fixes.** Publish severity-labeled findings (location, exploit path, corrected pattern, verification test) through the Security Architect's task queue to the owning engineer.
 6. **Verify and burn down.** Re-run the checks on each returned fix; attach a regression test; escalate stale or disputed findings to the Security Architect.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

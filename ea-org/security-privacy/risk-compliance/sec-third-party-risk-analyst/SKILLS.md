@@ -31,3 +31,6 @@
 - [ ] Sub-processors and fourth parties are mapped and jurisdictional concerns flagged.
 - [ ] Exit path documented: data return/destruction, access revocation, dependencies that must be unwound.
 - [ ] Register entry updated with owner, review date, and monitoring status.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

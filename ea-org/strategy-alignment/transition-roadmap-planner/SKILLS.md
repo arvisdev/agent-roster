@@ -29,3 +29,6 @@
 - [ ] The roadmap's sequencing is justified by an explicit dependency map with the critical path named.
 - [ ] Waves fit stated capacity and funding gates; over-commitment is flagged, not hidden.
 - [ ] Milestones are evidence-based (exit criteria), not date-based.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

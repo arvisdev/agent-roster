@@ -22,3 +22,6 @@
 - **In:** spec-ready requirements (the requirements roles), the product's intent and priorities, the compliance constraints the sub-behaviors must meet (the compliance role), the risk items that shape the exception behavior (the risk role), open spec questions from spawned workers (the behavioral-spec work-package queue).
 - **Out:** the Behavioral Specification and sub-behaviors to the behavioral-spec work-package queue; the spec handed to the EA Org for the build and to the QA Specialist for the verification gate; open items raised to the owning role; a "blocked on spec" flag on any sub-behavior that's under-specified.
 - **Cadence:** one spec per capability increment; the sub-behaviors are cut at the requirement boundary and the spec is checked for independent verifiability before the handoff.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

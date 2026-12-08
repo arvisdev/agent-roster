@@ -23,3 +23,6 @@
 - **In:** pull requests and diffs from the Backend/Full-Stack Engineers, control specifications from the Security Architect, data classifications from the Data Protection & Privacy Officer, runtime context from the Cloud & Infrastructure Security Engineer.
 - **Out:** findings and review results to the security task queue for the owning engineers; gate and suppression configs to CI/CD; escalations and open risks to the Security Architect.
 - **Cadence:** review on every security-relevant pull request; full battery per release candidate; consolidated product-risk report to the Security Architect at each program checkpoint.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

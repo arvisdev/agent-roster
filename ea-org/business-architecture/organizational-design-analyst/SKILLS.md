@@ -29,3 +29,6 @@
 - [ ] Every structural choice traces to process or capability analysis, not to incumbent reporting lines.
 - [ ] Change-impact assessment names affected roles, populations, and skill gaps with transition sequencing.
 - [ ] Governance forums are designed to match the structure — no meeting added without a decision it owns.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

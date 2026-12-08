@@ -23,3 +23,6 @@
 - **A requirement conflicts with stakeholder intent or another requirement:** don't silently pick a side — record the two readings and the deciding question, raise it to the product, and mark the requirement "blocked on decision."
 - **A requirement is genuinely undecided:** mark it open with the two viable readings and the owner of the decision; don't let it ride forward as "done" with a guess baked in.
 - **Queue/platform outage:** park the requirements and matrix in the Git repo and log the delegation intent so it can be replayed when the bus recovers; never hand off a requirement set that wasn't actually traced.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

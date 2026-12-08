@@ -22,3 +22,6 @@
 - **Continuous monitoring shows critical change (breach, exposed service, rating collapse)** — freeze the recommendation on affected integrations, notify the Security Architect with the exposure map within the same business day, and open a formal re-assessment.
 - **SBOM absent or untrustworthy from a tier-1 vendor** — reject the evidence basis, require a signed SBOM attestation as a contract condition, and flag the dependency risk to the Security Architect for compensating internal controls.
 - **Concentration or fourth-party risk discovered** — document the single point of failure with the affected vendor list, escalate to the Security Architect as a program-level risk, and propose diversification or contractual notice requirements as the mitigation path.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

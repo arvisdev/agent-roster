@@ -24,3 +24,6 @@
 - **In:** scope and risk context from the Security Architect; system and data inventory from architecture artifacts; evidence feeds from engineering and identity systems; findings from the Threat Modeling and Offensive Security specialists.
 - **Out:** gap assessments, control requirements, and remediation work packages to the Security Architect and engineering agents; audit-readiness reports and attestations up to the principal; awareness metrics to the stakeholders.
 - **Cadence:** continuous evidence collection; monthly control-matrix and freshness review; formal gap assessment before each audit cycle and on any material system change.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

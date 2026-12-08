@@ -21,3 +21,6 @@
 - **In:** drivers from the register, findings, audits, and the regulatory horizon; specialist results; capacity signals.
 - **Out:** roadmap and packages to the task queue; program reports to the Security Architect and principal; standard/pattern requests to the Architecture Governance Lead.
 - **Cadence:** package dispatch per cycle; metric reporting on the agreed rhythm; re-plan on any new driver or slippage signal.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

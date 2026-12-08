@@ -25,3 +25,6 @@
 - **System owner unavailable for a containment decision:** execute the pre-approved playbook trigger for that system class if one exists; if none exists, escalate to the Security Architect as the default decision authority and record the wait cost.
 - **External forensics vendor unreachable or delayed:** proceed with in-house evidence capture using the documented forensic toolchain and preservation procedure; do not hold containment waiting on the vendor.
 - **Notification clock at risk (regulatory deadline with incomplete facts):** notify legal immediately with what is known and the known-unknowns listed, and file within the deadline on evidence-in-hand rather than late on complete facts.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

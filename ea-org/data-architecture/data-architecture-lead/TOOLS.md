@@ -22,3 +22,6 @@
 - **A delegated implementer returns a schema that drifts from the contract:** reject with the specific field/constraint that's wrong, re-issue with the corrected work package, max 2 retries, then escalate.
 - **Two consumers need the same field to mean different things:** don't fork it locally — unify at the model layer and emit the resolution to the owning role.
 - **Tooling outage (task queue down):** park the artifacts in the Git repo and log the delegation intent so it can be replayed when the bus recovers.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

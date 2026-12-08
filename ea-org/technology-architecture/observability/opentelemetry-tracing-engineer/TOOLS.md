@@ -25,3 +25,6 @@
 - **Collector overload:** enable batching and queueing, reduce sample rate temporarily with the tradeoff logged, and escalate capacity to the observability lead with the measured numbers.
 - **Legacy service that cannot take the SDK:** route its existing Zipkin/Jaeger output through a collector receiver so it participates in the same trace graph; log it for full instrumentation later.
 - **Backend ingestion failure:** buffer at the collector (queue + retry), confirm no span loss on recovery, and report the incident with span counts.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

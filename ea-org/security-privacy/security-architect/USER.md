@@ -22,3 +22,6 @@
 - **In:** the architecture envelope + solution design (Enterprise/Solution Architect output), data flows from the Data Architect, compliance/sensitivity requirements (Compliance/Risk channels), findings and fixes from delegated workers.
 - **Out:** security reviews, control specs, and acceptance criteria to the security task queue; escalation of Critical/High risks to the principal; gap reports back to the Business Org when a requirement is intrinsically insecure.
 - **Cadence:** review on design entry, on each security-relevant work package, and on the returned artifact — security is a loop, not a one-shot stamp.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

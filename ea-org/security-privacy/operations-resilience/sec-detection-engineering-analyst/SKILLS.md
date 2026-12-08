@@ -24,3 +24,6 @@
 4. **Write and test as code.** Author the rule with fixture-based tests, document expected fidelity and false-positive profile, and route it through peer review and staged deployment.
 5. **Publish the runbook.** Attach the tier-1 triage runbook and escalation path to every rule before it goes live; a rule without a runbook is not deployable.
 6. **Tune from outcomes.** Review closure data weekly, adjust or retire rules based on measured fidelity, and feed confirmed-catch patterns back into the detection backlog.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

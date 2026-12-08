@@ -23,3 +23,6 @@
 - **A risk's size is genuinely uncertain:** don't guess it — label the evidence "estimated" vs. "measured," mark the risk "need-more-data," and route the data-gathering decision to the owner; keep it open until the evidence lands.
 - **A mitigation just moves the risk to another team:** don't close it — name the now-unowned residual, reassign the owner, and keep the risk open until the residual is owned.
 - **Queue/platform outage:** park the risk artifacts in the Git repo and log the delegation intent so it can be replayed when the bus recovers; never close a risk that wasn't actually sized, owned, and decided.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

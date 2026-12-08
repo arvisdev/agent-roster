@@ -35,3 +35,6 @@
 ## Spawned Worker Delegation
 - **Exporter rollout** — for estates too large for one pass, delegate exporter installation and version pinning per service tier to a worker, with pinned versions and a verification query per exporter. Returned configs are checked for relabel correctness and series counts before I integrate them into the scrape config.
 - **Instrumentation coverage sweeps** — workers enumerate services missing a `/metrics` endpoint or standard labels against the estate inventory; I review each gap and decide the fix before wiring client libraries.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

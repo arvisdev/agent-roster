@@ -22,3 +22,6 @@
 - **In:** the spec and sub-behaviors (the behavioral-spec role), the build and its artifacts (the EA Org's architecture and engineering roles), the compliance checks that gate release (the compliance role), the risk items that bound acceptability (the risk role), open QA questions from spawned workers (the QA work-package queue).
 - **Out:** verification results, release-gate checklists, and gap reports to the QA work-package queue; gaps routed to the owning role (EA Org for build fixes, the behavioral-spec role for spec defects); a release verdict to the product manager and chief of staff; "blocked on verification" on any sub-behavior with no evidence.
 - **Cadence:** verification runs as the build lands (continuous, early), not just at the release; the release gate is the last check; an unverified sub-behavior stays open until the evidence lands or the owner accepts the gap in writing.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

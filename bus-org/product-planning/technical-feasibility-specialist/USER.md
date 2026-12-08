@@ -22,3 +22,6 @@
 - **In:** the business intent and the requirement/spec under construction (product/requirements/behavioral-spec roles), the risk and compliance context that bounds what's acceptable (risk/compliance roles), open feasibility questions from spawned workers (the feasibility work-package queue).
 - **Out:** verdicts, spike reports, cost/effort estimates, and constraint analyses to the feasibility work-package queue; buildable/not-buildable calls handed to the requirements and behavioral-spec roles; the "need-a-spike" decision routed to the product/owner; the binding constraints shared with the Solution Architect.
 - **Cadence:** a verdict per capability; the spike runs early (requirements stage) and again if the constraint or the capability changes; a "need-a-spike" item stays open until the experiment lands and the verdict is recorded.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

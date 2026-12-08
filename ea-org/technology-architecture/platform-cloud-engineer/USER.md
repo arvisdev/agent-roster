@@ -23,3 +23,6 @@
 - **In:** work packages and standards (technology-architecture-lead), verification criteria from resilience/security reviews, capability requests from engineering teams.
 - **Out:** IaC modules and environment changes via the Git/IaC pipeline; artifact returns with evidence on the task queue; exception requests up to the lead.
 - **Cadence:** build on each work package, verify on every apply, drift reconciliation on a fixed cadence — the platform is maintained in a loop, not launched once.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

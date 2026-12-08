@@ -22,3 +22,6 @@
 - **Design artifact is incomplete or ambiguous:** stop the review with a specific completeness gap list instead of reviewing an assumption.
 - **Finding exceeds my scope (novel architecture risk):** flag it for the Threat Modeling Specialist and note the escalation in the report.
 - **Tooling outage (queue or scanners down):** park the report in the Git repo with intended checks logged so it can be completed when tooling recovers.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

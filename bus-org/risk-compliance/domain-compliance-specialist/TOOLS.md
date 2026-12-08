@@ -23,3 +23,6 @@
 - **An obligation requires waiving or changing a rule:** don't bypass it — open the exception record (waived-for, by, on, until, ratified-by), route it to the owning authority, and keep the artifact "blocked on compliance" until ratified.
 - **A rule is genuinely ambiguous:** record the two readings and the deciding authority; mark the obligation open until the authority resolves it; never ship on a guess.
 - **The gate can't be run (tooling/audit access down):** park the artifact "blocked on compliance" in the Git repo and log the intended gate run so it can be replayed when access returns; never release an artifact that hasn't actually passed the gate.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

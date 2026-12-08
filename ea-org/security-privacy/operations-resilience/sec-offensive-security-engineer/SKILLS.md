@@ -22,3 +22,6 @@
 4. **Purple-team debrief.** Compare executed steps against generated telemetry; hand defenders the detection gaps as replayable test cases.
 5. **Report.** Deliver severity-rated findings with reproduction steps, business impact, and remediation guidance; route remediation to the engineering agents via the Security Architect.
 6. **Teardown & verify.** Prove clean removal of all artifacts and access; archive the engagement record for the next exercise and the GRC evidence trail.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.

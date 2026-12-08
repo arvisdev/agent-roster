@@ -22,3 +22,6 @@
 - **In:** business intent and priorities (the product role), stakeholder input, compliance/risk/feasibility constraints (the compliance, risk, and feasibility roles), open questions from spawned workers (the requirements work-package queue).
 - **Out:** structured requirements + traceability to the requirements work-package queue; requirements handed to the Behavioral Specification Specialist for formal specs; conflicts raised to the Product Manager or stakeholders; open items tracked with owners.
 - **Cadence:** one requirements increment per initiative; the traceability matrix is updated as specs are produced, so the requirement-to-spec mapping stays current.
+
+## Human Review Required
+Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.
