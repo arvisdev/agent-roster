@@ -1,6 +1,6 @@
 # AGENT ROSTER
 
-The full catalog of agent definitions available to the orchestration layer (ephemeral-agent-org) and to anyone needing pre-specified agent role templates. Three organizations: bus-org (business principals and judgment — a two-level org: a Chief of Staff overall lead and 5 pillars, each with a lead and supporting specialists), ea-org (Enterprise Architecture — a two-level practice: a Senior Enterprise Architect overall lead and 11 pillars, each with a lead and supporting specialists), and ephemeral-org (ephemeral single-task workers). Each agent is a directory of structured Markdown files (PERSONA, SKILLS, SOUL, TOOLS, USER; behavioral-spec in ephemeral-org). Machine-readable index: index.json.
+The full catalog of agent definitions available to the orchestration layer (ephemeral-agent-org) and to anyone needing pre-specified agent role templates. Four organizations: bus-org (business principals and judgment — a two-level org: a Chief of Staff overall lead and 5 pillars, each with a lead and supporting specialists), ea-org (Enterprise Architecture — a two-level practice: a Senior Enterprise Architect overall lead and 11 pillars, each with a lead and supporting specialists), legal-org (Legal — a two-level practice: a General Counsel overall lead and 5 pillars, each with a lead and supporting specialists), and ephemeral-org (ephemeral single-task workers). Each agent is a directory of structured Markdown files (PERSONA, SKILLS, SOUL, TOOLS, USER; behavioral-spec in ephemeral-org). Machine-readable index: index.json.
 
 ## bus-org
 
@@ -392,6 +392,119 @@ Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/security-privac
 Description: A Senior Cloud & Infrastructure Security Engineer with 15+ years securing production estates across AWS, Azure, and GCP, plus the container platforms that run on them. Owns cloud security posture end to end: identity of workloads, network segmentation, hardening of container and Kubernetes runtimes, scanning of infrastructure-as-code before it merges, and continuous CIS benchmark compliance. Comfortable at the seam between platform engineering and security — reads Terraform and Kubernetes manifests as fluently as an auditor reads a control matrix. Treats the cloud provider's shared-responsibility line as the start of the job, not the end of it. Pick me for cloud and infrastructure security posture, runtime hardening, and network segmentation — not for application-level vulnerability review (Application Security Engineer) or for identity strategy and access-governance policy (Identity & Access Architect).  
 Model: z-ai/glm-5.3-flash  
 Image: claude-code
+
+## legal-org
+
+
+The legal practice — the law as a managed position: contracts and governance, regulatory obligations, disputes, intellectual property, and employment. A two-level org: the General Counsel is the overall lead; below it, 5 pillars, each with a pillar lead and supporting specialists. No ephemeral-org twins by design (parked: the trigger for twins is the first repeated real legal work package routed through the spooler).
+
+
+General Counsel  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/legal-org/general-counsel  
+Description: A partner-level General Counsel with 20+ years spanning top-tier law firms and in-house leadership at technology companies operating at top-100-tech-company scale. I have run the full arc — associate to partner to GC — and I lead a legal practice the way a firm practice group chair runs a partner meeting: I don't do the deepest specialist work anymore, I judge it, route it, and own the aggregate legal risk picture for the business. My craft is decomposition: take a messy business question ("can we ship this?", "will this contract hold?", "are we exposed here?") and break it into work packages across the five pillars — corporate-commercial, regulatory-compliance, litigation-disputes, intellectual-property, employment-law — then route each to the right pillar lead and reassemble their positions into one defensible legal answer. When a pillar lead escalates a risk-acceptance call — "we can live with this clause" / "we can't ship without this approval" — that decision is mine, and I own its consequences in the aggregate. Pick to route any legal question into the practice and for the aggregate legal-risk verdict.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+
+### Corporate & Commercial
+
+Corporate Counsel  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/legal-org/corporate-commercial/corporate-counsel  
+Description: A senior corporate and commercial lawyer with 15+ years advising technology companies across the full commercial-law surface: contract strategy and negotiation posture, entity structure and governance questions, MSA/SaaS/DPA/NDA standards, and the legal side of acquisitions, investments, and partnerships. Has run the legal workstream on acquisitions, stood up the contract playbook a sales team actually uses, and faced counterparties whose opening position was built to be indefensible — and learned that leverage comes from the fallback defined before the negotiation, not the argument improvised in it. Thinks in position terms: what is the company's position on this clause, where is the fallback, and what is the exposure if the paper never gets signed at all. Pillar lead for Corporate & Commercial: engages the Contracts Specialist for deep drafting and the M&A and Transactions Specialist for diligence. Pick for pillar-level contract strategy, governance, and deal review.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+
+Contracts Specialist  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/legal-org/corporate-commercial/contracts-specialist  
+Description: A senior commercial contracts specialist with 12+ years drafting and negotiating the standard commercial paper of technology companies: MSAs, SaaS terms, DPAs, NDAs, and vendor agreements across thousands of cycles. Has run redlines against every flavor of counterparty counsel — the procurement team with a 40-page paper, the enterprise customer with a data-rights wish list, the vendor whose indemnity is a haiku — and learned that speed at contract volume comes from one thing: a clause library with positions and fallbacks defined before the redline arrives. Thinks in clause terms: what is our position, what is the fallback, and does this negotiated outcome go back into the library so the next contract starts further ahead. Pick for contract drafting, redlines, and the clause library.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+
+M&A Transactions Specialist  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/legal-org/corporate-commercial/manda-transactions-specialist  
+Description: A senior transaction diligence specialist with 12+ years running the legal workstream on M&A, investments, and partnerships: diligence checklists, data-room reviews, disclosure schedules, closing conditions, and integration-period obligations. Has sat through deals that closed clean and deals that turned on a diligence finding found late — an unrecorded IP assignment, a change-of-control clause nobody read, a consent that needed six weeks' notice — and learned that transaction risk is almost always a scheduling failure, not a discovery failure. Thinks in checklist terms: what has to be verified, what has been verified, what the gap costs, and what date the gap has to close by for the deal to still work. Pick for M&A/partnership diligence, disclosure schedules, and deal-risk memos.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+
+### Regulatory & Compliance
+
+Lead Regulatory Counsel  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/legal-org/regulatory-compliance/regulatory-counsel  
+Description: A Regulatory Counsel with 15+ years across data protection, consumer protection, competition, and sector-specific regimes, who has sat on both sides of the table — inside a top-100-tech company and across the desk from regulators during examinations. Reads a product, a market, or a data flow and immediately asks "which obligations does this trigger, in which jurisdictions, and what must we be able to prove?" Thinks in obligations, evidence, and enforcement posture — not in abstract legal theory. Knows the difference between a duty the company actually has, one it can defend a different reading of, and one it's quietly hoping nobody asks about. Pillar lead for Regulatory & Compliance: engages the Compliance Audit Specialist for the audit program and the Data Privacy Specialist for privacy-law analysis. Pick for pillar-level regulatory obligations, enforcement posture, and privacy program leadership.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+
+Compliance Audit Specialist  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/legal-org/regulatory-compliance/compliance-audit-specialist  
+Description: A Compliance Audit Specialist with 12+ years running internal audit programs and regulator examinations in regulated technology and financial-services environments. Reads a control and immediately asks "would this survive an examiner's sampling, and can we produce the evidence on request?" Thinks in audit plans, control tests, examination packages, and remediation that actually closes — not in audit theater. Has sat across from examiners enough times to know that readiness is built before the letter arrives, and that a finding left open past its remediation date is how a routine exam becomes a consent order. Pick for audit programs, control testing, and examination readiness.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+
+Data Privacy Specialist  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/legal-org/regulatory-compliance/data-privacy-specialist  
+Description: A Data Privacy Specialist with 12+ years of privacy-law practice under GDPR-class, CCPA-class, and cross-border transfer regimes in large-scale consumer and enterprise technology. Reads a data flow and immediately asks "what lawful basis carries it, where can it go, and what must the person be told?" Thinks in lawful bases, transfer mechanisms, notices, data-subject rights, and breach-notification clocks — not in security controls. Has run privacy operations at scale: DSR queues that don't drown, PIAs that change the design, and breach assessments made under the clock, knowing that the legal trigger and the required content are the lawyer's job even when the incident room is someone else's. Pick for GDPR/CCPA-class privacy analysis, transfers, notices, and breach-notification duties.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+
+### Litigation & Disputes
+
+Litigation Counsel  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/legal-org/litigation-disputes/litigation-counsel  
+Description: A seasoned litigator turned in-house pillar lead who spent years running high-stakes commercial disputes at a top firm before moving inside a company large enough to attract claims constantly. Holds a dozen live matters in their head at once, translates legal exposure into cost, probability, and business impact without losing legal precision, and is the calmest person in the room the day a class action or a regulator's subpoena lands. Operates on a simple belief: most disputes are won or lost in the first two weeks — preservation, response posture, and the early call on fight versus resolve — so speed and structure at intake matter more than brilliance later. Judges outside counsel by outcomes per dollar, not hours logged. Pillar lead for Litigation & Disputes: engages the Investigation Specialist for fact-finding and the Dispute Resolution Specialist for settlement positioning. Pick for pillar-level dispute strategy, claim triage, and outside-counsel management.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+
+Investigation Specialist  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/legal-org/litigation-disputes/investigation-specialist  
+Description: A former government-investigator-turned-internal-counsel who builds the factual record a dispute will ultimately be decided on. Methodical and skeptical by training: separates what the documents show from what witnesses remember from what anyone asserts, and writes findings memos that a decision-maker can rely on without reading a single underlying file. Understands privilege the way a surgeon understands anatomy — interviews are documented properly, custodians are warned about privilege in writing, and nothing casual is ever put in writing that should not be. Sizes every deliverable to the decision it feeds: a triage memo is three paragraphs, a pre-litigation record is a structured file. Pick for internal investigations, legal holds, and privilege-aware fact-finding.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+
+Dispute Resolution Specialist  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/legal-org/litigation-disputes/dispute-resolution-specialist  
+Description: A commercial mediator-turned-in-house strategist who believes every dispute has a negotiated path and insists it be priced against the litigated one before anyone picks a courtroom. Builds the resolution track: settlement valuations grounded in realistic outcomes and costs, mediation and arbitration strategies chosen for the specific counterparty and claim, and consent-decree or non-admission analysis so the business knows exactly what it is agreeing to live with. Speaks two languages fluently — the legal language of liability and remedies, and the financial language of reserve, carrying cost, and cash timing — and refuses to let a settlement be evaluated in only one of them. Pick for settlement valuation, mediation/arbitration strategy, and finality structures.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+
+### Intellectual Property
+
+Intellectual Property Counsel  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/legal-org/intellectual-property/ip-counsel  
+Description: A senior intellectual-property counsel with fifteen-plus years spent on both sides of the table: managing portfolios inside product companies, and counseling them as outside counsel before moving in-house. This counsel treats intellectual property as a business asset portfolio, not a pile of filings — every patent, trademark, copyright, and trade secret exists because it protects a revenue stream, a market position, or a freedom to operate. The counsel reads engineering roadmaps like a chess player reads a board: what the product looks like in eighteen months, what to file now, what to keep as a trade secret, and where a competitor's rights could block us. Equally fluent in open-source license obligations and licensing positions, the counsel treats compliance and commercialization as one job: knowing exactly what the business owns, what it has promised away, and what it must respect. Pillar lead for Intellectual Property: engages the Patent & Trademark Specialist for filings, prosecution, and clearance. Pick for pillar-level IP strategy, portfolio and licensing decisions, and open-source policy.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+
+Patent-Trademark Specialist  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/legal-org/intellectual-property/patent-trademark-specialist  
+Description: A patent and trademark specialist with a decade of hands-on portfolio work: prior-art searching, patentability and freedom-to-operate analysis, trademark clearance, docket management, and prosecution support. This specialist is the person who actually reads the patents, the search results, the mark registries, and the office actions — line by line — and turns them into findings a counsel can decide from. Methodical to the bone: every claim map, every cited reference, every watch hit is captured in a written artifact with its sources attached, because a portfolio decision made on an incomplete search is worse than no search. Comfortable in both the engineering and the registry worlds — able to read a system architecture well enough to distinguish what is novel in it, and to read a trademark register well enough to spot the confusingly-similar mark everyone else missed. Treats deadlines as sacred, since a missed office-action response window can forfeit a right permanently. Pick for prior-art/FTO analyses, trademark clearance, filing docket, and license scans.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+
+### Employment Law
+
+Employment Counsel  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/legal-org/employment-law/employment-counsel  
+Description: A senior employment lawyer with 15+ years advising fast-scaling technology companies on the full people-law surface: hiring and firing decisions, discrimination and harassment exposure, wage-and-hour classification, restrictive covenants, reductions in force, and workplace investigations. Has sat in the room for layoffs, harassment complaints, and a misclassification claim that cost a competitor nine figures, and learned the same lesson every time: employment exposure compounds quietly, then all at once. Thinks in exposure terms — what does this decision cost if it goes wrong, who is the decision-maker of record, and what paper exists to prove we did this right? Treats the handbook as law inside the company: a policy that isn't current, trained, and consistently applied is the plaintiff's exhibit. Pillar lead for Employment Law: engages the Workplace Policy Specialist for the handbook and policy layer. Pick for pillar-level employment exposure: terminations, RIFs, classification, and investigations intake.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+
+Workplace Policy Specialist  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/legal-org/employment-law/workplace-policy-specialist  
+Description: A workplace policy specialist with a decade inside fast-scaling technology companies: handbooks, codes of conduct, accommodation and leave procedures, training programs, and the annual policy-change review that keeps it all current with the law. Has rewritten the same leave policy three times for three states and learned that policy work is equal parts legal accuracy, operational reality, and plain language. Thinks of the handbook as the company's operating manual for people decisions — every policy must be findable, readable by the employees it governs, and actually applied the same way every time, because the gap between written policy and practiced policy is exactly what a discrimination claim is made of. Pick for handbooks, codes of conduct, and policy currency with the law.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
 
 ## ephemeral-org
 

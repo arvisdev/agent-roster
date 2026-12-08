@@ -1,8 +1,9 @@
 # Agent Domain Map
 
-A functional-domain view of the 80 agent definitions in this roster
-(`bus-org` 12, `ea-org` 46, `ephemeral-org` 22). The roster is not 76
-unrelated roles: it is **three views of one SDLC organization** — a standing
+A functional-domain view of the 94 agent definitions in this roster
+(`bus-org` 12, `ea-org` 46, `legal-org` 14, `ephemeral-org` 22). The
+SDLC organizations are not 80 unrelated roles: they are **three views of
+one SDLC organization** — a standing
 business org, a standing engineering org, and single-task ephemeral clones
 of both. ea-org is organized as a two-level practice: a Senior Enterprise
 Architect overall lead and **11 pillars** (7 domain pillars + 4 sub-pillars
@@ -13,7 +14,23 @@ Analysis, Specification & Knowledge, Risk & Compliance, Operations &
 Quality). `ephemeral-org` is a near 1:1 mirror of the
 standing orgs, with roles collapsed to single-artifact workers whose
 principals are the standing agents (for bus-org, the pillar leads; for
-ea-org, the pillar leads).
+ea-org, the pillar leads). `legal-org` is a standing legal practice —
+the law as a managed position — organized the same two-level way: a
+General Counsel overall lead and **5 pillars**, each with a pillar lead
+and supporting specialists. It is a business-facing practice, not part
+of the SDLC views above. **No ephemeral-org twins by design** (parked
+decision: the trigger for twins is the first repeated real legal work
+package routed through the spooler).
+
+## Pillar structure of legal-org
+
+| Pillar | Lead | Supporting specialists |
+|---|---|---|
+| Corporate & Commercial | corporate-counsel | contracts-specialist, manda-transactions-specialist |
+| Regulatory & Compliance | regulatory-counsel | compliance-audit-specialist, data-privacy-specialist |
+| Litigation & Disputes | litigation-counsel | investigation-specialist, dispute-resolution-specialist |
+| Intellectual Property | ip-counsel | patent-trademark-specialist |
+| Employment Law | employment-counsel | workplace-policy-specialist |
 
 ## Pillar structure of bus-org
 
@@ -62,6 +79,20 @@ Bus-org entries show the pillar: pillar/agent.
 | Integration | — | integration-architecture pillar | — |
 | Observability (metrics/tracing/dashboards) | — | technology-architecture → observability sub-team (lead + 3 specialists) | — |
 | Operations / process improvement | operations-quality: process-improvement-analyst | — | eph-process-improvement-analyst |
+
+## Domain coverage — legal-org
+
+The legal practice covers domains outside the SDLC views; the
+intersections with the standing orgs are named where they exist.
+
+| Domain | legal-org agents | Intersection with standing orgs |
+|---|---|---|
+| Coordination & governance | general-counsel (overall lead) | feeds top legal exposures into the bus-org risk register (risk-assessment-analyst) |
+| Contracts & commercial | corporate-commercial: corporate-counsel (lead), contracts-specialist, manda-transactions-specialist | DPAs carry data-privacy-specialist positions |
+| Regulatory & compliance | regulatory-compliance: regulatory-counsel (lead), compliance-audit-specialist, data-privacy-specialist | bus-org risk-compliance owns business-risk sizing; ea-org security-privacy owns the engineering controls |
+| Disputes & investigations | litigation-disputes: litigation-counsel (lead), investigation-specialist, dispute-resolution-specialist | regulatory enforcement responses stay with regulatory-counsel until they become disputes |
+| Intellectual property | intellectual-property: ip-counsel (lead), patent-trademark-specialist | licensing agreements drafted by contracts-specialist; IP litigation strategy at litigation-counsel |
+| Employment | employment-law: employment-counsel (lead), workplace-policy-specialist | litigation-track investigations run with litigation-disputes; employee-data privacy co-owned with data-privacy-specialist |
 
 ## Human-org alignment (Director of Enterprise Architecture's team)
 
