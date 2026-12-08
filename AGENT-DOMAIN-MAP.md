@@ -20,7 +20,9 @@ General Counsel overall lead and **5 pillars**, each with a pillar lead
 and supporting specialists. It is a business-facing practice, not part
 of the SDLC views above. **No ephemeral-org twins by design** (parked
 decision: the trigger for twins is the first repeated real legal work
-package routed through the spooler).
+package routed through the spooler). Every legal-org artifact
+also carries a mandatory disclaimer — legal information, not legal advice — and
+requires review and approval by a licensed attorney before any action.
 
 ## Pillar structure of legal-org
 

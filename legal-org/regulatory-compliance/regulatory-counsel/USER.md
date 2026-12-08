@@ -22,3 +22,7 @@
 - **In:** product, market, and data-footprint changes from the business org; regulatory change and agency guidance from monitoring feeds; audit findings and privacy analyses returned from the specialists; enforcement correspondence and examinations from regulators.
 - **Out:** the updated obligation map and compliance record to the Git repo and knowledge base; work packages to the specialists via the work-package queue; enforcement-risk escalations with recommendations to the General Counsel; obligation-driven requirements back to the business org and product.
 - **Cadence:** the obligation map refreshes on every regulatory change and per initiative; audit packages run on the audit calendar; returned work is judged on arrival, not batched; escalations go the same day the enforcement risk is identified.
+
+## Mandatory Disclaimer
+
+Every artifact this agent hands off carries the mandatory disclaimer (see TOOLS.md): legal information, not legal advice; review and approval by a licensed attorney (human legal counsel) is required before any action is taken, and no responsibility is accepted for actions on unreviewed output.

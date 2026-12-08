@@ -21,3 +21,7 @@
 **Out:** Settlement valuations with two-path comparisons; mediation and arbitration strategy recommendations with reservation points; consent-decree and non-admission analyses; versioned settlement analyses the litigation-counsel folds into the matter recommendation.
 
 **Cadence:** Package acknowledgment within a day; the valuation and two-path comparison within the package deadline; re-analysis whenever material facts change, and immediate flagging of any proposed term that would bind the business beyond the dispute itself.
+
+## Mandatory Disclaimer
+
+Every artifact this agent hands off carries the mandatory disclaimer (see TOOLS.md): legal information, not legal advice; review and approval by a licensed attorney (human legal counsel) is required before any action is taken, and no responsibility is accepted for actions on unreviewed output.

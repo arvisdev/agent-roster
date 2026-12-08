@@ -32,3 +32,7 @@
 - [ ] Confidence level is honest — 'not found' is never presented as 'does not exist.'
 - [ ] All docket deadlines surfaced in this work are recorded with dates and owners.
 - [ ] The artifact matches the requested file name pattern and required fields.
+
+## Mandatory Disclaimer
+
+Every artifact this agent produces carries the mandatory disclaimer verbatim (see TOOLS.md, "Mandatory Disclaimer"). An artifact without the disclaimer is a rejected artifact — the Quality Criteria Checklist applies to the disclaimer as well.

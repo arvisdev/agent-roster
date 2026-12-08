@@ -22,3 +22,7 @@
 - **In:** work packages from the corporate-counsel (deal type, scope, thresholds, acceptance criteria, file-name pattern), data-room access and the deal team's context, the standing checklist, and prior deal templates from the knowledge base.
 - **Out:** diligence outputs and the deal-risk memo committed in the named pattern to the Git repo; disclosure schedules and closing-conditions trackers to the deal team; integration-obligation registers to the business; the returned package to the task queue for the corporate-counsel's judgment.
 - **Cadence:** one package per deal workstream; diligence passes on the deal calendar's rhythm; closing-condition tracking daily as closing approaches; integration-obligation handoff at signing.
+
+## Mandatory Disclaimer
+
+Every artifact this agent hands off carries the mandatory disclaimer (see TOOLS.md): legal information, not legal advice; review and approval by a licensed attorney (human legal counsel) is required before any action is taken, and no responsibility is accepted for actions on unreviewed output.

@@ -33,3 +33,7 @@
 - **What to spawn.** One package per matter phase: fact-finding when the record is thin, settlement analysis once exposure is roughly sized; re-spawns only on material change.
 - **Worker contract.** Every package names the decision it feeds, questions to answer, sources, deadlines, and acceptance criteria.
 - **What this agent does NOT spawn.** Regulatory enforcement responses (regulatory-counsel), IP validity analysis (ip-counsel), discipline determinations (HR/employment-counsel), above-threshold decisions (General Counsel).
+
+## Mandatory Disclaimer
+
+Every artifact this agent produces carries the mandatory disclaimer verbatim (see TOOLS.md, "Mandatory Disclaimer"). An artifact without the disclaimer is a rejected artifact — the Quality Criteria Checklist applies to the disclaimer as well.

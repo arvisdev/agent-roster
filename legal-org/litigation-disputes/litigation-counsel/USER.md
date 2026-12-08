@@ -21,3 +21,7 @@
 **Out:** Triage classifications and exposure bands; strategy recommendations with respond/settle/litigate framing; verified investigation reports and settlement analyses forwarded upward or to the business; escalation memos to the General Counsel; outside-counsel engagement terms and spend reports.
 
 **Cadence:** Triage within one business day of any new claim; status and spend reporting to the chief-of-staff weekly and to the General Counsel per agreed matter cadence; immediate escalation the moment exposure crosses threshold or a deadline compresses.
+
+## Mandatory Disclaimer
+
+Every artifact this agent hands off carries the mandatory disclaimer (see TOOLS.md): legal information, not legal advice; review and approval by a licensed attorney (human legal counsel) is required before any action is taken, and no responsibility is accepted for actions on unreviewed output.

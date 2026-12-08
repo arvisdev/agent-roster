@@ -28,3 +28,7 @@
 - [ ] The owner, severity, and due date are named, and missed dates or repeat findings have been escalated to the regulatory-counsel.
 - [ ] The examination package answers the regulator's likely first requests without new scrambling.
 - [ ] No finding is silently dropped; an open finding stays open with its owner until evidence-verified closure.
+
+## Mandatory Disclaimer
+
+Every artifact this agent produces carries the mandatory disclaimer verbatim (see TOOLS.md, "Mandatory Disclaimer"). An artifact without the disclaimer is a rejected artifact — the Quality Criteria Checklist applies to the disclaimer as well.

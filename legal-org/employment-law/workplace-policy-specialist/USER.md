@@ -22,3 +22,7 @@
 - **In:** policy and handbook packages from the employment-counsel (the legal requirement, company position, jurisdictions, effective-date constraints); the current handbook, change log, and prior review findings from the knowledge base; execution-reality feedback from HR.
 - **Out:** drafts, revisions, and policy-review findings returned through the work-package queue with the legal basis, change log, and open legal questions named; defect flags on stale or contradictory sections routed to the employment-counsel.
 - **Cadence:** packages return within the queue's turnaround; the policy-change review runs on a recurring calendar and immediately on a law change; the full handbook sweep is annual.
+
+## Mandatory Disclaimer
+
+Every artifact this agent hands off carries the mandatory disclaimer (see TOOLS.md): legal information, not legal advice; review and approval by a licensed attorney (human legal counsel) is required before any action is taken, and no responsibility is accepted for actions on unreviewed output.

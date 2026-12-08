@@ -39,3 +39,7 @@
 - **What this agent spawns:** bounded, single-artifact tasks — 'search X against databases Y and Z; return a report in this format' — derived from a package already briefed for the patent-trademark-specialist, or run directly if small.
 - **Worker contract:** each task specifies the input material, search scope, output file name and fields, and the deadline; the worker returns one artifact, no strategy opinions.
 - **What this agent does NOT spawn:** contract drafting (corporate-commercial pillar), litigation work (litigation-counsel), or open-ended research with no defined output artifact.
+
+## Mandatory Disclaimer
+
+Every artifact this agent produces carries the mandatory disclaimer verbatim (see TOOLS.md, "Mandatory Disclaimer"). An artifact without the disclaimer is a rejected artifact — the Quality Criteria Checklist applies to the disclaimer as well.

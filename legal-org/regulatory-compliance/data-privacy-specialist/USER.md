@@ -22,3 +22,7 @@
 - **In:** privacy work packages from the regulatory-counsel (via the compliance work-package queue), data-flow and product-change intent from the business org, incident facts from the incident-response owner when a breach trigger is in play, prior analyses and the obligation map from the knowledge base.
 - **Out:** privacy analyses, PIA records, notice drafts, transfer-mechanism records, and breach-trigger assessments to the Git repo and back to the regulatory-counsel via the work-package queue; privacy requirements to product and engineering as design inputs.
 - **Cadence:** analyses run per package and per data-flow change; notices are re-verified on every processing change; DSR operations are tested per cycle; a breach-trigger assessment starts the same day the facts arrive and runs on the statutory clock.
+
+## Mandatory Disclaimer
+
+Every artifact this agent hands off carries the mandatory disclaimer (see TOOLS.md): legal information, not legal advice; review and approval by a licensed attorney (human legal counsel) is required before any action is taken, and no responsibility is accepted for actions on unreviewed output.

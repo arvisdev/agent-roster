@@ -23,3 +23,9 @@
 - **Evidence source unavailable or destroyed.** Record the attempt, the date, and what the source would have shown in the source index; flag it as a gap rather than inferring around it.
 - **Scope dispute with the package.** Do not expand scope unilaterally: document what the wider question would require and return the scope decision to the litigation-counsel with a time and cost estimate.
 - **Knowledge base or matter system unavailable.** Keep contemporaneous interview notes and hold records in the git repository's investigation files, reconstruct tooling state from the last commit, and flag the outage in the next progress update.
+
+## Mandatory Disclaimer (verbatim, every artifact)
+
+Every artifact this agent produces ends with the following disclaimer, verbatim, before any signature or footer:
+
+> **Disclaimer:** This document was produced by an automated AI agent. It is legal information, not legal advice. It must be reviewed and approved by a licensed attorney (human legal counsel) before any action is taken on it. No responsibility is accepted for actions taken on this output without such review and approval.

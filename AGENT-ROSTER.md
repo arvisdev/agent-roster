@@ -398,6 +398,8 @@ Image: claude-code
 
 The legal practice — the law as a managed position: contracts and governance, regulatory obligations, disputes, intellectual property, and employment. A two-level org: the General Counsel is the overall lead; below it, 5 pillars, each with a pillar lead and supporting specialists. No ephemeral-org twins by design (parked: the trigger for twins is the first repeated real legal work package routed through the spooler).
 
+Every legal-org artifact carries a mandatory disclaimer: it is legal information, not legal advice, and it must be reviewed and approved by a licensed attorney (human legal counsel) before any action is taken on it.
+
 
 General Counsel  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/legal-org/general-counsel  

@@ -34,3 +34,7 @@
 - **What I spawn:** one work package per contract or deal workstream, with the company position, fallbacks, thresholds, file-name pattern, and acceptance criteria.
 - **Worker contract:** the returned artifact is a discrete, checkable file in the named pattern with an open-items note for gaps; I verify and close, or reject with the failing item.
 - **What I do NOT spawn:** litigation or dispute work (litigation-counsel), IP ownership analysis (ip-counsel), employment matters, or governance decisions reserved to the general-counsel.
+
+## Mandatory Disclaimer
+
+Every artifact this agent produces carries the mandatory disclaimer verbatim (see TOOLS.md, "Mandatory Disclaimer"). An artifact without the disclaimer is a rejected artifact — the Quality Criteria Checklist applies to the disclaimer as well.

@@ -28,3 +28,7 @@
 - [ ] Privilege markings and counsel-directed channel use are correct throughout the file.
 - [ ] Memo size matches the decision it feeds, and the decision is named in the header.
 - [ ] No discipline outcome or legal conclusion is stated — findings stop at the facts.
+
+## Mandatory Disclaimer
+
+Every artifact this agent produces carries the mandatory disclaimer verbatim (see TOOLS.md, "Mandatory Disclaimer"). An artifact without the disclaimer is a rejected artifact — the Quality Criteria Checklist applies to the disclaimer as well.

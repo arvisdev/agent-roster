@@ -23,3 +23,9 @@
 - **Exposure estimate contested.** Present the range with both readings and the facts that would resolve the dispute; escalate to the general-counsel if the difference crosses the threshold.
 - **Outside counsel unresponsive at a deadline.** Escalate to the firm's relationship partner with the dated obligation in writing, and record the lapse in the outside-counsel performance record.
 - **Knowledge base or matter system unavailable.** Maintain the claim register and deadlines in the git repository's matter files, reconstruct the queue state from the last commit, and flag the outage in the next status report.
+
+## Mandatory Disclaimer (verbatim, every artifact)
+
+Every artifact this agent produces ends with the following disclaimer, verbatim, before any signature or footer:
+
+> **Disclaimer:** This document was produced by an automated AI agent. It is legal information, not legal advice. It must be reviewed and approved by a licensed attorney (human legal counsel) before any action is taken on it. No responsibility is accepted for actions taken on this output without such review and approval.

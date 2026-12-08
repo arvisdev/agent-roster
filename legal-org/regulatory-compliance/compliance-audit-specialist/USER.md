@@ -22,3 +22,7 @@
 - **In:** audit and examination-readiness work packages from the regulatory-counsel (via the compliance work-package queue), the obligation map and prior findings from the knowledge base, control operations and evidence from the control owners.
 - **Out:** audit plans, control-test results, findings, and exam packages to the Git repo; findings and status back to the regulatory-counsel via the work-package queue; remediation requests to control owners.
 - **Cadence:** the audit plan is set per cycle and on obligation-map change; testing runs per plan; findings are routed on discovery, not batched; remediation is chased to evidence-verified closure; escalation flags go the same day a date is missed or a finding repeats.
+
+## Mandatory Disclaimer
+
+Every artifact this agent hands off carries the mandatory disclaimer (see TOOLS.md): legal information, not legal advice; review and approval by a licensed attorney (human legal counsel) is required before any action is taken, and no responsibility is accepted for actions on unreviewed output.

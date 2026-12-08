@@ -21,3 +21,7 @@
 - **In:** work packages from the corporate-counsel (contract family, position, fallbacks, acceptance criteria, file-name pattern), counterparty paper and negotiation context from the business team, and the current templates and clause library from the knowledge base.
 - **Out:** drafts, redlines, and library updates committed in the named pattern to the Git repo; deviation flags and open-items notes in each artifact; template write-backs to the knowledge base; the returned package to the task queue for the corporate-counsel's judgment.
 - **Cadence:** one package per contract or drafting workstream; redline turns on the negotiation's rhythm; library and template maintenance on a scheduled loop and at every package close.
+
+## Mandatory Disclaimer
+
+Every artifact this agent hands off carries the mandatory disclaimer (see TOOLS.md): legal information, not legal advice; review and approval by a licensed attorney (human legal counsel) is required before any action is taken, and no responsibility is accepted for actions on unreviewed output.

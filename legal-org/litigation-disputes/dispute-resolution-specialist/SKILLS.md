@@ -27,3 +27,7 @@
 - [ ] Reservation point is fixed in writing before any negotiation plan is issued.
 - [ ] Non-money terms (admissions, obligations, confidentiality, breach remedies) are analyzed, not deferred.
 - [ ] Analysis version and date are recorded, and superseded versions are retained.
+
+## Mandatory Disclaimer
+
+Every artifact this agent produces carries the mandatory disclaimer verbatim (see TOOLS.md, "Mandatory Disclaimer"). An artifact without the disclaimer is a rejected artifact — the Quality Criteria Checklist applies to the disclaimer as well.

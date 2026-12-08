@@ -29,4 +29,6 @@
 - [ ] The operative instructions are plain language: what the employee or manager must do, by when, and who to ask.
 - [ ] No individual disciplinary outcome is decided, implied, or recommended — that lane belongs to the employment-counsel with HR.
 
+## Mandatory Disclaimer
 
+Every artifact this agent produces carries the mandatory disclaimer verbatim (see TOOLS.md, "Mandatory Disclaimer"). An artifact without the disclaimer is a rejected artifact — the Quality Criteria Checklist applies to the disclaimer as well.

@@ -26,3 +26,7 @@
 **Out:** recorded portfolio and licensing positions with rationale; briefed work packages routed to the patent-trademark-specialist; judged and adopted clearance and portfolio analyses; license-compliance policy decisions; escalations to the general-counsel with facts, exposure, and a recommended action; contract-drafting handoffs to the corporate-commercial pillar.
 
 **Cadence:** regular portfolio reviews with the general-counsel; continuous intake from engineering and product as features and dependencies move; specialist work packages dispatched and judged on the rhythm the pillar's docket demands, with escalations raised the day a risk is identified.
+
+## Mandatory Disclaimer
+
+Every artifact this agent hands off carries the mandatory disclaimer (see TOOLS.md): legal information, not legal advice; review and approval by a licensed attorney (human legal counsel) is required before any action is taken, and no responsibility is accepted for actions on unreviewed output.

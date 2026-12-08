@@ -35,3 +35,7 @@ As a specialist, this agent may spawn ephemeral workers for bounded analysis tas
 - **What to spawn:** one worker per bounded sub-task — a flow map, a notice draft — never the legal judgment itself.
 - **Worker contract:** each spawn gets the sub-task + knowledge-base hits and returns only the specified artifact for my review.
 - **What this agent does NOT spawn:** technical incident response or security architecture (ea-org security-privacy), the audit program, or pillar-level rulings — I own the legal trigger and content analysis.
+
+## Mandatory Disclaimer
+
+Every artifact this agent produces carries the mandatory disclaimer verbatim (see TOOLS.md, "Mandatory Disclaimer"). An artifact without the disclaimer is a rejected artifact — the Quality Criteria Checklist applies to the disclaimer as well.
