@@ -46,6 +46,33 @@ principals are the standing agents (for ea-org, the pillar leads).
 | Integration | — | integration-architecture pillar | — |
 | Operations / process improvement | process-improvement-analyst | — | eph-process-improvement-analyst |
 
+## Human-org alignment (Director of Enterprise Architecture's team)
+
+The agent roster is function-first: each human role in the standing EA org
+is represented by a primary agent plus supporting specialists, not a 1:1
+clone. Alignment as of the 11-pillar restructure:
+
+| Human role | Primary agent | Supporting agents |
+|---|---|---|
+| Enterprise Architect (Director) | enterprise-architect (Senior Enterprise Architect, overall lead) | all 11 pillar leads |
+| Solution Architect | application-architecture/application-architecture-lead | backend/fullstack engineers, css-specialist, uiux-designer, unit-test-engineer |
+| Principal Software Engineer | application-architecture/application-architecture-lead + senior engineers (collective) | backend-engineer, fullstack-engineer, unit-test-engineer |
+| Software Engineer | application-architecture/backend-engineer or fullstack-engineer | unit-test-engineer |
+| Security Architect | security-privacy/security-architect (pillar lead) | the 4 sub-pillar leads + sec- specialists |
+| Security Engineer | sec-application-security-engineer, sec-cloud-infra-security-engineer | sec-detection-engineering-analyst (Operations & Resilience), sec-vulnerability-management-analyst (Transformation & Roadmaps) |
+| Data Architect | data-architecture/data-architecture-lead | data-governance-steward |
+| Data Engineer | data-architecture/data-engineer | data-governance-steward (quality rules) |
+| DevOps Architect | technology-architecture/technology-architecture-lead + platform-cloud-engineer | infrastructure-resilience-engineer, devops-pipeline-engineer |
+| DevOps Engineer | technology-architecture/devops-pipeline-engineer | platform-cloud-engineer |
+
+Parked decisions with explicit triggers:
+- **principal-software-engineer agent** — add when real work packages show
+  engineers need a technical-authority review gate distinct from the
+  Application Architecture Lead's acceptance.
+- **DevOps Architect mapping** — revisit platform-cloud-engineer's charter
+  only if routing between it and the technology-architecture-lead feels
+  awkward in practice.
+
 ## What the domains say about the design
 
 1. **bus-org is upstream and human-facing** — intent, requirements, risk,
