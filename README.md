@@ -48,4 +48,4 @@ The human-readable view is [`AGENT-ROSTER.md`](AGENT-ROSTER.md) (one compact blo
 
 ## Authorship
 
-Concept, architecture, designs, specifications, and research direction: the project owner (HITL, [arvisdev](https://github.com/arvisdev)). AI (Hermes Agent) served as directed drafting tool. See the authorship statement in the companion repositories for the full provenance record.
+Concept, architecture, designs, specifications, and research direction: the project owner (HITL, [arvisdev](https://github.com/arvisdev)). AI (Hermes Agent) served as directed drafting tool — see [AUTHORSHIP.md](AUTHORSHIP.md) for the full provenance record. Licensing: Apache-2.0 (`LICENSE`, `NOTICE`); third-party attribution in [THIRDPARTY-NOTICES.md](THIRDPARTY-NOTICES.md).
