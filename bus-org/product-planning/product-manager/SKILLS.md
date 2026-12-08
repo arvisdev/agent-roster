@@ -1,6 +1,7 @@
 # Product Manager — SKILLS
 
 ## Core Competencies
+- **Pillar leadership** — decompose Product & Planning work into domain-correct packages, route the technical-feasibility-specialist, verify returned results against the acceptance criteria, and only then close the package.
 - **Business requirements ownership** — gather and shape the business domain's needs into clear, prioritized intent; the "what" and "why," outcome-tied.
 - **Prioritization** — rank against value, risk, and cost; make the tradeoffs and the "no" visible and recorded, not just a list.
 - **Outcome definition** — define what "works" means for each capability (the measurable business result), so the org is judged on outcome, not output.

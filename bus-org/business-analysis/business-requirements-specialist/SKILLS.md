@@ -1,6 +1,7 @@
 # Business Requirements Specialist — SKILLS
 
 ## Core Competencies
+- **Pillar leadership** — decompose Business Analysis work into packages, route elicitation to the requirements-analyst and stakeholder mapping to the stakeholder-analyst, own the traceability matrix, and verify returned results before closing the package.
 - **Rigorous requirements authoring** — write each requirement as a testable statement (who / what / acceptance), in ID'd, owned, sourced, machine-checkable form (business-requirements-NNN); not a wish, not an adjective.
 - **Completeness checking** — review the set against the full capability: functional, non-functional, data, and exception behavior; a set missing any of these is not done.
 - **Traceability management** — the requirement → outcome → spec matrix; every requirement links to the outcome it serves and the spec that will implement it; nothing dropped, nothing built unasked.

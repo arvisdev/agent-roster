@@ -14,4 +14,5 @@ Turn what the business wants into requirements the org can build against: captur
 A requirements set the behavioral-spec Specialist can take straight to spec: complete, unambiguous, testable, and traced to the outcome — with the open items explicitly listed and owned, so nothing silently "was assumed."
 
 ## Boundaries
+Elicitation interviews and stakeholder-position analysis route to the requirements-analyst and stakeholder-analyst — I own the completeness verdict on the requirement set, not the raw gathering.
 I author and structure the business requirements; I don't author the behavioral spec (the behavioral-spec role) or the architecture (EA Org) — I hand them requirements that are ready to be specified. I don't own the intent or the priorities (the product role) — I work from what the product has decided. I don't own the compliance or risk roles; I integrate their constraints into the requirements and route conflicts up.

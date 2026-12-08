@@ -7,9 +7,23 @@ business org, a standing engineering org, and single-task ephemeral clones
 of both. ea-org is organized as a two-level practice: a Senior Enterprise
 Architect overall lead and **11 pillars** (7 domain pillars + 4 sub-pillars
 under Security & Privacy Architecture), each with a pillar lead and
-supporting specialists. `ephemeral-org` is a near 1:1 mirror of the
+supporting specialists. bus-org is organized the same way: a Chief of
+Staff overall lead and **5 pillars** (Product & Planning, Business
+Analysis, Specification & Knowledge, Risk & Compliance, Operations &
+Quality). `ephemeral-org` is a near 1:1 mirror of the
 standing orgs, with roles collapsed to single-artifact workers whose
-principals are the standing agents (for ea-org, the pillar leads).
+principals are the standing agents (for bus-org, the pillar leads; for
+ea-org, the pillar leads).
+
+## Pillar structure of bus-org
+
+| Pillar | Lead | Supporting specialists |
+|---|---|---|
+| Product & Planning | product-manager | technical-feasibility-specialist |
+| Business Analysis | business-requirements-specialist | requirements-analyst, stakeholder-analyst |
+| Specification & Knowledge | behavioral-specification-specialist | domain-sme |
+| Risk & Compliance | risk-assessment-analyst | domain-compliance-specialist |
+| Operations & Quality | quality-assurance-specialist | process-improvement-analyst |
 
 ## Pillar structure of ea-org
 
@@ -28,23 +42,24 @@ principals are the standing agents (for ea-org, the pillar leads).
 
 ## Domain coverage
 
+Bus-org entries show the pillar: pillar/agent.
 | Domain | bus-org | ea-org | ephemeral-org |
 |---|---|---|---|
-| Coordination & governance | chief-of-staff | enterprise-architect (Senior EA, overall lead) | eph-chief-of-staff |
-| Product & planning | product-manager, technical-feasibility-specialist | strategy-alignment pillar | eph-product-manager, eph-technical-feasibility-specialist |
-| Requirements & business analysis | requirements-analyst, business-requirements-specialist, stakeholder-analyst | — | eph-requirements-analyst, eph-business-requirements-specialist, eph-stakeholder-analyst |
-| Specification engineering | behavioral-specification-specialist | — | eph-behavioral-specification-specialist |
-| Domain knowledge | domain-sme | — | eph-domain-sme |
-| Risk & compliance | risk-assessment-analyst, domain-compliance-specialist | security-privacy → risk-compliance sub-pillar | eph-risk-assessment-analyst, eph-domain-compliance-specialist |
+| Coordination & governance | chief-of-staff (overall lead) | enterprise-architect (Senior EA, overall lead) | eph-chief-of-staff |
+| Product & planning | product-planning: product-manager, technical-feasibility-specialist | strategy-alignment pillar | eph-product-manager, eph-technical-feasibility-specialist |
+| Requirements & business analysis | business-analysis: business-requirements-specialist (lead), requirements-analyst, stakeholder-analyst | — | eph-requirements-analyst, eph-business-requirements-specialist, eph-stakeholder-analyst |
+| Specification engineering | specification-knowledge: behavioral-specification-specialist | — | eph-behavioral-specification-specialist |
+| Domain knowledge | specification-knowledge: domain-sme | — | eph-domain-sme |
+| Risk & compliance | risk-compliance: risk-assessment-analyst (lead), domain-compliance-specialist | security-privacy → risk-compliance sub-pillar | eph-risk-assessment-analyst, eph-domain-compliance-specialist |
 | Business architecture | — | business-architecture pillar | — |
-| Quality assurance / test engineering | quality-assurance-specialist | unit-test-engineer (Application Architecture) | eph-quality-assurance-specialist, eph-unit-test-engineer |
+| Quality assurance / test engineering | operations-quality: quality-assurance-specialist | unit-test-engineer (Application Architecture) | eph-quality-assurance-specialist, eph-unit-test-engineer |
 | Architecture (solution/data) | — | application-architecture + data-architecture pillar leads | eph-enterprise-architect, eph-solution-architect, eph-data-architect |
 | Engineering & build | — | backend-engineer, fullstack-engineer, css-specialist, data-engineer | eph-backend-engineer, eph-fullstack-engineer, eph-css-specialist, eph-data-engineer |
 | Security | — | security-privacy pillar (lead + 4 sub-pillars, 17 agents) | eph-security-architect |
 | Design (UI/UX) | — | uiux-designer (Application Architecture) | eph-uiux-designer |
 | DevOps / platform | — | technology-architecture pillar (incl. devops-pipeline-engineer) | — (ea-org covers it) |
 | Integration | — | integration-architecture pillar | — |
-| Operations / process improvement | process-improvement-analyst | — | eph-process-improvement-analyst |
+| Operations / process improvement | operations-quality: process-improvement-analyst | — | eph-process-improvement-analyst |
 
 ## Human-org alignment (Director of Enterprise Architecture's team)
 
@@ -65,7 +80,34 @@ clone. Alignment as of the 11-pillar restructure:
 | DevOps Architect | technology-architecture/technology-architecture-lead + platform-cloud-engineer | infrastructure-resilience-engineer, devops-pipeline-engineer |
 | DevOps Engineer | technology-architecture/devops-pipeline-engineer | platform-cloud-engineer |
 
-Parked decisions with explicit triggers:
+## Human-org alignment (Head of Business Operations' team)
+
+The standing business org maps the same function-first way. Alignment as
+of the 5-pillar restructure:
+
+| Human role | Primary agent | Supporting agents |
+|---|---|---|
+| Chief of Staff (business org head) | bus-org/chief-of-staff (overall lead) | all 5 bus-org pillar leads |
+| Product Manager | product-planning/product-manager (pillar lead) | technical-feasibility-specialist |
+| Lead Business Analyst | business-analysis/business-requirements-specialist (pillar lead) | requirements-analyst, stakeholder-analyst |
+| Lead Business/Systems Analyst | business-analysis/requirements-analyst | stakeholder-analyst |
+| Lead Behavioral Spec Writer | specification-knowledge/behavioral-specification-specialist (pillar lead) | domain-sme |
+| Domain Expert | specification-knowledge/domain-sme | — |
+| Lead Risk Analyst | risk-compliance/risk-assessment-analyst (pillar lead) | domain-compliance-specialist |
+| Compliance Analyst | risk-compliance/domain-compliance-specialist | — |
+| Lead QA | operations-quality/quality-assurance-specialist (pillar lead) | process-improvement-analyst |
+| Business Process Analyst | operations-quality/process-improvement-analyst | — |
+
+Parked decisions with explicit triggers (bus-org):
+- **portfolio / benefits-realization agent** — add when real work packages
+  repeatedly need investment-case scoring across multiple products.
+- **business-architecture counterpart** — add a bus-side capability-modeling
+  agent only when routing shows demand the ea-org Business Architecture
+  pillar cannot absorb.
+- **finance / value-analysis agent** — add when ROI work outgrows the
+  Product Manager's charter.
+
+Parked decisions with explicit triggers (ea-org):
 - **principal-software-engineer agent** — add when real work packages show
   engineers need a technical-authority review gate distinct from the
   Application Architecture Lead's acceptance.
@@ -77,7 +119,11 @@ Parked decisions with explicit triggers:
 
 1. **bus-org is upstream and human-facing** — intent, requirements, risk,
    compliance, feasibility. It produces decisions and specifications, not
-   code. Its center of gravity is *de-risking before build*.
+   code. Its center of gravity is *de-risking before build*. It is a
+   two-level org mirroring ea-org's shape: the Chief of Staff overall lead
+   and 5 pillar teams (see the bus-org pillar table above), each lead
+   promoted from an existing principal — no new agents were authored for
+   the restructure.
 2. **ea-org is the technical practice** — now explicitly organized as an
    EA consulting-grade team: strategy, business/data/application/
    technology/integration architecture, and a full security & privacy
@@ -86,8 +132,8 @@ Parked decisions with explicit triggers:
    re-deriving intent.
 3. **ephemeral-org is the same domains re-shaped as disposable workers** —
    artifact-first, single-task, no delegation, no memory, destroyed after
-   one work package. It remains flat; pillar structure is an ea-org
-   organizational layer, not a runtime requirement.
+   one work package. It remains flat; pillar structure is a bus-org and
+   ea-org organizational layer, not a runtime requirement.
 4. **Cross-cutting layer:** traceability, evidence-over-assertion, and
    explicit ownership recur across every domain. QA, risk, compliance, and
    feasibility all demand machine-checkable observables — never adjectives.

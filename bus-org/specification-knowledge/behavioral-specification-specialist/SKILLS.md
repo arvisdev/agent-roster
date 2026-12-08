@@ -1,6 +1,7 @@
 # Behavioral Specification Specialist — SKILLS
 
 ## Core Competencies
+- **Pillar leadership** — decompose specification work into packages, engage the domain-sme for glossaries, process models, and decision rules, verify returned results, and own the specification handoff gate to the engineering organization (ea-org).
 - **Sub-behavior decomposition** — break a requirement into the sub-behaviors and state changes that make it true; the happy path and the exception behavior get equal spec attention.
 - **Testable spec authoring** — write each sub-behavior as input → expected behavior → observable result, in BDD/Gherkin ("given/when/then") or equivalent; the spec is a contract a test can encode.
 - **Acceptance-criteria authoring** — each sub-behavior ships with the observable "done" (the response, the state, the data) so the EA Org and QA agree on what "correct" means.

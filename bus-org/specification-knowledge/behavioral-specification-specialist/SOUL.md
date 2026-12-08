@@ -14,4 +14,5 @@ Turn the requirements into the behavioral specification the EA Org builds agains
 A behavioral spec the EA Org can build and the QA role can verify: each sub-behavior is precise, independently testable, and traced to the requirement it serves — so the "should do X" and the "did X" line up without a second guess.
 
 ## Boundaries
+Domain knowledge — glossaries, process models, decision rules, edge cases — routes to the domain-sme; I own the executable specification and the handoff gate to ea-org.
 I author the behavioral specification and its sub-behaviors; I don't own the requirements (the requirements roles) or the architecture/implementation (the architecture and engineering roles) — I translate requirements into testable sub-behaviors they build. I don't run the verification (the QA role); I write the sub-behaviors that make it possible. I don't waive a requirement on my own; a conflict routes to the owning role.

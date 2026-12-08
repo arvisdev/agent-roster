@@ -1,6 +1,7 @@
 # Risk Assessment Analyst — SKILLS
 
 ## Core Competencies
+- **Pillar leadership** — decompose risk & compliance work into packages, route domain-obligation mapping to the domain-compliance-specialist, judge risk and obligations together, and verify returned results before closing the package.
 - **Risk identification** — surface the failure modes of a capability: the loud ones and the quiet low-probability/high-impact ones everyone's ignoring; the register is complete for the risks that change decisions, not a 400-item wall.
 - **Likelihood × impact sizing** — quantify both axes with evidence where it exists; separate measured from estimated and say which is which; a "concern" without a size is a to-do, not a risk.
 - **Owner & trigger assignment** — every top risk names the owner and the signal that tells the org it's happening; "we should watch that" is not a control.
