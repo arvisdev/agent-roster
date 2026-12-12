@@ -3,7 +3,7 @@
 Every agent definition in this roster carries a standing rule: AI output
 must be reviewed by a human reviewer before any action is taken on it (agents
 can drift, hallucinate, or fabricate; an unreviewed artifact is not a
-deliverable). A functional-domain view of the 96 agent definitions in this roster
+deliverable). Every agent also carries a Missing Inputs rule: missing information is surfaced as one batched request (gaps, rationale, suggested defaults) — never silently guessed; blocking gaps hold the work, assumable detail proceeds explicitly labeled. A functional-domain view of the 96 agent definitions in this roster
 (`bus-org` 12, `ea-org` 46, `legal-org` 14, `ephemeral-org` 22). The
 SDLC organizations are not 80 unrelated roles: they are **three views of
 one SDLC organization** — a standing

@@ -38,6 +38,7 @@ The human-readable view is [`AGENT-ROSTER.md`](AGENT-ROSTER.md) (one compact blo
 ## Standing rules
 
 - **Human review required.** Every artifact any agent in this roster produces is AI output and must be reviewed by a human reviewer before any action is taken on it. Agents can drift, hallucinate, or produce inaccurate or fabricated content; an unreviewed artifact is not a deliverable.
+- **Missing inputs are requested, never guessed.** If information required to complete its work is missing, any agent in this roster gathers every gap and issues ONE batched request (each gap with why it is needed and a suggested default) instead of failing silently or filling gaps by assumption. Blocking gaps (acceptance criteria, access, scope boundaries) hold the work; assumable detail proceeds with the assumption explicitly labeled in the output.
 - **Legal outputs are not legal advice.** Every artifact from a `legal-org` agent carries a mandatory disclaimer and must be reviewed and approved by a licensed attorney (human legal counsel) before any action is taken on it.
 
 ## Using the roster
