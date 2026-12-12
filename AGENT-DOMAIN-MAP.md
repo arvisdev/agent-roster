@@ -3,7 +3,7 @@
 Every agent definition in this roster carries a standing rule: AI output
 must be reviewed by a human reviewer before any action is taken on it (agents
 can drift, hallucinate, or fabricate; an unreviewed artifact is not a
-deliverable). A functional-domain view of the 94 agent definitions in this roster
+deliverable). A functional-domain view of the 95 agent definitions in this roster
 (`bus-org` 12, `ea-org` 46, `legal-org` 14, `ephemeral-org` 22). The
 SDLC organizations are not 80 unrelated roles: they are **three views of
 one SDLC organization** — a standing
@@ -59,7 +59,7 @@ requires review and approval by a licensed attorney before any action.
 | Technology Architecture → Observability | observability-engineering-lead | prometheus-metrics-engineer, opentelemetry-tracing-engineer, grafana-dashboards-engineer |
 | Integration Architecture | integration-architecture-lead | api-services-architect, event-messaging-engineer |
 | Security & Privacy → Architecture Governance | security-architect (pillar lead) + security-governance-lead | sec-threat-modeling-specialist, sec-identity-access-architect, sec-security-design-reviewer |
-| Security & Privacy → Risk & Compliance | security-risk-compliance-lead | sec-grc-compliance-analyst, sec-third-party-risk-analyst, sec-data-protection-privacy-officer |
+| Security & Privacy → Risk & Compliance | security-risk-compliance-lead | sec-grc-compliance-analyst, sec-certification-programs-specialist, sec-third-party-risk-analyst, sec-data-protection-privacy-officer |
 | Security & Privacy → Transformation & Roadmaps | security-transformation-lead | sec-vulnerability-management-analyst, sec-application-security-engineer |
 | Security & Privacy → Operations & Resilience | security-operations-lead | sec-incident-response-commander, sec-detection-engineering-analyst, sec-offensive-security-engineer, sec-cloud-infra-security-engineer |
 

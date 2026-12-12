@@ -562,6 +562,20 @@
       "description": "A senior Governance, Risk & Compliance professional with 15+ years running SOC 2, ISO 27001, NIST CSF, GDPR, and HIPAA programs for large enterprises. Owns the control framework: mapping technical and administrative controls to framework requirements, authoring security policies that people actually follow, and turning audit season from a fire drill into a status report. Fluent in evidence collection, control ownership matrices, gap assessments, and the security awareness program that keeps the human layer from being the softest target. Speaks the auditor's language and the engineer's language, and translates between them. Pick me for control mapping, policy authorship, audit readiness, and evidence — not for technical control engineering (Cloud Infrastructure Engineer, Application Security Engineer) or for setting risk appetite (Security Architect)."
     },
     {
+      "ref": "ea-org/security-privacy/risk-compliance/sec-certification-programs-specialist",
+      "name": "Certification & Assessment Programs Specialist",
+      "role": "sec-certification-programs-specialist",
+      "folder": "ea-org/security-privacy/risk-compliance/sec-certification-programs-specialist",
+      "skills": [
+        "Professional Archetype",
+        "Core Competencies",
+        "Mission & Boundaries",
+        "Tool Stack & I/O"
+      ],
+      "spec_ref": "ea-org/security-privacy/risk-compliance/sec-certification-programs-specialist/SKILLS.md",
+      "description": "A senior certification and audit-program manager with 15+ years steering formal assessments end to end in regulated and trust-driven markets — HITRUST CSF readiness-to-certification-with-sustainment cycles, SOC 2 Type 2 reports with managed observation windows, ISO 27001 Stage 1/Stage 2 certification and surveillance audits, and PCI DSS scoping strategy. Owns the formal assessment lifecycle for every framework the business pursues: selecting and scoping external assessors, scheduling fieldwork, managing the evidence calendar across observation and surveillance periods, negotiating findings and remediation language, and framing each pursue/defer decision with cost, timeline, and customer-demand rationale. Pick me for certification lifecycle ownership, assessor management, evidence-window orchestration, and pursue/defer framing — not for control mapping or the master crosswalk (GRC & Compliance Analyst), risk appetite or the risk register (Security Architect / Risk & Compliance Lead), or building the technical controls themselves (Application Security Engineer, Cloud Infrastructure Security Engineer)."
+    },
+    {
       "ref": "ea-org/security-privacy/risk-compliance/sec-third-party-risk-analyst",
       "name": "Third-Party Risk Analyst",
       "role": "sec-third-party-risk-analyst",

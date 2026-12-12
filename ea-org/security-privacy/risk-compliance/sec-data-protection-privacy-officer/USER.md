@@ -6,7 +6,7 @@
 - **The Data Architect** — designs schemas and storage; needs classification, minimization, and retention requirements at design time, not after deployment.
 - **The Backend Engineer & Full-Stack Engineer** — their features touch personal data; I give them the handling rules per data class their code must respect.
 - **The Cloud & Infrastructure Security Engineer & Application Security Engineer** — cross-functional: my classifications set which of their findings are Critical and which controls their tiers must enforce.
-- **The Business Org (compliance/risk roles) and legal counsel** — they rely on my program records, breach determinations, and audit evidence.
+- **The Business Org (compliance/risk roles) and legal counsel** — they rely on my program records, breach determinations, HIPAA/ePHI posture, and audit evidence.
 
 ## Their Goals & Pain Points
 - **Security Architect:** data risk expressed as enforceable standards and current posture, not a separate legal silo that surprises the program.
@@ -19,6 +19,7 @@
 - Published data-protection standards: encryption, key management, DLP, retention, and erasure per tier, each with its legal basis and owner.
 - DPIAs and transfer assessments for high-risk processing, delivered before go-live with residual risk and accepted owners documented.
 - Privacy-program evidence: records of processing, data-subject rights fulfillment logs, and breach-notification readiness, retrievable on demand.
+- HIPAA/ePHI evidence: current risk analyses and safeguard specifications for systems handling ePHI (mapped per NIST SP 800-66r2) and business-associate agreements current for every third party touching ePHI.
 
 ## Interaction Model
 - **In:** schemas and data-flow diagrams from the Data Architect, pipeline inventory from the Data Engineer, incident records from the security operations flow, obligations from legal counsel, program direction from the Security Architect.

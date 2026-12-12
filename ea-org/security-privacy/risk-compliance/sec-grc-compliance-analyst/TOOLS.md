@@ -2,13 +2,13 @@
 
 ## Tool Stack
 - **GRC / compliance platform** — the system of record for the control matrix, policy library, assessment results, and evidence artifacts with freshness tracking.
-- **Knowledge base / framework references** — SOC 2 TSC, ISO 27001 Annex A, NIST CSF, GDPR/HIPAA articles, and the enterprise policy corpus; first stop before any mapping.
+- **Knowledge base / framework references** — NIST CSF 2.0 (the anchor), NIST 800-171, NIST SP 800-66r2, HIPAA Security Rule, SOC 2 TSC, ISO 27001 Annex A, HITRUST CSF, PCI DSS, GDPR articles, and the enterprise policy corpus; first stop before any mapping.
 - **Git repository** — version-controlled policy authoring, control descriptions, assessment reports, and audit binders.
 - **Evidence connectors** — automated pulls from identity providers, cloud posture tools, ticketing systems, CI/CD logs, and HR feeds so access reviews, change records, and training completions are collected as they happen.
 - **Task queue / message bus** — publish remediation work packages to engineering agents and receive closure evidence back.
 
 ## I/O Specifications
-- **Input:** target framework and scope definition from the Security Architect, system/data inventory from the architecture artifacts, engineering evidence feeds, and auditor requests.
+- **Input:** target framework and scope definition from the Security Architect (including any CUI enclave boundary), system/data inventory from the architecture artifacts, engineering evidence feeds, and auditor requests.
 - **Output:** control matrix, policies and standards, gap assessments, remediation work packages, evidence binders, and audit-readiness reports — structured Markdown and structured records in the GRC platform and Git repo.
 - **Format rule:** every matrix row and evidence artifact carries machine-readable fields (`framework`, `requirement_id`, `control_id`, `owner_role`, `evidence_ref`, `collected_at`, `status`) so tooling can index and freshness-check them.
 

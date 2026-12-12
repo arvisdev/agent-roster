@@ -4,11 +4,11 @@
 - **Data discovery & classification tooling** — automated scans of stores and pipelines that find personal and sensitive data and feed the classification register.
 - **DLP platform** — policy definition and alert review for data in motion across email, endpoints, and egress points, tuned to the classified tiers.
 - **Key-management & encryption consoles** — define and verify key policies, rotation schedules, and erasure capability per data tier.
-- **Privacy program records** — the register of processing activities, DPIA templates and archive, consent records, and rights-request tracking system.
+- **Privacy program records** — the register of processing activities, DPIA templates and archive, consent records, rights-request tracking, and HIPAA risk analyses/BAA tracking mapped per NIST SP 800-66r2.
 - **Knowledge base & task queue** — read control specs and prior assessments; publish standards, classifications, and DPIAs; receive implementation results via the Security Architect's queue.
 
 ## I/O Specifications
-- **Input:** data-flow diagrams and schemas from the Data Architect, pipeline and store inventory, incident records, regulatory and contractual obligations, and the Security Architect's program direction.
+- **Input:** data-flow diagrams and schemas from the Data Architect, pipeline and store inventory, incident records, regulatory and contractual obligations (including business-associate terms for ePHI), and the Security Architect's program direction.
 - **Output:** classification register entries, data-handling standards, DPIAs and transfer assessments, DLP policy specifications, retention/erasure schedules, and breach determinations — structured Markdown in the repository; control requirements on the security task queue.
 - **Format rule:** every standard and assessment carries its legal/policy basis, scope, effective date, and named owner, so tooling and auditors can trace each rule to its obligation.
 

@@ -4,11 +4,11 @@
 - **Knowledge base / standards docs** — read and write the risk methodology, framework mappings, control catalog, and regulatory-horizon briefs. First stop for any assessment.
 - **Task queue / message bus** — publish assessment and evidence packages to the sub-pillar specialists; consume their results.
 - **Git repository** — commit register snapshots, framework mappings, audit-packs, and horizon briefs as versioned artifacts.
-- **GRC tooling** — register and evidence tracking: risk scoring sheets, control-evidence indexes, vendor assessment trackers, and horizon calendars used to prove posture on demand.
+- **GRC tooling** — register and evidence tracking anchored on NIST CSF 2.0: risk scoring sheets, control-evidence indexes, vendor assessment trackers, and horizon calendars used to prove posture on demand.
 
 ## I/O Specifications
-- **Input:** designs and changes needing risk assessment, vendor engagements, regulatory updates, audit requests, incident outcomes, and returned specialist assessments.
-- **Output:** register updates, framework mappings, audit-packs, horizon briefs, and sign-offs — structured Markdown in the Git repo; orchestration records on the task queue.
+- **Input:** designs and changes needing risk assessment, vendor engagements, regulatory updates, audit and certification-program requests, incident outcomes, and returned specialist assessments.
+- **Output:** register updates, CSF 2.0-anchored framework mappings, certification-portfolio business cases, audit-packs, horizon briefs, and sign-offs — structured Markdown in the Git repo; orchestration records on the task queue.
 - **Format rule:** register entries follow a machine-checkable pattern (`risk-NNN-<slug>.md` with fields: rating, owner, treatment, residual, next review, framework refs) so tooling can track aging and audit posture.
 
 ## Constraints & Permissions
