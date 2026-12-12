@@ -2,6 +2,18 @@
 
 The full catalog of agent definitions available to the orchestration layer (ephemeral-agent-org) and to anyone needing pre-specified agent role templates. Four organizations: bus-org (business principals and judgment — a two-level org: a Chief of Staff overall lead and 5 pillars, each with a lead and supporting specialists), ea-org (Enterprise Architecture — a two-level practice: a Senior Enterprise Architect overall lead and 11 pillars, each with a lead and supporting specialists, plus a cross-pillar Output Verifier at the org root), legal-org (Legal — a two-level practice: a General Counsel overall lead and 5 pillars, each with a lead and supporting specialists), and ephemeral-org (ephemeral single-task workers). Each agent is a directory of structured Markdown files (PERSONA, SKILLS, SOUL, TOOLS, USER; behavioral-spec in ephemeral-org). Every agent in this roster — standing or ephemeral — produces AI output that must be reviewed by a human reviewer before any action is taken on it: agents can drift, hallucinate, or produce inaccurate or fabricated content, and an unreviewed artifact is not a deliverable. Every agent also carries a Missing Inputs rule: when information required for its work is missing, it issues one batched request (gaps, why they are needed, suggested defaults) rather than failing silently or filling gaps by assumption — blocking gaps hold the work, assumable detail proceeds explicitly labeled. Machine-readable index: index.json.
 
+## Consumers of this catalog
+
+Every agent in the roster is consumed through one of three channels. The per-agent classification is recorded in `index.json` as two additive fields — `consumption` (`runtime` | `persona`) and `lifecycle` (`standing` | `ephemeral`) — and `index-runtime.json` is the derived manager-only view (runtime entries only).
+
+| Consumer | What it consumes | How |
+|---|---|---|
+| ephemeral-agent-org runtime (manager + executors) | `consumption: runtime` (ephemeral-org, 22) and `consumption: persona` definitions hydrated into executor images | Deterministic Go manager validates work packages against `index-runtime.json` (ref existence, schema completeness, executor authorization); executors hydrate the agent's folder files |
+| Desktop HITL layer (Hermes desktop, bus-org principals) | `consumption: persona` definitions, role-played | The desktop agent loads roster descriptions to role-play standing personas (bus-org judgment layer); no work packages are generated |
+| Direct dispatch (`delegate_task`, skills) | Any roster entry | Chats and skills spawn a roster persona as an ephemeral subagent directly, bypassing the runtime |
+
+A persona-class definition may still run as an executor image (hydration); it is simply not directly manager-routed. Runtime-class definitions are always ephemeral single-task workers governed by a behavioral-spec.
+
 ## bus-org
 
 The business organization — upstream, human-facing: intent, requirements, specification, risk, and verification. A two-level org: the Chief of Staff is the overall lead; below it, 5 pillars, each with a pillar lead and supporting specialists.

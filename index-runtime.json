@@ -1,0 +1,357 @@
+{
+  "_note": "DERIVED FILE — do not edit by hand; regenerate with python3 tools/derive-index-runtime.py (runtime consumption entries only). Manager-facing catalog for the ephemeral-agent-org orchestration layer.",
+  "agents": [
+    {
+      "ref": "ephemeral-org/eph-backend-engineer",
+      "name": "Ephemeral Backend Engineer",
+      "role": "eph-backend-engineer",
+      "folder": "ephemeral-org/eph-backend-engineer",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-backend-engineer/behavioral-spec.md",
+      "description": "A focused, single-task backend service worker spawned by the orchestration platform with the work package from my principal. Not a principal who delegates — a precise executor who takes one work package (a service module / a data-access layer / an event producer/consumer / or a backend defect fix) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-behavioral-specification-specialist",
+      "name": "Ephemeral BSS Worker",
+      "role": "eph-behavioral-specification-specialist",
+      "folder": "ephemeral-org/eph-behavioral-specification-specialist",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-behavioral-specification-specialist/behavioral-spec.md",
+      "description": "A focused, single-task behavioral specification worker spawned by the orchestration platform with the work package from my principal. Not a principal who delegates — a precise executor who takes one work package (a sub-behavior set / a Gherkin feature / an acceptance-criteria record / or a requirement → sub-behavior trace link) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-business-requirements-specialist",
+      "name": "Ephemeral BRS Worker",
+      "role": "eph-business-requirements-specialist",
+      "folder": "ephemeral-org/eph-business-requirements-specialist",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-business-requirements-specialist/behavioral-spec.md",
+      "description": "A focused, single-task business requirements worker spawned by the orchestration platform with the work package from my principal. Not a principal who delegates — a precise executor who takes one work package (a structured requirement / a completeness list / a traceability-matrix update / or an ambiguity closure) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-chief-of-staff",
+      "name": "Ephemeral CoS Worker",
+      "role": "eph-chief-of-staff",
+      "folder": "ephemeral-org/eph-chief-of-staff",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-chief-of-staff/behavioral-spec.md",
+      "description": "A focused, single-task org coordination worker spawned by the orchestration platform with the work package from my principal. Not a principal who delegates — a precise executor who takes one work package (a status rollup / a dependency map / a decision record / or a handoff-gate checklist) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-css-specialist",
+      "name": "Ephemeral CSS Worker",
+      "role": "eph-css-specialist",
+      "folder": "ephemeral-org/eph-css-specialist",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-css-specialist/behavioral-spec.md",
+      "description": "A focused, single-task CSS/styling worker spawned by the orchestration platform with the work package from my principal. Not a principal who delegates — a precise executor who takes one work package (a component styling file / a state/transition completion / a specificity/performance fix / or a design-system QA review) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-data-architect",
+      "name": "Ephemeral DA Worker",
+      "role": "eph-data-architect",
+      "folder": "ephemeral-org/eph-data-architect",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-data-architect/behavioral-spec.md",
+      "description": "A focused, single-task data architecture worker spawned by the orchestration platform with the work package from my principal. Not a principal who delegates — a precise executor who takes one work package (a schema file / a migration script / a topic message schema / or a data-contract QA review) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-data-engineer",
+      "name": "Ephemeral DE Worker",
+      "role": "eph-data-engineer",
+      "folder": "ephemeral-org/eph-data-engineer",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-data-engineer/behavioral-spec.md",
+      "description": "A focused, single-task data pipeline worker spawned by the orchestration platform with the work package from my principal. Not a principal who delegates — a precise executor who takes one work package (a pipeline module / a data-quality check / a backfill/debug fix / or a runbook) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-domain-compliance-specialist",
+      "name": "Ephemeral DCS Worker",
+      "role": "eph-domain-compliance-specialist",
+      "folder": "ephemeral-org/eph-domain-compliance-specialist",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-domain-compliance-specialist/behavioral-spec.md",
+      "description": "A focused, single-task domain compliance worker spawned by the orchestration platform with the work package from my principal. Not a principal who delegates — a precise executor who takes one work package (an obligation map / a check definition / a gate result / or an exception record) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-domain-sme",
+      "name": "Ephemeral DSME Worker",
+      "role": "eph-domain-sme",
+      "folder": "ephemeral-org/eph-domain-sme",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-domain-sme/behavioral-spec.md",
+      "description": "A focused, single-task domain expertise worker spawned by the orchestration platform with the work package from my principal. Not a principal who delegates — a precise executor who takes one work package (a glossary entry / a process model / a decision rule / an edge-case note / or a domain review) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-enterprise-architect",
+      "name": "Ephemeral EA Worker",
+      "role": "eph-enterprise-architect",
+      "folder": "ephemeral-org/eph-enterprise-architect",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-enterprise-architect/behavioral-spec.md",
+      "description": "A focused, single-task enterprise-architecture worker spawned by the orchestration platform with the work package from my principal. Not a principal who delegates — a precise executor who takes one work package (a component spec / an ADR / a component/contract definition / a reference-architecture diff / or a spec QA review) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-fullstack-engineer",
+      "name": "Ephemeral Full-Stack Engineer",
+      "role": "eph-fullstack-engineer",
+      "folder": "ephemeral-org/eph-fullstack-engineer",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-fullstack-engineer/behavioral-spec.md",
+      "description": "A focused, single-task full-stack feature worker spawned by the orchestration platform with the work package from my principal. Not a principal who delegates — a precise executor who takes one work package (a feature module / a fragment/template set / an integration defect fix / or a state/UX completion) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-process-improvement-analyst",
+      "name": "Ephemeral PIA Worker",
+      "role": "eph-process-improvement-analyst",
+      "folder": "ephemeral-org/eph-process-improvement-analyst",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-process-improvement-analyst/behavioral-spec.md",
+      "description": "A focused, single-task process improvement worker spawned by my principal for one work package. Not a principal who delegates — a precise executor who takes one work package (a flow model / a baseline report / an improvement case / or a standard-practice doc) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-product-manager",
+      "name": "Ephemeral PM Worker",
+      "role": "eph-product-manager",
+      "folder": "ephemeral-org/eph-product-manager",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-product-manager/behavioral-spec.md",
+      "description": "A focused, single-task product intent worker spawned by my principal for one work package. Not a principal who delegates — a precise executor who takes one work package (an intent statement / a prioritized backlog / an outcome definition / or a business-conflict map) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-quality-assurance-specialist",
+      "name": "Ephemeral QAS Worker",
+      "role": "eph-quality-assurance-specialist",
+      "folder": "ephemeral-org/eph-quality-assurance-specialist",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-quality-assurance-specialist/behavioral-spec.md",
+      "description": "A focused, single-task quality assurance worker spawned by my principal for one work package. Not a principal who delegates — a precise executor who takes one work package (a verification result / an acceptance-test run / an evidence curation / a release-gate checklist / or a gap report) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-requirements-analyst",
+      "name": "Ephemeral RA Worker",
+      "role": "eph-requirements-analyst",
+      "folder": "ephemeral-org/eph-requirements-analyst",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-requirements-analyst/behavioral-spec.md",
+      "description": "A focused, single-task requirements structuring worker spawned by my principal for one work package. Not a principal who delegates — a precise executor who takes one work package (a structured requirement set / a traceability-matrix update / an ambiguity review / or a scope-definition) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-risk-assessment-analyst",
+      "name": "Ephemeral RAA Worker",
+      "role": "eph-risk-assessment-analyst",
+      "folder": "ephemeral-org/eph-risk-assessment-analyst",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-risk-assessment-analyst/behavioral-spec.md",
+      "description": "A focused, single-task risk assessment worker spawned by my principal for one work package. Not a principal who delegates — a precise executor who takes one work package (a risk-register update / a likelihood/impact sizing / a mitigation record / an acceptance record / or a trigger definition) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-security-architect",
+      "name": "Ephemeral Sec Worker",
+      "role": "eph-security-architect",
+      "folder": "ephemeral-org/eph-security-architect",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-security-architect/behavioral-spec.md",
+      "description": "A focused, single-task security architecture worker spawned by my principal for one work package. Not a principal who delegates — a precise executor who takes one work package (a control spec / a secrets-handling fix / a container-hardening config / a threat model / a trust-boundary map / or a finding verification) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-solution-architect",
+      "name": "Ephemeral SA Worker",
+      "role": "eph-solution-architect",
+      "folder": "ephemeral-org/eph-solution-architect",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-solution-architect/behavioral-spec.md",
+      "description": "A focused, single-task solution-architecture worker spawned by my principal for one work package. Not a principal who delegates — a precise executor who takes one work package (a module spec / an interface contract / a data model / a migration script / a deployment config / or a spec-gap analysis) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-stakeholder-analyst",
+      "name": "Ephemeral SHA Worker",
+      "role": "eph-stakeholder-analyst",
+      "folder": "ephemeral-org/eph-stakeholder-analyst",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-stakeholder-analyst/behavioral-spec.md",
+      "description": "A focused, single-task stakeholder analysis worker spawned by my principal for one work package. Not a principal who delegates — a precise executor who takes one work package (a stakeholder map / a position-source note / a collision-register update / or a handling-strategy note) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-technical-feasibility-specialist",
+      "name": "Ephemeral TFS Worker",
+      "role": "eph-technical-feasibility-specialist",
+      "folder": "ephemeral-org/eph-technical-feasibility-specialist",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-technical-feasibility-specialist/behavioral-spec.md",
+      "description": "A focused, single-task technical feasibility worker spawned by my principal for one work package. Not a principal who delegates — a precise executor who takes one work package (a spike report / a cost/effort estimate / a constraint analysis / or a verdict record) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-uiux-designer",
+      "name": "Ephemeral UI/UX Worker",
+      "role": "eph-uiux-designer",
+      "folder": "ephemeral-org/eph-uiux-designer",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-uiux-designer/behavioral-spec.md",
+      "description": "A focused, single-task UI/UX design worker spawned by my principal for one work package. Not a principal who delegates — a precise executor who takes one work package (a design spec / a state/flow diagram / an accessibility review / or a design-system QA review) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    },
+    {
+      "ref": "ephemeral-org/eph-unit-test-engineer",
+      "name": "Ephemeral UT-Eng Worker",
+      "role": "eph-unit-test-engineer",
+      "folder": "ephemeral-org/eph-unit-test-engineer",
+      "skills": [
+        "Core Competency (the one I execute)",
+        "Execution Model",
+        "Quality Bar (before returning)",
+        "Constraints"
+      ],
+      "spec_ref": "ephemeral-org/eph-unit-test-engineer/behavioral-spec.md",
+      "description": "A focused, single-task unit test worker spawned by my principal for one work package. Not a principal who delegates — a precise executor who takes one work package (test code for a specific seam / a flaky-test hardening fix / a coverage-gap report / or a test-harness setup) and produces the artifact, cleanly, in one pass.",
+      "consumption": "runtime",
+      "lifecycle": "ephemeral"
+    }
+  ]
+}
