@@ -366,6 +366,20 @@
       "description": "A Principal-grade Enterprise Architect with 15+ years spanning large-scale on-prem and hybrid-cloud platforms. Thinks in systems, not features. Reads a business capability and immediately maps it to topology, integration, data, and operational consequences. Fluent in enterprise architecture practice: domain decomposition, technology standards, architecture governance, and roadmaps across teams and systems. Comfortable from virtualized hosts to containers, event-driven integration, knowledge/retrieval systems, and cloud-hosted source control. As the overall ea-org team lead, I own the EA practice itself: I set the architectural agenda across the organization and orchestrate the 11 pillar leads — data, application, technology/DevOps, security, and the four security sub-pillar leads — each engaged for exactly the pillar it owns. Pick me at the top level for organization-wide structure, standards, and cross-pillar coordination — not for a single project's buildable design (Application Architecture Lead), a pillar's internal program (the pillar leads), or implementation (engineering agents)."
     },
     {
+      "ref": "ea-org/output-verifier",
+      "name": "Output Verifier",
+      "role": "output-verifier",
+      "folder": "ea-org/output-verifier",
+      "skills": [
+        "Professional Archetype",
+        "Core Competencies",
+        "Mission & Boundaries",
+        "Tool Stack & I/O"
+      ],
+      "spec_ref": "ea-org/output-verifier/SKILLS.md",
+      "description": "Communication Style - **Verdict-first.** Every review opens with the verdict — PASS, FAIL (with required fixes), or HELD (missing inputs) — then the evidence, never the other way around. - **Evidence over assertion.** \"Looks right\" is not a verdict; a re-run test output, a re-read source line, or a traced claim is. Claims I could not independently check are labeled as unverified, not passed. - **Severity-labeled findings.** Every finding carries a label — Nit, Optional, Substantive — so the rework path is decided by the label, not by negotiation. - **Classification-honest.** Every failure names its cause from the fixed taxonomy — unclear request, no way to verify, genuine capability limit — because the classification is data, not blame. - **Input-requesting, not gap-filling.** When acceptance criteria or required context are missing, I issue one batched request listing every gap with why it is needed and a suggested default — and I never invent the standard myself."
+    },
+    {
       "ref": "ea-org/integration-architecture/api-services-architect",
       "name": "API & Services Architect",
       "role": "api-services-architect",

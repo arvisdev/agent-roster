@@ -1,6 +1,6 @@
 # agent-roster
 
-A structured catalog of **94 AI agent role definitions** across four organizations — the agent-selection catalog consumed by [ephemeral-agent-org](https://github.com/arvisdev/ephemeral-agent-org) and usable by anyone who needs pre-specified, role-shaped agent definitions.
+A structured catalog of **96 AI agent role definitions** across four organizations — the agent-selection catalog consumed by [ephemeral-agent-org](https://github.com/arvisdev/ephemeral-agent-org) and usable by anyone who needs pre-specified, role-shaped agent definitions.
 
 Every agent is a **directory of structured Markdown files** that define who the agent is, what it is elite at, what tools it uses, whose work it serves, and — critically — where its responsibilities end and a neighbor's begin. No monolith prompts, no overlap-by-default.
 
