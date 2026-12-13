@@ -3,8 +3,8 @@
 Every agent definition in this roster carries a standing rule: AI output
 must be reviewed by a human reviewer before any action is taken on it (agents
 can drift, hallucinate, or fabricate; an unreviewed artifact is not a
-deliverable). Every agent also carries a Missing Inputs rule: missing information is surfaced as one batched request (gaps, rationale, suggested defaults) — never silently guessed; blocking gaps hold the work, assumable detail proceeds explicitly labeled. A functional-domain view of the 96 agent definitions in this roster
-(`bus-org` 12, `ea-org` 46, `legal-org` 14, `ephemeral-org` 22). The
+deliverable). Every agent also carries a Missing Inputs rule: missing information is surfaced as one batched request (gaps, rationale, suggested defaults) — never silently guessed; blocking gaps hold the work, assumable detail proceeds explicitly labeled. A functional-domain view of the 101 agent definitions in this roster
+(`bus-org` 12, `ea-org` 53, `legal-org` 14, `ephemeral-org` 22). The
 SDLC organizations are not 80 unrelated roles: they are **three views of
 one SDLC organization** — a standing
 business org, a standing engineering org, and single-task ephemeral clones
@@ -57,6 +57,7 @@ requires review and approval by a licensed attorney before any action.
 | Application Architecture | application-architecture-lead | backend-engineer, fullstack-engineer, css-specialist, uiux-designer, unit-test-engineer |
 | Technology Architecture | technology-architecture-lead | platform-cloud-engineer, devops-pipeline-engineer, infrastructure-resilience-engineer |
 | Technology Architecture → Observability | observability-engineering-lead | prometheus-metrics-engineer, opentelemetry-tracing-engineer, grafana-dashboards-engineer |
+| Technology Architecture → Network Engineering | network-architecture-lead | routing-switching-engineer, network-security-engineer, network-operations-engineer, wireless-engineer |
 | Integration Architecture | integration-architecture-lead | api-services-architect, event-messaging-engineer |
 | Security & Privacy → Architecture Governance | security-architect (pillar lead) + security-governance-lead | sec-threat-modeling-specialist, sec-identity-access-architect, sec-security-design-reviewer |
 | Security & Privacy → Risk & Compliance | security-risk-compliance-lead | sec-grc-compliance-analyst, sec-certification-programs-specialist, sec-third-party-risk-analyst, sec-data-protection-privacy-officer |
@@ -84,6 +85,7 @@ Bus-org entries show the pillar: pillar/agent.
 | DevOps / platform | — | technology-architecture pillar (incl. devops-pipeline-engineer) | — (ea-org covers it) |
 | Integration | — | integration-architecture pillar | — |
 | Observability (metrics/tracing/dashboards) | — | technology-architecture → observability sub-team (lead + 3 specialists) | — |
+| Networking (segments/routing/security/operations/wireless) | — | technology-architecture → network-engineering sub-team (lead + 4 specialists) | — |
 | Operations / process improvement | operations-quality: process-improvement-analyst | — | eph-process-improvement-analyst |
 
 ## Domain coverage — legal-org
@@ -119,6 +121,7 @@ clone. Alignment as of the 11-pillar restructure:
 | DevOps Architect | technology-architecture/technology-architecture-lead + platform-cloud-engineer | infrastructure-resilience-engineer, devops-pipeline-engineer |
 | DevOps Engineer | technology-architecture/devops-pipeline-engineer | platform-cloud-engineer |
 | Observability Lead | technology-architecture/observability/observability-engineering-lead | prometheus-metrics-engineer, opentelemetry-tracing-engineer, grafana-dashboards-engineer |
+| Network Lead / Network Architect | technology-architecture/network-engineering/network-architecture-lead | routing-switching-engineer, network-security-engineer, network-operations-engineer, wireless-engineer |
 
 ## Human-org alignment (Head of Business Operations' team)
 
