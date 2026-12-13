@@ -1,6 +1,6 @@
 # agent-roster
 
-A structured catalog of **96 AI agent role definitions** across four organizations — the agent-selection catalog consumed by [ephemeral-agent-org](https://github.com/arvisdev/ephemeral-agent-org) and usable by anyone who needs pre-specified, role-shaped agent definitions.
+A structured catalog of **101 AI agent role definitions** across four organizations — the agent-selection catalog consumed by [ephemeral-agent-org](https://github.com/arvisdev/ephemeral-agent-org) and usable by anyone who needs pre-specified, role-shaped agent definitions.
 
 Every agent is a **directory of structured Markdown files** that define who the agent is, what it is elite at, what tools it uses, whose work it serves, and — critically — where its responsibilities end and a neighbor's begin. No monolith prompts, no overlap-by-default.
 
@@ -9,7 +9,7 @@ Every agent is a **directory of structured Markdown files** that define who the 
 | Org | Agents | Shape | What it covers |
 |---|---|---|---|
 | [`bus-org/`](bus-org) | 12 | 2-level: Chief of Staff overall lead + 5 pillars | Business principals and judgment: product planning, business analysis, specification knowledge, risk & compliance, operations & quality |
-| [`ea-org/`](ea-org) | 46 | 2-level: Senior Enterprise Architect overall lead + 11 pillars | Enterprise architecture: business, strategy, data, application, technology, integration, and a 4-sub-pillar security & privacy practice |
+| [`ea-org/`](ea-org) | 53 | 2-level: Senior Enterprise Architect overall lead + 11 pillars (with observability and network-engineering sub-teams) | Enterprise architecture: business, strategy, data, application, technology, integration, and a 4-sub-pillar security & privacy practice |
 | [`legal-org/`](legal-org) | 14 | 2-level: General Counsel overall lead + 5 pillars | Legal practice: corporate & commercial, regulatory & compliance, litigation & disputes, intellectual property, employment law |
 | [`ephemeral-org/`](ephemeral-org) | 22 | flat (`eph-` prefix) | Ephemeral single-task workers: the runtime's executable tier — one work package, one artifact, no state, then destroyed |
 
