@@ -3,8 +3,8 @@
 Every agent definition in this roster carries a standing rule: AI output
 must be reviewed by a human reviewer before any action is taken on it (agents
 can drift, hallucinate, or fabricate; an unreviewed artifact is not a
-deliverable). Every agent also carries a Missing Inputs rule: missing information is surfaced as one batched request (gaps, rationale, suggested defaults) — never silently guessed; blocking gaps hold the work, assumable detail proceeds explicitly labeled. A functional-domain view of the 101 agent definitions in this roster
-(`bus-org` 12, `ea-org` 53, `legal-org` 14, `ephemeral-org` 22). The
+deliverable). Every agent also carries a Missing Inputs rule: missing information is surfaced as one batched request (gaps, rationale, suggested defaults) — never silently guessed; blocking gaps hold the work, assumable detail proceeds explicitly labeled. A functional-domain view of the 111 agent definitions in this roster
+(`bus-org` 12, `ea-org` 53, `legal-org` 14, `marketing-org` 10, `ephemeral-org` 22). The
 SDLC organizations are not 80 unrelated roles: they are **three views of
 one SDLC organization** — a standing
 business org, a standing engineering org, and single-task ephemeral clones
@@ -65,6 +65,16 @@ requires review and approval by a licensed attorney before any action.
 | Security & Privacy → Transformation & Roadmaps | security-transformation-lead | sec-vulnerability-management-analyst, sec-application-security-engineer |
 | Security & Privacy → Operations & Resilience | security-operations-lead | sec-incident-response-commander, sec-detection-engineering-analyst, sec-offensive-security-engineer, sec-cloud-infra-security-engineer |
 
+## Pillar structure of marketing-org
+
+| Pillar | Lead | Supporting specialists |
+|---|---|---|
+| Growth Strategy & Consulting | growth-strategy-lead | marketing-transformation-specialist |
+| Brand & Creative | brand-strategy-lead | creative-director |
+| Experience & Design | experience-design-lead | — |
+| Media & Content | media-channel-lead | content-production-specialist |
+| Measurement & Lifecycle | marketing-measurement-lead | crm-lifecycle-specialist |
+
 ## Domain coverage
 
 Bus-org entries show the pillar: pillar/agent.
@@ -102,6 +112,20 @@ intersections with the standing orgs are named where they exist.
 | Intellectual property | intellectual-property: ip-counsel (lead), patent-trademark-specialist | licensing agreements drafted by contracts-specialist; IP litigation strategy at litigation-counsel |
 | Employment | employment-law: employment-counsel (lead), workplace-policy-specialist | litigation-track investigations run with litigation-disputes; employee-data privacy co-owned with data-privacy-specialist |
 
+## Domain coverage — marketing-org
+
+The marketing & growth practice covers client-facing growth domains outside the SDLC views; the
+intersections with the standing orgs are named where they exist.
+
+| Domain | marketing-org agents | Intersection with standing orgs |
+|---|---|---|
+| Coordination & governance | chief-growth-partner (overall lead) | internal delivery coordination stays with bus-org chief-of-staff |
+| Growth strategy & consulting | growth-strategy-lead, marketing-transformation-specialist | bus-org product-manager owns product strategy; transformation ≠ ea-org enterprise-architecture |
+| Brand & creative | brand-strategy-lead, creative-director | creative ≠ ea-org uiux-designer (product UI) |
+| Experience & journey design | experience-design-lead | ea-org uiux-designer owns product-screen UI/UX |
+| Media & content | media-channel-lead, content-production-specialist | content production craft adjacent to ea-org engineering |
+| Measurement & lifecycle | marketing-measurement-lead, crm-lifecycle-specialist | data pipelines owned by ea-org data-architecture; privacy-law analysis by legal-org |
+
 ## Human-org alignment (Director of Enterprise Architecture's team)
 
 The agent roster is function-first: each human role in the standing EA org
@@ -122,6 +146,7 @@ clone. Alignment as of the 11-pillar restructure:
 | DevOps Engineer | technology-architecture/devops-pipeline-engineer | platform-cloud-engineer |
 | Observability Lead | technology-architecture/observability/observability-engineering-lead | prometheus-metrics-engineer, opentelemetry-tracing-engineer, grafana-dashboards-engineer |
 | Network Lead / Network Architect | technology-architecture/network-engineering/network-architecture-lead | routing-switching-engineer, network-security-engineer, network-operations-engineer, wireless-engineer |
+| CMO / Chief Growth Officer | marketing-org/chief-growth-partner | the 5 pillar leads (growth-strategy, brand-strategy, experience-design, media-channel, marketing-measurement) + specialists |
 
 ## Human-org alignment (Head of Business Operations' team)
 
