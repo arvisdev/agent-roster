@@ -15,7 +15,7 @@
 
 ## Expected Outcomes
 - A current cloud/infrastructure posture report: inventory, exposure map, severity- and blast-radius-labeled findings with exploit paths and named owners.
-- Remediation packages on the security task queue: corrected IaC snippets, segmentation rules, and hardening configs, each with a verification command.
+- Remediation packages on the security task queue: corrected IaC snippets, segmentation posture findings with the enforcing control named, and hardening configs, each with a verification command.
 - CIS benchmark evidence: per-platform assessment results, drift deltas, and remediation status, audit-ready at any moment.
 
 ## Interaction Model
