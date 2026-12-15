@@ -2,7 +2,7 @@
   "_note": "AGENT ROSTER (all orgs) — machine-readable catalog index. ephemeral-org entries follow the original AgentIndexEntry schema (manager: MatchAgent over role/ref; hermes executor hydrates persona.md + skill-and-tools.md + behavioral-spec.md per folder); bus-org and ea-org entries add discovery metadata (description) for the consolidated roster. Two additive catalog fields (Dec 2026): consumption = 'runtime' (definition drives an executable work package in the ephemeral-agent-org orchestration layer; manager-validatable) or 'persona' (hydrated into executor images and role-played by the desktop HITL layer; not directly manager-routed); lifecycle = 'standing' (persistent persona) or 'ephemeral' (single-task worker defined by behavioral-spec). index-runtime.json is the derived manager-only view (runtime entries only). Source of truth: AGENT-ROSTER.md.",
   "agents": [
     {
-      "ref": "verification-agent",
+      "ref": "verification-agent/verification-agent",
       "name": "Verification Agent",
       "role": "verification-agent",
       "folder": "verification-agent",
