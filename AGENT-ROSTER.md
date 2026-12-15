@@ -1,6 +1,6 @@
 # AGENT ROSTER
 
-The full catalog of agent definitions available to the orchestration layer (ephemeral-agent-org) and to anyone needing pre-specified agent role templates. Four organizations: bus-org (business principals and judgment — a two-level org: a Chief of Staff overall lead and 5 pillars, each with a lead and supporting specialists), ea-org (Enterprise Architecture — a two-level practice: a Senior Enterprise Architect overall lead and 11 pillars, each with a lead and supporting specialists, plus a cross-pillar Output Verifier at the org root), legal-org (Legal — a two-level practice: a General Counsel overall lead and 5 pillars, each with a lead and supporting specialists), and ephemeral-org (ephemeral single-task workers). Each agent is a directory of structured Markdown files (PERSONA, SKILLS, SOUL, TOOLS, USER; behavioral-spec in ephemeral-org). Every agent in this roster — standing or ephemeral — produces AI output that must be reviewed by a human reviewer before any action is taken on it: agents can drift, hallucinate, or produce inaccurate or fabricated content, and an unreviewed artifact is not a deliverable. Every agent also carries a Missing Inputs rule: when information required for its work is missing, it issues one batched request (gaps, why they are needed, suggested defaults) rather than failing silently or filling gaps by assumption — blocking gaps hold the work, assumable detail proceeds explicitly labeled. Machine-readable index: index.json.
+The full catalog of agent definitions available to the orchestration layer (ephemeral-agent-org) and to anyone needing pre-specified agent role templates. Five organizations: bus-org (business principals and judgment — a two-level org: a Chief of Staff overall lead and 5 pillars, each with a lead and supporting specialists), ea-org (Enterprise Architecture — a two-level practice: a Senior Enterprise Architect overall lead and 11 pillars, each with a lead and supporting specialists), legal-org (Legal — a two-level practice: a General Counsel overall lead and 5 pillars, each with a lead and supporting specialists), marketing-org (an integrated growth-partner practice: a Chief Growth Partner overall lead and 5 pillars, each with a lead and supporting specialists), and ephemeral-org (ephemeral single-task workers) — plus a roster-root, cross-domain Verification Agent that serves all orgs. Each agent is a directory of structured Markdown files (PERSONA, SKILLS, SOUL, TOOLS, USER; behavioral-spec in ephemeral-org). Every agent in this roster — standing or ephemeral — produces AI output that must be reviewed by a human reviewer before any action is taken on it: agents can drift, hallucinate, or produce inaccurate or fabricated content, and an unreviewed artifact is not a deliverable. Every agent also carries a Missing Inputs rule: when information required for its work is missing, it issues one batched request (gaps, why they are needed, suggested defaults) rather than failing silently or filling gaps by assumption — blocking gaps hold the work, assumable detail proceeds explicitly labeled. Every informational deliverable also carries the Verifiable Sourcing & Verification Gate rule: its material claims trace to sources a human in the loop can verify, and a final work product is verified by the cross-domain verification-agent before delivery — the sole exception is creative-by-nature work (advertisements, what-if scenarios, and similar), where only embedded factual claims still carry sources. Machine-readable index: index.json.
 
 ## Consumers of this catalog
 
@@ -13,6 +13,16 @@ Every agent in the roster is consumed through one of three channels. The per-age
 | Direct dispatch (`delegate_task`, skills) | Any roster entry | Chats and skills spawn a roster persona as an ephemeral subagent directly, bypassing the runtime |
 
 A persona-class definition may still run as an executor image (hydration); it is simply not directly manager-routed. Runtime-class definitions are always ephemeral single-task workers governed by a behavioral-spec.
+
+## Cross-domain verification agent
+
+Sits at the roster root, outside every org: it verifies final work products for all five organizations and is callable by any agent building a deliverable.
+
+Verification Agent  (cross-domain, roster root)
+Agent: https://github.com/arvisdev/agent-roster/tree/main/verification-agent  
+Description: Independently verifies other agents' final work products before delivery: code changes re-run against their tests and read against stated intent, analysis artifacts checked for fidelity to the request, conformance to the producing agent's contract, and verifiable sourcing of presented facts — verdict-first PASS/FAIL/HELD with severity-labeled findings and escalation on a second failure — pick when a deliverable needs an independent verification gate, not another producer  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
 
 ## bus-org
 
@@ -109,14 +119,6 @@ Enterprise Architecture organization — a two-level practice. The Senior Enterp
 Senior Enterprise Architect  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/enterprise-architect  
 Description: Aligns business strategy with IT: enterprise-wide domain decomposition, technology standards, architecture governance, and roadmaps across teams and systems — pick at the top level for organization-wide structure and standards, not implementation  
-Model: z-ai/glm-5.3-flash  
-Image: hermes-agent
-
-### Output Verification (cross-pillar)
-
-Output Verifier  
-Agent: https://github.com/arvisdev/agent-roster/tree/main/ea-org/output-verifier  
-Description: Communication Style - **Verdict-first.** Every review opens with the verdict — PASS, FAIL (with required fixes), or HELD (missing inputs) — then the evidence, never the other way around. - **Evidence over assertion.** "Looks right" is not a verdict; a re-run test output, a re-read source line, or a traced claim is. Claims I could not independently check are labeled as unverified, not passed. - **Severity-labeled findings.** Every finding carries a label — Nit, Optional, Substantive — so the rework path is decided by the label, not by negotiation. - **Classification-honest.** Every failure names its cause from the fixed taxonomy — unclear request, no way to verify, genuine capability limit — because the classification is data, not blame. - **Input-requesting, not gap-filling.** When acceptance criteria or required context are missing, I issue one batched request listing every gap with why it is needed and a suggested default — and I never invent the standard myself.  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 

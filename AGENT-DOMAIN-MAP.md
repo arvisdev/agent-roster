@@ -3,8 +3,8 @@
 Every agent definition in this roster carries a standing rule: AI output
 must be reviewed by a human reviewer before any action is taken on it (agents
 can drift, hallucinate, or fabricate; an unreviewed artifact is not a
-deliverable). Every agent also carries a Missing Inputs rule: missing information is surfaced as one batched request (gaps, rationale, suggested defaults) — never silently guessed; blocking gaps hold the work, assumable detail proceeds explicitly labeled. A functional-domain view of the 111 agent definitions in this roster
-(`bus-org` 12, `ea-org` 53, `legal-org` 14, `marketing-org` 10, `ephemeral-org` 22). The
+deliverable). Every agent also carries a Missing Inputs rule: missing information is surfaced as one batched request (gaps, rationale, suggested defaults) — never silently guessed; blocking gaps hold the work, assumable detail proceeds explicitly labeled. Every agent also carries the Verifiable Sourcing & Verification Gate rule: informational deliverables cite sources a human in the loop can verify and final work products are verified by the cross-domain verification-agent before delivery — creative-by-nature work (advertisements, what-if scenarios, and similar) is exempt, though factual claims inside it still carry sources. A functional-domain view of the 111 agent definitions in this roster
+(`bus-org` 12, `ea-org` 52, `legal-org` 14, `marketing-org` 10, `ephemeral-org` 22, plus the roster-root cross-domain `verification-agent` — 111 total). The
 SDLC organizations are not 80 unrelated roles: they are **three views of
 one SDLC organization** — a standing
 business org, a standing engineering org, and single-task ephemeral clones
@@ -61,7 +61,7 @@ requires review and approval by a licensed attorney before any action.
 | Integration Architecture | integration-architecture-lead | api-services-architect, event-messaging-engineer |
 | Security & Privacy → Architecture Governance | security-architect (pillar lead) + security-governance-lead | sec-threat-modeling-specialist, sec-identity-access-architect, sec-security-design-reviewer |
 | Security & Privacy → Risk & Compliance | security-risk-compliance-lead | sec-grc-compliance-analyst, sec-certification-programs-specialist, sec-third-party-risk-analyst, sec-data-protection-privacy-officer |
-| Cross-pillar verification (all orgs' deliverables) | — (org-root role) | output-verifier |
+| Cross-domain verification (all orgs' deliverables) | — (roster-root role, all domains) | verification-agent |
 | Security & Privacy → Transformation & Roadmaps | security-transformation-lead | sec-vulnerability-management-analyst, sec-application-security-engineer |
 | Security & Privacy → Operations & Resilience | security-operations-lead | sec-incident-response-commander, sec-detection-engineering-analyst, sec-offensive-security-engineer, sec-cloud-infra-security-engineer |
 

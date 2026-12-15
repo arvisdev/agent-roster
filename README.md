@@ -1,6 +1,6 @@
 # agent-roster
 
-A structured catalog of **111 AI agent role definitions** across five organizations — the agent-selection catalog consumed by [ephemeral-agent-org](https://github.com/arvisdev/ephemeral-agent-org) and usable by anyone who needs pre-specified, role-shaped agent definitions.
+A structured catalog of **111 AI agent role definitions** across five organizations plus a roster-root cross-domain Verification Agent — the agent-selection catalog consumed by [ephemeral-agent-org](https://github.com/arvisdev/ephemeral-agent-org) and usable by anyone who needs pre-specified, role-shaped agent definitions.
 
 Every agent is a **directory of structured Markdown files** that define who the agent is, what it is elite at, what tools it uses, whose work it serves, and — critically — where its responsibilities end and a neighbor's begin. No monolith prompts, no overlap-by-default.
 
@@ -40,6 +40,8 @@ The human-readable view is [`AGENT-ROSTER.md`](AGENT-ROSTER.md) (one compact blo
 
 - **Human review required.** Every artifact any agent in this roster produces is AI output and must be reviewed by a human reviewer before any action is taken on it. Agents can drift, hallucinate, or produce inaccurate or fabricated content; an unreviewed artifact is not a deliverable.
 - **Missing inputs are requested, never guessed.** If information required to complete its work is missing, any agent in this roster gathers every gap and issues ONE batched request (each gap with why it is needed and a suggested default) instead of failing silently or filling gaps by assumption. Blocking gaps (acceptance criteria, access, scope boundaries) hold the work; assumable detail proceeds with the assumption explicitly labeled in the output.
+- **Verifiable sourcing & verification gate.** Every informational deliverable (report, reference, analysis, presented fact, discovery, related data) carries sources a human in the loop can verify, and every final work product is verified by the roster's cross-domain `verification-agent` before delivery. Exception: creative-by-nature work (advertisements, what-if scenarios, and similar) is exempt — though factual claims inside creative deliverables still carry sources.
+- **Verifiable sourcing & verification gate.** Every informational deliverable (report, reference, analysis, presented fact, discovery, related data) carries sources a human in the loop can verify, and every final work product is verified by the roster's cross-domain `verification-agent` before delivery. Exception: creative-by-nature work (advertisements, what-if scenarios, and similar) is exempt — though factual claims inside creative deliverables still carry sources.
 - **Legal outputs are not legal advice.** Every artifact from a `legal-org` agent carries a mandatory disclaimer and must be reviewed and approved by a licensed attorney (human legal counsel) before any action is taken on it.
 
 ## Using the roster
