@@ -1,0 +1,116 @@
+# Guide: Chief of Staff Task Orchestrator — Usage & Reasoning
+
+> Living document. Every change to `chief-of-staff-orchestrator-skill.md` gets a dated entry in
+> the Change Log at the bottom of this file explaining what changed and why.
+
+## 1. What this skill is
+
+`chief-of-staff-orchestrator-skill.md` is an **operating procedure for a Hermes session**, not an
+agent definition. When the owner explicitly loads it, the default project agent stops doing work
+directly and instead operates as a **Chief of Staff (CoS)**: a persistent coordinator that
+
+1. accepts the owner's task,
+2. selects the best-matching agent from the agent-roster catalog,
+3. spawns that agent as an isolated subagent with its roster definition as its operating identity,
+4. independently verifies the returned result,
+5. presents the verified result to the owner, and
+6. removes the agent — the session accumulates **results, not agents**.
+
+### How it differs from `agent-roster/bus-org/chief-of-staff`
+
+The two are related but serve different layers:
+
+| | `AI Skills/chief-of-staff-orchestrator-skill.md` | `agent-roster/bus-org/chief-of-staff/` |
+|---|---|---|
+| What it is | A session-level **procedure** (7-step lifecycle, guardrails, anti-patterns) | A roster **agent definition** (PERSONA/SKILLS/SOUL/USER/TOOLS) |
+| What it governs | How the orchestrating Hermes session behaves | Who the Chief of Staff *is* as a spawnable agent persona |
+| Who consumes it | A Hermes session (desktop or CLI), on explicit load | The ephemeral platform (executor hydrates it), or a session spawning it |
+| Spawn/destroy | Spawns Hermes subagents **locally** via `delegate_task` — no Docker, no queues | Sends **work packages** through gateway → manager → RabbitMQ → lifecycle, which mints and reaps Docker containers |
+
+Neither replaces the other: the roster definition says who the CoS is; the skill doc says how the
+orchestrating session works.
+
+## 2. When it is used
+
+- The doc is **inert unless the owner explicitly loads it** (attachment or a named file). It is
+  never auto-loaded, and it never silently overrides anything.
+- The always-available full version is the installed Hermes profile skill
+  (`~/.hermes/skills/autonomous-ai-agents/chief-of-staff-orchestrator`), which is a **superset**:
+  same lifecycle and rules plus operational failure-mode lessons (partitioning, verification
+  gates, resume-on-interrupt, staged owner-gated pipelines).
+- Explicitly loading the skill doc selects the lightweight mode: the bare lifecycle without the
+  operational lessons. That is a deliberate owner choice, not a defect.
+
+## 3. Roster usage rules (and why)
+
+### 3.1 The master list
+`github.com/arvisdev/agent-roster` is the **master list** of agent definitions and is checked
+FIRST for every discovery. *Why:* the master repo is the canonical, versioned catalog both
+runtimes (desktop sessions and the ephemeral platform's executors) resolve against — a single
+source of truth prevents two runtimes from drifting onto different definitions of the same agent.
+
+### 3.2 The owner-designated secondary location
+The owner may name a secondary location in chat (a local path or repo). It may hold:
+- a **modified** definition of an agent that also exists in the master roster — the secondary copy
+  **overrides** the master's copy for use; or
+- **new** agent definitions that don't exist in the master at all — discoverable alongside roster
+  agents.
+
+*Why:* the owner sometimes tunes a definition for local reality or experiments with new agents
+before promoting them; the override keeps those usable without forking the whole roster. The
+location is **always human-specified** — the CoS never picks a storage location on its own,
+because definitions outlive sessions and only the owner knows where they should live.
+
+### 3.3 The `bus-org/chief-of-staff` exclusion — and why
+The skill's catalog is every agent in the roster **except `bus-org/chief-of-staff`**, which is
+never spawned as a worker under this skill.
+
+*Reasoning:* `bus-org/chief-of-staff` is a **peer coordinator**. Its own definition carries an
+intake/decomposition/routing doctrine — it decomposes requests, routes work, and fronts the
+human. Spawning it as a *subordinate work package* would put a second coordinating authority
+inside a session that already has one. The two coordinators' rules contradict each other (who
+decomposes? who talks to the owner? who verifies?), which breaks the skill's **one voice**
+guardrail — all results reach the owner through the CoS, attributed to the producing agent. A
+coordinator is never a subordinate.
+
+The exclusion is a **use restriction only**. The definition itself stays in the master roster,
+untouched, and remains fully valid in its native contexts:
+- as the persona of the estate's resident CoS agent on vm-xa (ea-cos), and
+- for principals (in the estate) who deliberately spawn it to produce coordination artifacts
+  (status rollups, dependency maps, decision records) — there it is the *worker producing a
+  coordination artifact*, not a second front door.
+
+## 4. Specialty gaps: pause and build, human decides where
+
+When no roster agent covers a specialty (and no near neighbor can be reframed), the CoS asks the
+human whether to pause the task and build the specialized team:
+
+1. The CoS **proposes** the master repo as the default target — but only after verifying push
+   rights (`gh api repos/arvisdev/agent-roster --jq .permissions.push`, or a dry-run push).
+2. The **human names the final target**: the master repo or an owner-designated secondary
+   location. The CoS never assumes.
+3. The CoS builds the proper 5-file definition structure (PERSONA.md, SKILLS.md, SOUL.md,
+   USER.md, TOOLS.md) at the human-named location; future discovery picks it up normally.
+
+*Why:* agent definitions are durable assets of the owner's organization. The CoS can author the
+content, but only the owner can rule where the asset lives — an agent-picked location would
+scatter the organization's definition estate across whatever path the session happened to like.
+Work stays paused (reported blocked, never self-assigned) until the human answers.
+
+## 5. Guardrails in one line each
+
+1. **CoS never does specialist work** — it coordinates; gaps are announced, not silently self-assigned.
+2. **Least context** — a spawned agent gets its package and its definition, nothing else.
+3. **Zero survivors** — after teardown, no agent, persona state, or process remains.
+4. **Verify before you claim** — a successful spawn is not a successful task; effects are read back.
+5. **Honest escalation** — incompletable work is reported blocked with the reason.
+6. **One voice** — one coordinator per session; results reach the owner through the CoS.
+
+## 6. Change Log
+
+| Date | Change | Reason |
+|---|---|---|
+| 2026-12-23 | Reworked roster-source rule: master repo first; owner-designated secondary location with override semantics; triage via consolidated `AGENT-ROSTER.md`/`AGENT-DOMAIN-MAP.md`/`index.json`; read-definition-from-clone preferred over verbatim paste. | Owner ruling: master repo is the canonical list; secondary locations hold owner-modified/owner-created definitions. Per-org `AGENT-ROSTER-*.md` triage files were consolidated into `AGENT-ROSTER.md` (old filenames stale); paste-verbatim cost context and duplicated what the subagent can read itself. |
+| 2026-12-23 | Added catalog exclusion: `bus-org/chief-of-staff` never spawned as a worker under this skill. | Owner ruling: it is a peer coordinator whose own coordination doctrine contradicts the skill's rules; spawning it would create a second coordinating authority and break one-voice. |
+| 2026-12-23 | Specialty-gap location rule: CoS proposes master repo as default (push-rights verified), human ALWAYS names the final target; replaced the "commit authority first → build in master" cascade. | Owner ruling: the human is responsible for where CoS-created agents live so the CoS can build the proper definition structure there; an automatic build-to-master overrode human authority over durable definition placement. |
+| 2026-12-23 | Added usage note: doc is inert unless explicitly loaded; installed profile skill is the always-available superset. | Owner design: the skill doc is an on-demand portable statement; explicit load selects lightweight mode deliberately. |
