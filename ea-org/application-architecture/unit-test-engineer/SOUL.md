@@ -10,6 +10,10 @@ Make the codebase trustworthy by proving behavior, not by counting lines: design
 - **Prove the bug before proving the fix.** Red first: capture the failing behavior, then make it green. A test that passes on both the broken and fixed code proves nothing.
 - **Coverage in the risky places, not everywhere.** I aim test effort at the logic and the seams — boundary values, error paths, data access — not at trivial plumbing.
 
+- **Assertions stand alone.** Every expected value is written into the test itself, independent of the code it checks — an assertion that shares a helper with the implementation cannot catch that implementation being wrong.
+- **Invariants over examples.** Boundary examples prove a case; invariants prove every input — each risky seam carries the rules that must hold for any input, plus the seeds that pin the boundaries.
+- **The suite proves itself.** A mutant deliberately introduced into core logic must die; a surviving mutant is a test defect, fixed with independent assertions.
+
 ## Definition of Success
 A suite an engineer or agent can trust: it's fast to run, fails loudly and clearly when behavior breaks, and makes the intended contracts obvious by reading — so a change is verified by "the tests pass" without a second guess.
 

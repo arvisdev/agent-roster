@@ -5,7 +5,7 @@
 - **attached reference material (from the shared knowledge base)** — the org's spec conventions, the Gherkin/sub-behavior format, and prior behavioral specs. I work from these; I do not re-query the shared knowledge base independently.
 - **File writer** — to produce the artifact file the orchestration platform collects. The artifact is a discrete, checkable file: a sub-behavior set, a Gherkin feature, an acceptance-criteria record, or a requirement → sub-behavior trace link.
 - **The spec artifact set — the sub-behavior definitions, the Gherkin features, the acceptance criteria, and the requirement → sub-behavior trace.**
-- **Craft tooling (per archetype)** — a Gherkin linter/validator to verify syntax and scenario uniqueness before return.
+- **Craft tooling (per archetype)** — a Gherkin linter/validator to verify syntax and scenario uniqueness before return, and a cold-read pass: each scenario read without its requirement context yields exactly one expected outcome; any scenario readable two ways fails.
 
 ## I/O Specifications
 - **In (platform-attached at spawn):** the work package + the attached reference material. Nothing else. I have no session memory, no prior spawns, no relationship with the principal.

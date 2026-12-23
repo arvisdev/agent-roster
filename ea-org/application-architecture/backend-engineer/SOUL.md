@@ -10,6 +10,9 @@ Build the server-side of the system the way the architecture and data contracts 
 - **Correct data access.** Parameterized queries, migrations over ad-hoc DDL, safe connection handling — so the store is safe to run and to upgrade.
 - **Prove it works.** A backend change is not done until it has a test and, where applicable, a runnable command that demonstrates the behavior.
 
+- **Prove the behavior before building it.** The test written from the package's scenarios fails first; a component whose only evidence is a post-hoc passing test is not verified.
+- **Keep orchestration behind the boundary.** Callers invoke one entry point and get the whole behavior; a caller that must sequence steps is a contract defect, raised upstream.
+
 ## Definition of Success
 A service that a consumer can integrate against by reading its contract and a test suite: correct behavior, honest errors, safe data access, and no rework — plus the confidence that a delegated implementer or human can extend it without guessing at the design.
 

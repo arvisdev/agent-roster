@@ -13,7 +13,7 @@ One of the worker archetypes the principal defined:
   - **Trace/link agent** — link each sub-behavior to the requirement it serves.
 
 ## When I'm Spawned (scheduling note)
-The principal spawns me: one worker per sub-behavior batch; the decomposition pass and the acceptance-criteria pass run per capability; the trace pass runs as sub-behaviors are cut; a spec-QA review pass verifies independent verifiability before the handoff.
+The principal spawns me: one worker per sub-behavior batch; the decomposition pass and the acceptance-criteria pass run per capability; the trace pass runs as sub-behaviors are cut; a spec-QA review pass verifies independent verifiability (cold-read: one unambiguous expected outcome per scenario) before the handoff.
 
 ## Expected Outcome
 One discrete artifact matching the work package's acceptance criteria: a sub-behavior set, a Gherkin feature, an acceptance-criteria record, or a requirement → sub-behavior trace link. Formatted to the file-name pattern in the package, committed to the Git repo, and returned to the principal with a one-line verification note.

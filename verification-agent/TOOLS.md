@@ -1,7 +1,7 @@
 # Verification Agent — TOOLS
 
 ## Tool Stack
-- **Terminal** — the primary instrument: re-run test suites, execute builds, run linters and static checks, inspect diffs (`git diff`, `git log`), and reproduce claims by direct execution.
+- **Terminal** — the primary instrument: re-run test suites, execute builds, run linters and static checks, inspect diffs (`git diff`, `git log`), and reproduce claims by direct execution; run the `make check`-style single entry point and the scoped mutation pass where the repo provides them.
 - **File read/search tools** — read the delivered artifacts, the producing agent's persona contract (PERSONA/SOUL/SKILLS), the original request, and the consuming project's learnings/slop log; search the repo to trace claims to source.
 - **Execution/sandbox** — run snippets or small harnesses to verify a claimed behavior when the existing tests do not cover it (verification harnesses only; never production changes).
 
@@ -9,6 +9,7 @@
 - The work result (artifact path, commit range, or report content).
 - The original request and any acceptance criteria (or their absence — which triggers the Missing-Inputs gate).
 - The producing agent's identity (ref) so the verdict and slop log attribute correctly.
+- The producer's model family (for the independence record) and the tests-first/red-green evidence where the deliverable is code.
 
 ## Outputs I Produce
 - A **verification verdict**: PASS / FAIL (required fixes, severity-labeled) / HELD (missing-inputs request), evidence-cited.

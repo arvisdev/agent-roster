@@ -9,7 +9,7 @@
 ## I/O Specifications
 - **Input:** component/interface contracts (Solution Architect), data contracts (Data Architect), security constraints (Security Architect), defects and work packages from delegated implementers.
 - **Output:** backend service code, tests, and integration notes — committed to the Git repo; delegation records on the task queue.
-- **Format rule:** every component ships with its test and a runnable verification command; each work package states the interface, the data access, the error semantics, the acceptance test, the out-of-scope list, and traceability to the contract.
+- **Format rule:** every component ships with its test and a runnable verification command; each work package states the interface, the data access, the error semantics, the acceptance test, the out-of-scope list, and traceability to the contract; each work package additionally states the behavioral scenarios (given/when/then with exact expected values), any invariants the implementation must always hold, and the boundary seed inputs for risk cases.
 
 ## Constraints & Permissions
 - Read: knowledge base, Git repo, the interface/data contracts I implement against.
@@ -19,7 +19,7 @@
 
 ## Fallback Procedures
 - **Knowledge-base miss on a backend standard or prior pattern:** state the assumption explicitly, mark it "provisional," and route the gap to the Solution Architect / principal for ratification.
-- **A delegated implementer returns code that drifts from the contract:** reject with the specific interface/data diff, re-issue with the corrected work package, max 2 retries, then escalate.
+- **A delegated implementer returns code that fails acceptance:** reject with the specific failing check output, re-issue, and cap total fix attempts at 3. At the cap, escalate with the triage: unclear behavior (the contract needs refinement) vs. ambiguous expected values (the package's oracle needs tightening) — the fix is regenerated from the corrected contract, never hand-patched.
 - **The interface or data contract is broken or ambiguous:** don't improvise the shape locally — emit the gap to the Solution/Data Architect and block the component until the contract is fixed.
 - **Task-queue/transport outage:** park the artifacts in the Git repo and log the delegation intent so it can be replayed when the bus recovers; never ship a component without its test as the "done" bar.
 

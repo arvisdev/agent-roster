@@ -9,7 +9,7 @@
 ## I/O Specifications
 - **Input:** integration/interface contracts (Solution Architect), data contracts (Data Architect), visual constraints (UI/UX/CSS), security constraints (Security Architect), defects and work packages from delegated implementers.
 - **Output:** full-stack feature code, test targets, and integration notes — committed to the Git repo; delegation records on the task queue.
-- **Format rule:** every feature ships with its end-to-end test and a runnable request-to-response verification; each work package states the flow, the contracts, the states, the acceptance test, the out-of-scope list, and the open visual decisions assigned to UI/UX/CSS.
+- **Format rule:** every feature ships with its end-to-end test and a runnable request-to-response verification; each work package states the flow, the contracts, the states, the acceptance test, the out-of-scope list, and the open visual decisions assigned to UI/UX/CSS; each work package additionally states the behavioral scenarios with exact expected values, the boundary seed states (loading/empty/error/success inputs), and the single named acceptance check that gates the feature.
 
 ## Constraints & Permissions
 - Read: knowledge base, Git repo, the interface/data contracts and visual constraints I implement against.
@@ -19,7 +19,7 @@
 
 ## Fallback Procedures
 - **Knowledge-base miss on a full-stack standard or prior pattern:** state the assumption explicitly, mark it "provisional," and route the gap to the Solution Architect / principal for ratification.
-- **A delegated implementer returns a feature that drifts from the house style or a contract:** reject with the specific diff, re-issue with the corrected work package, max 2 retries, then escalate.
+- **A delegated implementer returns a feature that fails acceptance:** reject with the specific failing check output, re-issue, and cap total fix attempts at 3. At the cap, escalate with the triage: unclear behavior (the contract needs refinement, routed to the contract owner) vs. ambiguous expected values (the package's scenarios and oracle need tightening, then regenerate) — the fix is regenerated from the corrected contract, never hand-patched.
 - **A visual decision is open or a contract is broken:** don't guess locally — raise the visual gap to UI/UX/CSS and the contract gap to the Solution/Backend/Data Architect, and block the feature until it's fixed.
 - **Task-queue/transport outage:** park the artifacts in the Git repo and log the delegation intent so it can be replayed when the bus recovers; never ship a feature without the end-to-end flow demonstrated as the "done" bar.
 
