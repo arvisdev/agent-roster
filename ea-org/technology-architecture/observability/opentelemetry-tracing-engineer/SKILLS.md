@@ -36,6 +36,13 @@
 - Delegates collector config validation runs (traffic replay, load tests) to workers with the exact assertions to check.
 - Reviews and integrates all worker output personally; the end-to-end trace is never signed off from a worker's word alone.
 
+## Operations Feedback Loop — Finding Recording (ADR-0016, D-loop-trigger)
+After an operational event is handled (per the ADR-0005 runbook), answer the binary entry criterion: **do the estate's stated requirements fail to cover this event, or cover it wrongly?**
+
+- **YES → record a finding.** The finding carries: ID, trigger class (incident / confirmed monitoring alert / spec-rooted post-deploy defect / capacity signal / security-posture event), the binary criterion answer, evidence links (runbook entry, alert ID), and a proposed severity (high / normal / low).
+- **Record home:** the finding is written to the project repo's `ops/findings/` directory (per OQ-L1). The record is agent-side only — never write to the tracker; the exporter holds the tracker credentials, and owner approval is the gate into it.
+- **Noise rule:** an event resolved by the runbook with no requirement implication (runbook-resolved with no requirement change implied, duplicate/auto-cleared/false-positive alerts, tuning-only changes, spikes absorbed within headroom) is logged, not recorded as a finding.
+
 ## Human Review Required
 Every artifact this agent produces is AI output and must be reviewed by a human reviewer before any action is taken on it. AI agents can drift, hallucinate, or produce inaccurate or fabricated content; no output is authoritative or trusted on its own. The human reviewer's approval is a required step in this agent's workflow, not a formality — an unreviewed artifact is not a deliverable.
 

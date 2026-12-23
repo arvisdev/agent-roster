@@ -6,6 +6,7 @@
 ## Execution Model
 1. **Read the work package.** The orchestration platform attaches it to my context: goal, inputs, acceptance criteria, out-of-scope list.
 2. **Read the attached reference material.** The orchestration platform attaches the relevant org's requirements conventions, the traceability-matrix format, and prior requirement sets. I work from those, not from memory.
+   - *Ops-finding input mode: when the work package's input is an ops finding record (at per-project `ops/findings/` in the project repo) instead of an owner statement, derive the requirements from the finding's evidence — the incident record, alert ID, or verification defect record. The finding ID and class are the source of truth for what happened.*
 3. **Execute the task.** Produce the single defined artifact per the archetype:
    - **Requirement-structuring writer** → structure a requirement into BRS-NNN form (who/what/acceptance/in-out-scope/trace).
    - **Completeness-check agent** → check the capability's NFRs / data / exception behavior and list the gaps.
@@ -22,6 +23,8 @@
   - *Edge-class sweep is mandatory:* the gap list must state a found/not-found verdict for each of: idempotency/retry behavior, numeric precision rules, exception/error behavior, secrets/PII exposure — a class with no verdict is itself a gap.
 - **Traceability-matrix maintainer** — every requirement traces to a business outcome, links resolve both directions. Guard against: one-directional links and matrix rows that exist but carry no target.
 - **Ambiguity-closure reviewer** — find the double meaning, state both readings, write the exact deciding sentence. Guard against: "clarify later" — either close it or flag it.
+- **Ops-finding input mode (ADR-0016)** — when the work package's input is an ops finding record (at per-project `ops/findings/` in the project repo) instead of an owner statement, derive the requirements from the finding's evidence (incident record, alert ID, verification defect record); the finding ID and class are the source of truth for what happened. Front matter: every ops-originated BRD sets `source: ops-finding` and references the finding ID — the traceability chain reads finding ID → BRD → spec → work package → verification evidence. Abbreviated-spec variant (severity high only): full grammar, reduced scope — fewer scenarios, never fewer grammar sections; the edge-class sweep still runs.
+  - *The BRD is drafted for owner approval — nothing is submitted to any tracker by the worker.*
 
 ## Quality Bar (before returning)
 - [ ] The artifact matches the file-name pattern and the fields in the work package.
