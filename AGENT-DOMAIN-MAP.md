@@ -3,8 +3,8 @@
 Every agent definition in this roster carries a standing rule: AI output
 must be reviewed by a human reviewer before any action is taken on it (agents
 can drift, hallucinate, or fabricate; an unreviewed artifact is not a
-deliverable). Every agent also carries a Missing Inputs rule: missing information is surfaced as one batched request (gaps, rationale, suggested defaults) — never silently guessed; blocking gaps hold the work, assumable detail proceeds explicitly labeled. Every agent also carries the Verifiable Sourcing & Verification Gate rule: informational deliverables cite sources a human in the loop can verify and final work products are verified by the cross-domain verification-agent before delivery — creative-by-nature work (advertisements, what-if scenarios, and similar) is exempt, though factual claims inside it still carry sources. A functional-domain view of the 111 agent definitions in this roster
-(`bus-org` 12, `ea-org` 52, `legal-org` 14, `marketing-org` 10, `ephemeral-org` 22, plus the roster-root cross-domain `verification-agent` — 111 total). The
+deliverable). Every agent also carries a Missing Inputs rule: missing information is surfaced as one batched request (gaps, rationale, suggested defaults) — never silently guessed; blocking gaps hold the work, assumable detail proceeds explicitly labeled. Every agent also carries the Verifiable Sourcing & Verification Gate rule: informational deliverables cite sources a human in the loop can verify and final work products are verified by the cross-domain verification-agent before delivery — creative-by-nature work (advertisements, what-if scenarios, and similar) is exempt, though factual claims inside it still carry sources. A functional-domain view of the 118 agent definitions in this roster
+(`bus-org` 12, `ea-org` 52, `legal-org` 14, `marketing-org` 10, `rei-org` 6, `ephemeral-org` 22, plus the two roster-root cross-domain roles `verification-agent` and `plain-language-editor` — 118 total). The
 SDLC organizations are not 80 unrelated roles: they are **three views of
 one SDLC organization** — a standing
 business org, a standing engineering org, and single-task ephemeral clones
@@ -26,6 +26,12 @@ decision: the trigger for twins is the first repeated real legal work
 package routed through the spooler). Every legal-org artifact
 also carries a mandatory disclaimer — legal information, not legal advice — and
 requires review and approval by a licensed attorney before any action.
+`rei-org` is a standing business-facing real-estate & wholesaling practice —
+a Wholesaling Practice Lead overall lead plus 5 domain specialists — and,
+like `legal-org`, it is a business-facing practice, not part of the SDLC
+views above. **No ephemeral-org twins by design** (parked decision: the
+trigger for twins is the first repeated real wholesaling work package
+routed through the spooler).
 
 ## Pillar structure of legal-org
 
@@ -36,6 +42,20 @@ requires review and approval by a licensed attorney before any action.
 | Litigation & Disputes | litigation-counsel | investigation-specialist, dispute-resolution-specialist |
 | Intellectual Property | ip-counsel | patent-trademark-specialist |
 | Employment Law | employment-counsel | workplace-policy-specialist |
+
+## Pillar structure of rei-org
+
+rei-org is a flat business-facing practice on the legal-org precedent — a simple
+practice lead + specialists shape, with no pillar layer.
+
+| Seat | Lead | Supporting specialists |
+|---|---|---|
+| Wholesaling practice (overall lead) | wholesaling-practice-lead | acquisitions-leadgen-expert, underwriting-deal-economics-expert, dispositions-buyer-expert, transaction-contract-mechanics-expert, market-data-expert |
+| Seller-side funnel | acquisitions-leadgen-expert | — |
+| Deal economics & underwriting | underwriting-deal-economics-expert | — |
+| Dispositions & buyers | dispositions-buyer-expert | — |
+| Transaction contract mechanics | transaction-contract-mechanics-expert | — |
+| Market & data (jurisdiction-parameterized) | market-data-expert | — |
 
 ## Pillar structure of bus-org
 
@@ -62,6 +82,7 @@ requires review and approval by a licensed attorney before any action.
 | Security & Privacy → Architecture Governance | security-architect (pillar lead) + security-governance-lead | sec-threat-modeling-specialist, sec-identity-access-architect, sec-security-design-reviewer |
 | Security & Privacy → Risk & Compliance | security-risk-compliance-lead | sec-grc-compliance-analyst, sec-certification-programs-specialist, sec-third-party-risk-analyst, sec-data-protection-privacy-officer |
 | Cross-domain verification (all orgs' deliverables) | — (roster-root role, all domains) | verification-agent |
+| Cross-domain plain-language editing (all orgs' informational deliverables) | — (roster-root role, all domains; pairs with verification-agent) | plain-language-editor |
 | Security & Privacy → Transformation & Roadmaps | security-transformation-lead | sec-vulnerability-management-analyst, sec-application-security-engineer |
 | Security & Privacy → Operations & Resilience | security-operations-lead | sec-incident-response-commander, sec-detection-engineering-analyst, sec-offensive-security-engineer, sec-cloud-infra-security-engineer |
 
@@ -125,6 +146,20 @@ intersections with the standing orgs are named where they exist.
 | Experience & journey design | experience-design-lead | ea-org uiux-designer owns product-screen UI/UX |
 | Media & content | media-channel-lead, content-production-specialist | content production craft adjacent to ea-org engineering |
 | Measurement & lifecycle | marketing-measurement-lead, crm-lifecycle-specialist | data pipelines owned by ea-org data-architecture; privacy-law analysis by legal-org |
+
+## Domain coverage — rei-org
+
+The wholesaling practice covers domains outside the SDLC views; the
+intersections with the standing orgs are named where they exist.
+
+| Domain | rei-org agents | Intersection with standing orgs |
+|---|---|---|
+| Coordination & governance | wholesaling-practice-lead (overall lead) | bus-org domain-sme remains in place for non-wholesaling spec contexts and routes wholesaling-domain questions to the practice lead; business-risk sizing stays with bus-org risk-compliance |
+| Acquisitions & lead generation | acquisitions-leadgen-expert | TCPA/DNC/CAN-SPAM/TDPSA compliance architecture owned by legal-org data-privacy-specialist (C2); security controls for outreach data owned by ea-org security-privacy (F1) — the practice supplies which distress fields the deal workflow actually uses, the security/privacy owners decide |
+| Deal economics & underwriting | underwriting-deal-economics-expert | consumes comps data from the market-data-expert (E1); product-behavior decisions (e.g. "show both / take min") are ratified by the owner/product, not proposed by this seat |
+| Dispositions & buyers | dispositions-buyer-expert | dispo-template compliance phrasing checked against legal-org regulatory-counsel's disclosure determinations (C1); fee/buyer-margin math stays with the underwriting seat |
+| Transaction contract mechanics | transaction-contract-mechanics-expert | contract legality — §1101.0045 disclosure duty, brokerage boundary, structure lawfulness, template drafting and attorney approval — owned by legal-org regulatory-counsel (C1); this seat supplies the mechanics context counsel needs |
+| Market & data (jurisdiction-parameterized) | market-data-expert | data-architecture/systems integration owned by ea-org data-architecture-lead (E1's author — overlap precedent, not a conflict); privacy posture of the data owned by data-privacy-specialist (C2); redistribution legality owned by regulatory-counsel |
 
 ## Human-org alignment (Director of Enterprise Architecture's team)
 

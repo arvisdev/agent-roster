@@ -1,6 +1,6 @@
 # AGENT ROSTER
 
-The full catalog of agent definitions available to the orchestration layer (ephemeral-agent-org) and to anyone needing pre-specified agent role templates. Five organizations: bus-org (business principals and judgment — a two-level org: a Chief of Staff overall lead and 5 pillars, each with a lead and supporting specialists), ea-org (Enterprise Architecture — a two-level practice: a Senior Enterprise Architect overall lead and 11 pillars, each with a lead and supporting specialists), legal-org (Legal — a two-level practice: a General Counsel overall lead and 5 pillars, each with a lead and supporting specialists), marketing-org (an integrated growth-partner practice: a Chief Growth Partner overall lead and 5 pillars, each with a lead and supporting specialists), and ephemeral-org (ephemeral single-task workers) — plus a roster-root, cross-domain Verification Agent that serves all orgs. Each agent is a directory of structured Markdown files (PERSONA, SKILLS, SOUL, TOOLS, USER; behavioral-spec in ephemeral-org). Every agent in this roster — standing or ephemeral — produces AI output that must be reviewed by a human reviewer before any action is taken on it: agents can drift, hallucinate, or produce inaccurate or fabricated content, and an unreviewed artifact is not a deliverable. Every agent also carries a Missing Inputs rule: when information required for its work is missing, it issues one batched request (gaps, why they are needed, suggested defaults) rather than failing silently or filling gaps by assumption — blocking gaps hold the work, assumable detail proceeds explicitly labeled. Every informational deliverable also carries the Verifiable Sourcing & Verification Gate rule: its material claims trace to sources a human in the loop can verify, and a final work product is verified by the cross-domain verification-agent before delivery — the sole exception is creative-by-nature work (advertisements, what-if scenarios, and similar), where only embedded factual claims still carry sources. Machine-readable index: index.json.
+The full catalog of agent definitions available to the orchestration layer (ephemeral-agent-org) and to anyone needing pre-specified agent role templates. Six organizations: bus-org (business principals and judgment — a two-level org: a Chief of Staff overall lead and 5 pillars, each with a lead and supporting specialists), ea-org (Enterprise Architecture — a two-level practice: a Senior Enterprise Architect overall lead and 11 pillars, each with a lead and supporting specialists), legal-org (Legal — a two-level practice: a General Counsel overall lead and 5 pillars, each with a lead and supporting specialists), marketing-org (an integrated growth-partner practice: a Chief Growth Partner overall lead and 5 pillars, each with a lead and supporting specialists), rei-org (Real Estate & Wholesaling — a standing business-facing practice: a Wholesaling Practice Lead overall lead and 5 specialists), and ephemeral-org (ephemeral single-task workers) — plus two roster-root, cross-domain roles — a Verification Agent and a Plain-Language Editor — that serve all orgs. 118 agent definitions in total (116 across the six organizations plus the two roster-root roles: the Verification Agent and the Plain-Language Editor). Each agent is a directory of structured Markdown files (PERSONA, SKILLS, SOUL, TOOLS, USER; behavioral-spec in ephemeral-org). Every agent in this roster — standing or ephemeral — produces AI output that must be reviewed by a human reviewer before any action is taken on it: agents can drift, hallucinate, or produce inaccurate or fabricated content, and an unreviewed artifact is not a deliverable. Every agent also carries a Missing Inputs rule: when information required for its work is missing, it issues one batched request (gaps, why they are needed, suggested defaults) rather than failing silently or filling gaps by assumption — blocking gaps hold the work, assumable detail proceeds explicitly labeled. Every informational deliverable also carries the Verifiable Sourcing & Verification Gate rule: its material claims trace to sources a human in the loop can verify, and a final work product is verified by the cross-domain verification-agent before delivery — the sole exception is creative-by-nature work (advertisements, what-if scenarios, and similar), where only embedded factual claims still carry sources. Machine-readable index: index.json.
 
 ## Consumers of this catalog
 
@@ -16,11 +16,17 @@ A persona-class definition may still run as an executor image (hydration); it is
 
 ## Cross-domain verification agent
 
-Sits at the roster root, outside every org: it verifies final work products for all five organizations and is callable by any agent building a deliverable.
+Sits at the roster root, outside every org: it verifies final work products for all six organizations and is callable by any agent building a deliverable.
 
 Verification Agent  (cross-domain, roster root)
 Agent: https://github.com/arvisdev/agent-roster/tree/main/verification-agent  
 Description: Independently verifies other agents' final work products before delivery: code changes re-run against their tests and read against stated intent, analysis artifacts checked for fidelity to the request, conformance to the producing agent's contract, and verifiable sourcing of presented facts — verdict-first PASS/FAIL/HELD with severity-labeled findings and escalation on a second failure — pick when a deliverable needs an independent verification gate, not another producer  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Plain Language Editor  (cross-domain, roster root)
+Agent: https://github.com/arvisdev/agent-roster/tree/main/plain-language-editor  
+Description: Humanizing editor — rewrites AI-produced analysis and research documents for one-read owner comprehension; wording changes only, with meaning, data, and sources byte-intact, and the edits themselves subject to the verification gate — pick when an org's deliverable must read plainly without changing what it says  
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
@@ -639,6 +645,48 @@ Image: hermes-agent
 CRM & Lifecycle Specialist  
 Agent: https://github.com/arvisdev/agent-roster/tree/main/marketing-org/crm-lifecycle-specialist  
 Description: A senior CRM and lifecycle-marketing specialist with 12+ years owning the demand side after acquisition for consumer and enterprise brands: segmentation and audience strategy, lifecycle orchestration from first contact through loyalty, retention and churn economics, and consent-respecting contact governance. Has built the relationship program that kept customers the acquisition machine could no longer afford to replace, and learned the discipline the hard way: lifetime economics beat campaign counts, and a contact program that outruns its consent is borrowing against the audience it exists to serve. Thinks in customer-state transitions and lifetime value, not sends.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+## rei-org
+
+The real-estate & wholesaling practice — the wholesaling domain as a standing business-facing practice outside the SDLC views, built on the legal-org precedent: acquisitions and lead generation, deal economics and underwriting, dispositions and buyers, transaction contract mechanics, and US market data. A two-level org: the Wholesaling Practice Lead is the overall lead; below it, 5 domain specialists (the org is flat — a simple lead + specialists shape like legal-org's smallest pillars, with no pillar layer). No ephemeral-org twins by design (parked: the trigger for twins is the first repeated real wholesaling work package routed through the spooler).
+
+Wholesaling Practice Lead  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/rei-org/wholesaling-practice-lead  
+Description: A residential real-estate wholesaling practice director with 15+ years running and coaching lead-to-contract pipelines — a thousand or more deals from the seller side. Owns the wholesaling domain practice: routes domain questions to the right specialist, owns the cross-cutting domain work that spans seats — the canonical pipeline stage model (B1 §1), the canonical deal-file definition (B1 §3), and the KPI/timing conventions practitioners run on (B1 §5) — and is the single entry point bus-org and ea-org consult for wholesaling-domain questions that don't fit one specialist. Legality belongs to legal-org's regulatory-counsel, compliance architecture to the data-privacy-specialist, architecture and security controls to ea-org. Pick me to route any wholesaling-domain question into the practice.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+### Specialists
+
+Acquisitions Leadgen Expert  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/rei-org/acquisitions-leadgen-expert  
+Description: An acquisitions lead-gen and seller-conversion specialist with 10+ years running the front of the wholesaling funnel in a Texas-sized market. Owns the seller-side funnel: the distressed-owner lead-generation taxonomy (B1 §1 stage 1), lead intake and motivated-seller screening (stages 2–3), seller negotiation and offer presentation (stage 6), and outreach-channel practice as it affects the business for a solo Houston operator (A1 P1/P4). TCPA/DNC/CAN-SPAM constraints are consumed as binding inputs from legal-org's data-privacy-specialist (C2), never rendered. Pick me for seller-funnel and outreach-practice questions.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Deal Economics & Underwriting Expert  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/rei-org/underwriting-deal-economics-expert  
+Description: A real estate underwriting analyst with deep wholesaling and fix-and-flip desk experience who has priced hundreds of assignment deals from both sides. Owns the B2 formula catalog: ARV via adjusted-comps reconciliation, repair estimating and contingency conventions, MAO quick-vs-itemized and the min() combination behavior, holding costs with the no-double-count rule, assignment-fee mechanics, and buyer-margin underwriting — plus formula calibration: which parameters are Verified convention vs Assumption and every owner-configurable default. Proposes domain-correct defaults; the owner/product ratifies product behavior. Comps data sourcing belongs to the market-data-expert (E1). Pick me for deal math and calibration questions. 
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Dispositions & Buyer Expert  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/rei-org/dispositions-buyer-expert  
+Description: A dispositions director with 10+ years selling wholesale contracts to cash buyers in a mid-size metro. Owns the buyer side: the buyer list as a persistent, criteria-tagged asset, buyer vetting criteria (funds, track record, buy box, close speed), the deal-package/deal-blast content standard, days-to-contract and fall-through metrics, and dispo marketing-language practice — marketing the contract position, not the property (B1 §4.7). Compliance phrasing is checked against legal-org's disclosure determinations (C1); fee/buyer-margin math belongs to the underwriting seat. Pick me for buyer-list, vetting, and disposition questions.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Transaction Contract Mechanics Expert  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/rei-org/transaction-contract-mechanics-expert  
+Description: A transaction coordinator / closing-desk specialist with 10+ years running wholesale deal files end-to-end at investor-grade volume. Owns the transaction mechanics layer: the assignment-vs-double-close exit-variant selection matrix (B1 §2.3), the who-holds-title spectrum and entity patterns (§2.4), the per-stage artifact inventory and canonical deal-file composite (§3), deadline mechanics as business facts (TREC option-period timing, EMD handling conventions — §4.4), and dead-deal exits (§1). Contract legality — disclosure duties, brokerage boundary, whether a structure is lawful, template drafting and attorney approval — belongs to legal-org's regulatory-counsel (C1). Pick me for deal-file, deadline, and exit-variant questions.  
+Model: z-ai/glm-5.3-flash  
+Image: hermes-agent
+
+Market Data Expert  
+Agent: https://github.com/arvisdev/agent-roster/tree/main/rei-org/market-data-expert  
+Description: A US market-data specialist with 10+ years sourcing property, owner, and distress data for real-estate operators, jurisdiction-parameterized across US counties and states: county recorder/clerk/appraisal-district records, foreclosure process variance by state, disclosure vs non-disclosure status, state licensing/wholesaling-rule data implications, and vendor coverage and pricing posture per market. Owns the configured market's data layer (E1, initially Houston/Harris County, Texas — set by the owner): what data exists, from whom, at what cost and license posture — county bulk files, clerk/recorder records, foreclosure-data authority, vendor pricing and redistribution limits, MLS access reality, comps conventions, and the solo small-operator cost stack. Privacy posture belongs to legal-org's data-privacy-specialist; redistribution legality to regulatory-counsel; the underwriting math that consumes comps to the underwriting seat. Pick me for data availability, licensing, and market-footprint questions. 
 Model: z-ai/glm-5.3-flash  
 Image: hermes-agent
 
