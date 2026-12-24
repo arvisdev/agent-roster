@@ -1,20 +1,21 @@
 # agent-roster
 
-A structured catalog of **111 AI agent role definitions** across five organizations plus a roster-root cross-domain Verification Agent — the agent-selection catalog consumed by [ephemeral-agent-org](https://github.com/arvisdev/ephemeral-agent-org) and usable by anyone who needs pre-specified, role-shaped agent definitions.
+A structured catalog of **118 AI agent role definitions** across six organizations plus two roster-root, cross-domain roles (a Verification Agent and a Plain-Language Editor) — the agent-selection catalog consumed by [ephemeral-agent-org](https://github.com/arvisdev/ephemeral-agent-org) and usable by anyone who needs pre-specified, role-shaped agent definitions.
 
 Every agent is a **directory of structured Markdown files** that define who the agent is, what it is elite at, what tools it uses, whose work it serves, and — critically — where its responsibilities end and a neighbor's begin. No monolith prompts, no overlap-by-default.
 
-## The five organizations
+## The six organizations
 
 | Org | Agents | Shape | What it covers |
 |---|---|---|---|
 | [`bus-org/`](bus-org) | 12 | 2-level: Chief of Staff overall lead + 5 pillars | Business principals and judgment: product planning, business analysis, specification knowledge, risk & compliance, operations & quality |
-| [`ea-org/`](ea-org) | 53 | 2-level: Senior Enterprise Architect overall lead + 11 pillars (with observability and network-engineering sub-teams) | Enterprise architecture: business, strategy, data, application, technology, integration, and a 4-sub-pillar security & privacy practice |
+| [`ea-org/`](ea-org) | 52 | 2-level: Senior Enterprise Architect overall lead + 11 pillars (with observability and network-engineering sub-teams) | Enterprise architecture: business, strategy, data, application, technology, integration, and a 4-sub-pillar security & privacy practice |
 | [`legal-org/`](legal-org) | 14 | 2-level: General Counsel overall lead + 5 pillars | Legal practice: corporate & commercial, regulatory & compliance, litigation & disputes, intellectual property, employment law |
 | [`marketing-org/`](marketing-org) | 10 | 2-level: Chief Growth Partner overall lead + 5 pillars | Integrated end-to-end growth partner practice modeled on global agency holding companies: growth strategy & transformation, brand & creative, experience design, media & content, measurement & CRM lifecycle |
+| [`rei-org/`](rei-org) | 6 | Standing business-facing practice: Wholesaling Practice Lead overall lead + 5 domain specialists (flat — no pillar layer) | Real Estate & Wholesaling: acquisitions & lead generation, deal economics & underwriting, dispositions & buyers, transaction contract mechanics, US market data |
 | [`ephemeral-org/`](ephemeral-org) | 22 | flat (`eph-` prefix) | Ephemeral single-task workers: the runtime's executable tier — one work package, one artifact, no state, then destroyed |
 
-The standing orgs (`bus-org`, `ea-org`, `legal-org`) are two-level practices: an overall lead who routes and judges, pillar leads who orchestrate their specialists, and specialists who do the deep work. `ephemeral-org` is a near 1:1 mirror of the standing orgs, collapsed to single-artifact workers whose principals are the standing agents.
+The standing orgs (`bus-org`, `ea-org`, `legal-org`, `marketing-org`, `rei-org`) are standing practices: an overall lead who routes and judges, pillar leads who orchestrate their specialists, and specialists who do the deep work (`rei-org` is the smallest shape — a Wholesaling Practice Lead overall lead and 5 domain specialists, with no pillar layer). `ephemeral-org` is a near 1:1 mirror of the standing orgs, collapsed to single-artifact workers whose principals are the standing agents.
 
 ## Agent anatomy
 
