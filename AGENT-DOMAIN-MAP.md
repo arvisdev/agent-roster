@@ -3,8 +3,8 @@
 Every agent definition in this roster carries a standing rule: AI output
 must be reviewed by a human reviewer before any action is taken on it (agents
 can drift, hallucinate, or fabricate; an unreviewed artifact is not a
-deliverable). Every agent also carries a Missing Inputs rule: missing information is surfaced as one batched request (gaps, rationale, suggested defaults) — never silently guessed; blocking gaps hold the work, assumable detail proceeds explicitly labeled. Every agent also carries the Verifiable Sourcing & Verification Gate rule: informational deliverables cite sources a human in the loop can verify and final work products are verified by the cross-domain verification-agent before delivery — creative-by-nature work (advertisements, what-if scenarios, and similar) is exempt, though factual claims inside it still carry sources. A functional-domain view of the 118 agent definitions in this roster
-(`bus-org` 12, `ea-org` 52, `legal-org` 14, `marketing-org` 10, `rei-org` 6, `ephemeral-org` 22, plus the two roster-root cross-domain roles `verification-agent` and `plain-language-editor` — 118 total). The
+deliverable). Every agent also carries a Missing Inputs rule: missing information is surfaced as one batched request (gaps, rationale, suggested defaults) — never silently guessed; blocking gaps hold the work, assumable detail proceeds explicitly labeled. Every agent also carries the Verifiable Sourcing & Verification Gate rule: informational deliverables cite sources a human in the loop can verify and final work products are verified by the cross-domain verification-agent before delivery — creative-by-nature work (advertisements, what-if scenarios, and similar) is exempt, though factual claims inside it still carry sources. A functional-domain view of the 119 agent definitions in this roster
+(`bus-org` 12, `ea-org` 53, `legal-org` 14, `marketing-org` 10, `rei-org` 6, `ephemeral-org` 22, plus the two roster-root cross-domain roles `verification-agent` and `plain-language-editor` — 119 total). The
 SDLC organizations are not 80 unrelated roles: they are **three views of
 one SDLC organization** — a standing
 business org, a standing engineering org, and single-task ephemeral clones
@@ -74,7 +74,7 @@ practice lead + specialists shape, with no pillar layer.
 | Business Architecture | business-architecture-lead | business-capability-analyst, business-process-analyst, organizational-design-analyst |
 | Strategy & Alignment Architecture | strategy-alignment-lead | technology-strategy-planner, portfolio-investment-analyst, transition-roadmap-planner |
 | Data Architecture | data-architecture-lead | data-governance-steward, data-engineer |
-| Application Architecture | application-architecture-lead | backend-engineer, fullstack-engineer, css-specialist, uiux-designer, unit-test-engineer |
+| Application Architecture | application-architecture-lead | backend-engineer, fullstack-engineer, css-specialist, uiux-designer, style-guide-author, unit-test-engineer |
 | Technology Architecture | technology-architecture-lead | platform-cloud-engineer, devops-pipeline-engineer, infrastructure-resilience-engineer |
 | Technology Architecture → Observability | observability-engineering-lead | prometheus-metrics-engineer, opentelemetry-tracing-engineer, grafana-dashboards-engineer |
 | Technology Architecture → Network Engineering | network-architecture-lead | routing-switching-engineer, network-security-engineer, network-operations-engineer, wireless-engineer |
@@ -112,7 +112,7 @@ Bus-org entries show the pillar: pillar/agent.
 | Architecture (solution/data) | — | application-architecture + data-architecture pillar leads | eph-enterprise-architect, eph-solution-architect, eph-data-architect |
 | Engineering & build | — | backend-engineer, fullstack-engineer, css-specialist, data-engineer | eph-backend-engineer, eph-fullstack-engineer, eph-css-specialist, eph-data-engineer |
 | Security | — | security-privacy pillar (lead + 4 sub-pillars, 17 agents) | eph-security-architect |
-| Design (UI/UX) | — | uiux-designer (Application Architecture) | eph-uiux-designer |
+| Design (UI/UX) | — | uiux-designer, style-guide-author (Application Architecture) | eph-uiux-designer |
 | DevOps / platform | — | technology-architecture pillar (incl. devops-pipeline-engineer) | — (ea-org covers it) |
 | Integration | — | integration-architecture pillar | — |
 | Observability (metrics/tracing/dashboards) | — | technology-architecture → observability sub-team (lead + 3 specialists) | — |

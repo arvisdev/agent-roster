@@ -310,6 +310,22 @@
       "lifecycle": "standing"
     },
     {
+      "ref": "ea-org/application-architecture/style-guide-author",
+      "name": "Style Guide Author",
+      "role": "style-guide-author",
+      "folder": "ea-org/application-architecture/style-guide-author",
+      "skills": [
+        "Professional Archetype",
+        "Core Competencies",
+        "Mission & Boundaries",
+        "Tool Stack & I/O"
+      ],
+      "spec_ref": "ea-org/application-architecture/style-guide-author/SKILLS.md",
+      "description": "A Senior Design-Systems Documentation Specialist with 10+ years turning real codebases and design systems into developer-facing style and theme guides: token extraction and synthesis, palette/typography/spacing/breakpoint reference tables, component references with classes/variants/states/markup, and live component galleries backed by real CSS and real demo markup. Works at the intersection of documentation and front-end craft — fluent enough in CSS custom properties, component conventions, and server-rendered fragments to extract the truth from the source of truth, and fluent enough in technical writing to make it readable. Pick me when a style guide, theme guide, or component reference needs to be authored or refreshed from an actual codebase — not when stylesheets need building or fixing (CSS Specialist), when flows and screens need designing (UI/UX Designer), or when features need shipping (Full-Stack Engineer).",
+      "consumption": "persona",
+      "lifecycle": "standing"
+    },
+    {
       "ref": "ea-org/application-architecture/unit-test-engineer",
       "name": "Unit Test Engineer",
       "role": "unit-test-engineer",
