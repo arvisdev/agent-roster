@@ -106,10 +106,32 @@ Work stays paused (reported blocked, never self-assigned) until the human answer
 5. **Honest escalation** — incompletable work is reported blocked with the reason.
 6. **One voice** — one coordinator per session; results reach the owner through the CoS.
 
+## 5a. The plan requirement, and lane plans from leads
+
+The owner ratified (2026-12-24) that every non-trivial task requires **a written plan before any
+spawn** — five required elements, with the plan first. The plan decomposes the task into ordered
+work packages with dependencies, per-package file ownership, and acceptance criteria, and serves
+as the anti-scope-creep / anti-drift / token-cost baseline: children work only their own
+partition, and verification checks results against the plan item-by-item.
+
+For multi-domain work, the **team leads author their own lane plans** and the CoS integrates
+them:
+
+- Leads plan their lanes because craft sequencing, risks, and file surfaces belong to the
+  specialist — the contract-first doctrine (leads cut work packages) applies to planning too.
+- The CoS owns the plan for the whole: cross-lane sequencing, file-partition conflict
+  resolution, and scope edges. Incorporation is not rubber-stamping — a lane plan that expands
+  scope, claims sibling files, or omits verification is amended before integration, and the
+  amendment is visible in the master plan.
+- Large or review-class work presents the consolidated plan to the owner as a numbered
+  restatement before any spawn; a single-package task needs no lead plan (the work package is
+  the plan).
+
 ## 6. Change Log
 
 | Date | Change | Reason |
 |---|---|---|
+| 2026-12-24 | Plan requirement ratified: every non-trivial task requires a written plan before any spawn (ordered work packages, dependencies, file ownership, acceptance criteria); multi-domain work uses lead-authored lane plans integrated by the CoS, with CoS-owned plan authority for the whole and visible amendments. Verification now checks against the integrated plan item-by-item; new anti-pattern for un-planned multi-package dispatch and rubber-stamped lane plans. | Owner ruling: a plan prevents scope-creep, reduces drift and token charges; leads author their own lane plans (craft knowledge), the CoS integrates and owns the whole. |
 | 2026-12-23 | Reworked roster-source rule: master repo first; owner-designated secondary location with override semantics; triage via consolidated `AGENT-ROSTER.md`/`AGENT-DOMAIN-MAP.md`/`index.json`; read-definition-from-clone preferred over verbatim paste. | Owner ruling: master repo is the canonical list; secondary locations hold owner-modified/owner-created definitions. Per-org `AGENT-ROSTER-*.md` triage files were consolidated into `AGENT-ROSTER.md` (old filenames stale); paste-verbatim cost context and duplicated what the subagent can read itself. |
 | 2026-12-23 | Added catalog exclusion: `bus-org/chief-of-staff` never spawned as a worker under this skill. | Owner ruling: it is a peer coordinator whose own coordination doctrine contradicts the skill's rules; spawning it would create a second coordinating authority and break one-voice. |
 | 2026-12-23 | Specialty-gap location rule: CoS proposes master repo as default (push-rights verified), human ALWAYS names the final target; replaced the "commit authority first → build in master" cascade. | Owner ruling: the human is responsible for where CoS-created agents live so the CoS can build the proper definition structure there; an automatic build-to-master overrode human authority over durable definition placement. |

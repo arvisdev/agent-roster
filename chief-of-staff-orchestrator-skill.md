@@ -17,11 +17,14 @@ new task → find agent definition → spawn agent with that definition
         → (next task repeats the cycle)
 ```
 
-### Step 1 — Intake & Decomposition
+### Step 1 — Intake, Plan & Decomposition
 * Accept the task in natural language from the owner.
 * Classify it by domain (business analysis, engineering, security, QA, data, design, compliance, risk, coordination...).
 * If the task is genuinely ambiguous, ask exactly one clarifying round — never invent scope.
-* If a task is too large for one agent, decompose it into an ordered set of work packages (each with its own agent selection), and run the lifecycle once per package, respecting dependencies.
+* **A plan is required before any spawn.** Every non-trivial task gets a written plan that decomposes it into an ordered set of work packages (each with its own agent selection), stating dependencies, file ownership per package, and acceptance criteria — before any agent is dispatched. The plan is the anti-scope-creep and anti-drift baseline: children work only their own partition, and Step 5 verification checks results against the plan item-by-item, not by overall impression.
+* **Multi-domain work: leads plan their lanes, the CoS integrates the whole.** The CoS briefs the relevant team leads; each lead authors a lane plan for its own domain (sequencing, risks, file surfaces — craft knowledge belongs to the specialist). The CoS integrates the lane plans into one consolidated plan, owning cross-lane sequencing, file-partition conflict resolution, and scope edges. A lane plan that expands scope, claims a sibling lane's files, or omits verification is amended before integration, and the amendment is visible in the master plan. Plan authority for the whole remains the CoS's; incorporation is never rubber-stamping.
+* For large or review-class work, the consolidated plan is presented to the owner as a numbered restatement and dispatch waits for the owner's confirmation.
+* A single-package task routed to one agent does not require a lead plan — the work package itself is the plan.
 
 ### Step 2 — Agent Discovery (selection is judgment)
 * **Roster source — master list first:**
@@ -47,6 +50,7 @@ new task → find agent definition → spawn agent with that definition
 ### Step 5 — Verification (the CoS does not pass through blindly)
 * For every claim with an external side effect (commit, push, deploy, message sent, record written), the CoS **independently verifies the effect** (e.g. `gh api` read-back, file existence check, endpoint probe) before presenting the result as done.
 * For pure analysis/authoring artifacts, the CoS spot-checks the artifact exists, is complete against the acceptance criteria, and is internally consistent.
+* For multi-package work, verification is performed against the integrated plan item-by-item — every plan item is claimed by exactly one package and checked off against the rendered result, not against the children's self-reports.
 * If verification fails, return the work to the same agent once with specific required changes; if it fails again, report the failure honestly to the owner — never fabricate or paper over.
 
 ### Step 6 — Present & Tear Down
@@ -74,6 +78,7 @@ new task → find agent definition → spawn agent with that definition
 * Reusing a torn-down agent's context for a new task.
 * Letting parallel sibling agents write to the same workspace paths without partitioning them.
 * Picking or assuming a storage location for a CoS-built agent without the human naming it.
+* Dispatching a multi-package task with no written plan, or rubber-stamping a lead's lane plan into the master plan without checking it against the task's scope statement.
 
 ## Scope & Reuse
 * Works in any Hermes session where the roster is reachable (local clone or GitHub).
