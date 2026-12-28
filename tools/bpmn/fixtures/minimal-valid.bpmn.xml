@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL"
+             xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI"
+             xmlns:dc="http://www.omg.org/spec/DD/20100524/DC"
+             xmlns:di="http://www.omg.org/spec/DD/20100524/DI"
+             id="Definitions_1" targetNamespace="http://example.org/bpmn/minimal"
+             exporter="roster-fixture" exporterVersion="1.0">
+
+  <collaboration id="Collab_1">
+    <participant id="Pool_A" name="Ordering" processRef="Process_A"/>
+    <participant id="Pool_B" name="Fulfillment" processRef="Process_B"/>
+  </collaboration>
+
+  <process id="Process_A" isExecutable="true">
+    <startEvent id="Start_1" name="Order received">
+      <outgoing>Flow_1</outgoing>
+    </startEvent>
+    <task id="Task_Check" name="Check order">
+      <incoming>Flow_1</incoming>
+      <outgoing>Flow_2</outgoing>
+    </task>
+    <exclusiveGateway id="Gw_Decide" name="Complete?">
+      <incoming>Flow_2</incoming>
+      <outgoing>Flow_3</outgoing>
+      <outgoing>Flow_4</outgoing>
+    </exclusiveGateway>
+    <task id="Task_Confirm" name="Confirm order">
+      <incoming>Flow_3</incoming>
+      <outgoing>Flow_5</outgoing>
+    </task>
+    <task id="Task_Fix" name="Fix data">
+      <incoming>Flow_4</incoming>
+      <outgoing>Flow_6</outgoing>
+    </task>
+    <endEvent id="End_1" name="Done">
+      <incoming>Flow_5</incoming>
+      <incoming>Flow_7</incoming>
+    </endEvent>
+    <sequenceFlow id="Flow_1" sourceRef="Start_1" targetRef="Task_Check"/>
+    <sequenceFlow id="Flow_2" sourceRef="Task_Check" targetRef="Gw_Decide"/>
+    <sequenceFlow id="Flow_3" name="complete" sourceRef="Gw_Decide" targetRef="Task_Confirm">
+      <conditionExpression xsi:type="tFormalExpression"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">${orderComplete == true}</conditionExpression>
+    </sequenceFlow>
+    <sequenceFlow id="Flow_4" name="incomplete" sourceRef="Gw_Decide" targetRef="Task_Fix"/>
+    <sequenceFlow id="Flow_5" sourceRef="Task_Confirm" targetRef="End_1"/>
+    <sequenceFlow id="Flow_6" sourceRef="Task_Fix" targetRef="Task_Check"/>
+    <sequenceFlow id="Flow_7" sourceRef="Task_Fix" targetRef="End_1"/>
+  </process>
+
+  <process id="Process_B" isExecutable="false"/>
+
+  <bpmndi:BPMNDiagram id="Diagram_1">
+    <bpmndi:BPMNPlane id="Plane_1" bpmnElement="Collab_1">
+      <bpmndi:BPMNShape id="Shape_PoolA" bpmnElement="Pool_A" isHorizontal="true">
+        <dc:Bounds x="160" y="80" width="700" height="260"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_PoolB" bpmnElement="Pool_B" isHorizontal="true">
+        <dc:Bounds x="160" y="380" width="700" height="120"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Start" bpmnElement="Start_1">
+        <dc:Bounds x="200" y="150" width="36" height="36"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_TaskCheck" bpmnElement="Task_Check">
+        <dc:Bounds x="290" y="135" width="100" height="70"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Gw" bpmnElement="Gw_Decide" isMarkerVisible="true">
+        <dc:Bounds x="440" y="140" width="50" height="50"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_TaskConfirm" bpmnElement="Task_Confirm">
+        <dc:Bounds x="540" y="90" width="100" height="70"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_TaskFix" bpmnElement="Task_Fix">
+        <dc:Bounds x="540" y="190" width="100" height="70"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_End" bpmnElement="End_1">
+        <dc:Bounds x="700" y="140" width="36" height="36"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Edge_F1" bpmnElement="Flow_1">
+        <di:waypoint x="236" y="168"/>
+        <di:waypoint x="290" y="170"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_F2" bpmnElement="Flow_2">
+        <di:waypoint x="390" y="170"/>
+        <di:waypoint x="440" y="165"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_F3" bpmnElement="Flow_3">
+        <di:waypoint x="490" y="140"/>
+        <di:waypoint x="540" y="125"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_F4" bpmnElement="Flow_4">
+        <di:waypoint x="490" y="190"/>
+        <di:waypoint x="540" y="225"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_F5" bpmnElement="Flow_5">
+        <di:waypoint x="640" y="125"/>
+        <di:waypoint x="700" y="155"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_F7" bpmnElement="Flow_7">
+        <di:waypoint x="640" y="225"/>
+        <di:waypoint x="700" y="170"/>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</definitions>

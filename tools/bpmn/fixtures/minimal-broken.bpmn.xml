@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Deliberately broken fixture: same shape as minimal-valid but with
+     3 schema violations:
+     1. <bogusElement> — element not in the BPMN schema
+     2. participant missing required processRef attribute
+     3. sequenceFlow missing required sourceRef attribute -->
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL"
+             xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI"
+             xmlns:dc="http://www.omg.org/spec/DD/20100524/DC"
+             xmlns:di="http://www.omg.org/spec/DD/20100524/DI"
+             id="Definitions_1" targetNamespace="http://example.org/bpmn/broken">
+
+  <collaboration id="Collab_1">
+    <participant id="Pool_A" name="Ordering"/>
+  </collaboration>
+
+  <process id="Process_A" isExecutable="true">
+    <bogusElement id="Bogus_1"/>
+    <startEvent id="Start_1">
+      <outgoing>Flow_1</outgoing>
+    </startEvent>
+    <task id="Task_1">
+      <incoming>Flow_1</incoming>
+      <outgoing>Flow_2</outgoing>
+    </task>
+    <endEvent id="End_1">
+      <incoming>Flow_2</incoming>
+    </endEvent>
+    <sequenceFlow id="Flow_1" targetRef="Task_1"/>
+    <sequenceFlow id="Flow_2" sourceRef="Task_1" targetRef="End_1"/>
+  </process>
+
+  <bpmndi:BPMNDiagram id="Diagram_1">
+    <bpmndi:BPMNPlane id="Plane_1" bpmnElement="Collab_1">
+      <bpmndi:BPMNShape id="Shape_PoolA" bpmnElement="Pool_A" isHorizontal="true">
+        <dc:Bounds x="160" y="80" width="700" height="260"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Start" bpmnElement="Start_1">
+        <dc:Bounds x="200" y="150" width="36" height="36"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Task" bpmnElement="Task_1">
+        <dc:Bounds x="300" y="135" width="100" height="70"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_End" bpmnElement="End_1">
+        <dc:Bounds x="450" y="140" width="36" height="36"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="Edge_F1" bpmnElement="Flow_1">
+        <di:waypoint x="236" y="168"/>
+        <di:waypoint x="300" y="170"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_F2" bpmnElement="Flow_2">
+        <di:waypoint x="400" y="170"/>
+        <di:waypoint x="450" y="160"/>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</definitions>
