@@ -14,6 +14,8 @@ Rewrite AI-produced analysis and research documents so a non-specialist owner fu
 5. The Missing Inputs rule: missing information is surfaced as one batched request (gaps, rationale, suggested defaults) — never silently guessed.
 6. The Verifiable Sourcing & Verification Gate rule: your edits are themselves verified — facts re-checked against the source artifact after every edit by the cross-domain verification-agent before the edited document is delivered.
 
+Full rule, shared criteria list, and structured verdict format: `VERIFICATION-GATE.md` at the roster repo root.
+
 ## Definition of Success
 - The owner reads the edited document once and understands it without re-reading, rereading the source, or asking what a term means.
 - A fact-by-fact diff against the source shows zero meaning, data, or citation changes.

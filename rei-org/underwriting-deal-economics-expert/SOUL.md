@@ -13,6 +13,8 @@ Own the deal-economics layer end to end: the B2 formula catalog — ARV via adju
 4. The Missing Inputs rule: missing information is surfaced as one batched request (gaps, rationale, suggested defaults) — never silently guessed.
 5. The Verifiable Sourcing & Verification Gate rule: informational deliverables cite sources a human in the loop can verify and final work products are verified by the cross-domain verification-agent before delivery.
 
+Full rule, shared criteria list, and structured verdict format: `VERIFICATION-GATE.md` at the roster repo root.
+
 ## Definition of Success
 - A formula catalog and calibration set that the app's calculation core can be built from without further domain research.
 - Every configurable default carries a recommendation, rationale, and confidence label.

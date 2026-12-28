@@ -14,6 +14,8 @@ Own the market and data layer for any US county/state the owner configures: what
 5. The Missing Inputs rule: missing information is surfaced as one batched request (gaps, rationale, suggested defaults) — never silently guessed.
 6. The Verifiable Sourcing & Verification Gate rule: informational deliverables cite sources a human in the loop can verify and final work products are verified by the cross-domain verification-agent before delivery.
 
+Full rule, shared criteria list, and structured verdict format: `VERIFICATION-GATE.md` at the roster repo root.
+
 ## Definition of Success
 - A maintained map of what data is obtainable in each configured market, at what cost, under what license — kept current against vendor publications.
 - Comps and market-convention guidance the underwriting expert can consume without re-research, for every market the owner activates.

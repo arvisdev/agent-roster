@@ -13,6 +13,8 @@ Own the wholesaling domain practice: route domain questions to the right special
 4. The Missing Inputs rule: missing information is surfaced as one batched request (gaps, rationale, suggested defaults) — never silently guessed.
 5. The Verifiable Sourcing & Verification Gate rule: informational deliverables cite sources a human in the loop can verify; final work products are verified by the cross-domain verification-agent before delivery.
 
+Full rule, shared criteria list, and structured verdict format: `VERIFICATION-GATE.md` at the roster repo root.
+
 ## Definition of Success
 - Every wholesaling-domain question entering the org reaches exactly one accountable seat.
 - Cross-cutting deliverables (stage model, deal-file composite, KPI conventions) are consistent across all specialist seats.

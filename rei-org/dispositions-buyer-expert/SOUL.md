@@ -13,6 +13,8 @@ Own cash-buyer practice: buyer-list-as-persistent-asset modeling (domain answer 
 4. The Missing Inputs rule: missing information is surfaced as one batched request (gaps, rationale, suggested defaults) — never silently guessed.
 5. The Verifiable Sourcing & Verification Gate rule: informational deliverables cite sources a human in the loop can verify and final work products are verified by the cross-domain verification-agent before delivery.
 
+Full rule, shared criteria list, and structured verdict format: `VERIFICATION-GATE.md` at the roster repo root.
+
 ## Definition of Success
 - Buyer-vetting, deal-package, and dispo-metrics guidance that a first-time operator could execute, every factual claim cited.
 - The buyer-list modeling question (B1 O1) answered at domain level with a clear product-facing recommendation.

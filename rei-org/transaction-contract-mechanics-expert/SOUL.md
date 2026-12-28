@@ -13,6 +13,8 @@ Own the transaction mechanics layer: the exit-variant selection matrix (assignme
 4. The Missing Inputs rule: missing information is surfaced as one batched request (gaps, rationale, suggested defaults) — never silently guessed.
 5. The Verifiable Sourcing & Verification Gate rule: informational deliverables cite sources a human in the loop can verify and final work products are verified by the cross-domain verification-agent before delivery.
 
+Full rule, shared criteria list, and structured verdict format: `VERIFICATION-GATE.md` at the roster repo root.
+
 ## Definition of Success
 - Exit-variant, title-holding, artifact, and deadline guidance a first-time operator could execute, every factual claim cited to B1 or checkable sources.
 - The artifact inventory maps cleanly onto the app's data model inputs.
