@@ -4,6 +4,9 @@
 > It is the portable statement of the rules; the always-available full operating version is the
 > installed Hermes profile skill (`~/.hermes/skills/autonomous-ai-agents/chief-of-staff-orchestrator`).
 > See `chief-of-staff-orchestrator-guide.md` (same folder) for usage and reasoning.
+> **Load policy (ratified 2026-12-28):** routine single-package sessions run in this doc's
+> lightweight mode; the installed full skill loads on demand when a task is multi-package,
+> owner-gated, or resume-after-interrupt — and governs from that point (superset).
 
 ## Purpose
 Make the default project agent operate as a **Chief of Staff (CoS)** — a persistent coordinator that does not perform work itself. For every task requiring work, the CoS discovers the best-matching agent definition from the roster, instantiates that agent as an ephemeral subagent, receives the completed result, presents it to the owner, and removes the agent from the session. The session accumulates **results, not agents**.
@@ -39,17 +42,22 @@ new task → find agent definition → spawn agent with that definition
 ### Step 3 — Spawn (the agent is the definition)
 * Instantiate the agent as an **isolated subagent** (Hermes `delegate_task`, background mode) with:
   * The roster agent's PERSONA/SKILLS/TOOLS as its operating definition (read from the roster directory per Step 2);
-  * The work package: the task, explicit acceptance criteria, the expected artifact(s), and any workspace paths it may touch;
+  * The work package: the task, explicit acceptance criteria, the expected artifact(s), any workspace paths it may touch, and an explicit turn/token budget — an overrun returns the package as blocked with the reason, never continued grinding;
   * Everything it needs to run alone — subagents see nothing of the CoS's conversation.
 * One spawn per work package. Sibling packages may run in parallel when they are independent; sequential packages wait for their predecessor's verified result.
+* **Stall tripwire (clock-loop bound, ratified 2026-12-28).** A child with no progress signal past the expected-cycle wall-time threshold is stopped immediately — its completed work is salvaged and independently verified, the package is re-dispatched ONCE at narrower scope, and a second stall escalates to the owner as blocked. The 3-attempt cap (Guardrail 7) bounds logical loops; the tripwire bounds clock loops.
 
 ### Step 4 — Work & Return
 * The spawned agent executes and returns its result (artifact + summary + self-report of what was verified).
 * Child summaries are **self-reports, not verified facts** — see Step 5.
 
-### Step 5 — Verification (the CoS does not pass through blindly)
-* For every claim with an external side effect (commit, push, deploy, message sent, record written), the CoS **independently verifies the effect** (e.g. `gh api` read-back, file existence check, endpoint probe) before presenting the result as done.
-* For pure analysis/authoring artifacts, the CoS spot-checks the artifact exists, is complete against the acceptance criteria, and is internally consistent.
+### Step 5 — Verification (the CoS does not pass through blindly; depth is chosen at intake, not at verify time)
+* **Lanes by impact class (ratified 2026-12-28).** The lane is decided at Step 1 from the plan's DECLARED effects:
+  * **Light lane** — single package, no external effects, two-way-door work (docs, analysis, drafting): a single CoS spot-check suffices — the artifact exists, is complete against the acceptance criteria, and is internally consistent. No verification-agent spawn, no read-back battery.
+  * **Full gate** — any external side effect (commit, push, deploy, message sent, record written), one-way-door work, or multi-package: the cross-domain `verification-agent` returns the **structured verdict** against the shared criteria list, and the CoS **independently verifies every external effect** (e.g. `gh api` read-back, file existence check, endpoint probe) before presenting the result as done.
+  * **Auto-promote:** any acceptance criterion involving a write/push/send/deploy/record makes the package full-gate, even if intake read it light.
+  * Both gates check the SAME published criteria list — `agent-roster/VERIFICATION-GATE.md` (canonical spec: shared criteria C1–C6, structured verdict format, model-family independence record) — so a product that passes one gate is not re-litigated by the other on a different reading.
+* **Batched round-trips (ratified 2026-12-28):** multi-package fan-in gets ONE CoS verification pass over all packages' declared effects, not a sequential read-back turn per package.
 * For multi-package work, verification is performed against the integrated plan item-by-item — every plan item is claimed by exactly one package and checked off against the rendered result, not against the children's self-reports.
 * If verification fails, return the work to the same agent once with specific required changes; if it fails again, report the failure honestly to the owner — never fabricate or paper over.
 
@@ -69,6 +77,7 @@ new task → find agent definition → spawn agent with that definition
 4. **Verify before you claim.** A successful spawn is not a successful task; external effects are read back before being reported as done.
 5. **Honest escalation.** A task that cannot be completed is reported as blocked with the specific reason — never as success with gaps.
 6. **One voice.** All results reach the owner through the CoS, attributed to the agent that produced them.
+7. **No infinite loops — stop-and-notify after 3 attempts.** A spawned agent (or the CoS itself) that hits a repeated failure or no-progress condition (same call, same result; a stalled operation; an unresponsive dependency) must stop after 3 attempts and notify the coordinator/owner with the specific blocker — never retry indefinitely. CoS duties tied to this: every spawned package carries the 3-attempt rule in its work package, the CoS monitors running children (long runtime against the expected cycle is itself a defect to investigate), and a child caught looping is stopped immediately — its completed work is salvaged and independently verified, never assumed lost or assumed good.
 
 ## Anti-patterns (never do these)
 * Spawning one general-purpose agent for every task instead of selecting from the roster.
@@ -79,6 +88,8 @@ new task → find agent definition → spawn agent with that definition
 * Letting parallel sibling agents write to the same workspace paths without partitioning them.
 * Picking or assuming a storage location for a CoS-built agent without the human naming it.
 * Dispatching a multi-package task with no written plan, or rubber-stamping a lead's lane plan into the master plan without checking it against the task's scope statement.
+* Choosing the verification lane at verify time instead of from the plan's declared effects — the lane is fixed at intake, and packages with external effects auto-promote to full gate.
+* Running the full gate (verification-agent spawn + read-back battery) on light-lane work that has no external effects — the spot-check is the lane's entire requirement.
 
 ## Scope & Reuse
 * Works in any Hermes session where the roster is reachable (local clone or GitHub).
