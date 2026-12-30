@@ -133,10 +133,31 @@ them:
   restatement before any spawn; a single-package task needs no lead plan (the work package is
   the plan).
 
+## 5b. The per-project lessons store (search-then-load, ratified 2026-12-30)
+
+Each project keeps a small `LESSONS.md` — an INDEX plus terse records (trap → root cause → the
+rule we now follow). It is a **token-cost lever, not a knowledge-retention nicety**: instead of
+re-deriving a known trap every time (the CoS re-diagnosing, or a child burning its first calls
+re-hitting it), the store is **searched on demand when an error occurs** and only the matched
+record is loaded.
+
+* **Why search-then-load, not always-inject.** A store injected into every session is re-paid on
+  every API call — the exact cost this lever cuts. Search-then-load scales: upfront cost is ~0
+  (the store is not injected), and on an error you pay one cheap search + one small record read.
+  A fresh project's store is empty, so engagement #1 gets no saving; the savings start from the
+  second recurrence of a class of issue, which is exactly when you would otherwise re-burn.
+* **Where a lesson lives.** A project-local trap stays in that project's `LESSONS.md`; a rule that
+  generalizes is **promoted** to a skill (task-type procedure) or long-term memory (durable fact)
+  so it is not stranded. The runtime's semantic long-term memory (Hindsight in Hermes) is the
+  near-match ("close in issue") layer; grep the INDEX/records for exact/known error strings first.
+* **The guardrail: keep it small.** A store that bloats and gets loaded in full costs more than it
+  saves — prune one-off fixes and promote the durable-general ones at close-out.
+
 ## 6. Change Log
 
 | Date | Change | Reason |
 |---|---|---|
+| 2026-12-30 | Per-project lessons store ratified: a small per-project `LESSONS.md` (INDEX + terse records: trap → root cause → the rule we now follow), bootstrapped at project creation and **searched-then-loaded on error occurrence** (grep the INDEX/records; semantic recall for near-matches; load only the matched record) instead of injected every session; general lessons are promoted to skills/long-term memory at close-out. Adds Guardrail 12 + a matching anti-pattern + the new §5b reasoning, with Steps 1/4/6 hooks in the doc; the installed skill gains `references/lessons-store.md` + `templates/LESSONS.md` and compact pointers (v1.5.2 → v1.5.3). | Owner direction: a per-project lessons store is a token-usage/cost optimization — it stops the CoS and children re-solving the same issues every time by consulting a searchable source only when an error occurs, not by re-paying a lessons blob on every call. |
 | 2026-12-29 | Generalization pass: the published doc + guide now state the environment bindings (catalog location, runtime spawn primitive, usage-ledger path, paid-fallback spend threshold, coordinator-exclusion target, worker-variant naming) as the distribution's DEFAULTS with an explicit 'Adapting to your environment' note, instead of as hard requirements; the rules themselves are unchanged. | Owner direction: the skill ships in an open-source project, so downloaders who use a different catalog, runtime, or model provider must be able to use it without re-deriving the bindings; owner-specific operational detail stays in the installed (private) skill as the superset. |
 | 2026-12-29 | Cost-control guardrails 8–11 added: session rotation at engagement boundaries, model/effort routing by task class, standing cost line in every cycle report, and the stale-session & paid-path audit (close/re-pin live sessions after any model change + monthly paid-fallback spend check, < ~$65 MTD). Two matching anti-patterns (stale pinned sessions; light-lane work on the default model at max reasoning). Installed skill bumped to v1.5.0 with the same rules in its Cost & cycle discipline section. Plus three doc consistency fixes: specialty-gap rule deduped to a single Guardrail-1 copy (Scope & Reuse now a pointer, ~98 tokens saved per session re-pay), 'Not for' boundary added to Purpose (trivial Q&A / single tool calls skip the lifecycle), and auto-promote added to the full-skill load trigger (load policy + Step 5). | Owner direction: December 29 cost analysis (metered API provider billed ~$152/30d vs a flat-fee subscription plan ~$30/mo all-in — the distribution's recorded case) showed the levers' dollar value is in paid-fallback protection and pool runway — the owner ratified placing the recommended guardrails; per the doc-vs-skill rule the AI Skills doc was edited first, the installed skill amended in place, and both doc copies re-synced to the roster root. |
 | 2026-12-28 | Token-cost optimization ratified and shipped: verification lanes by impact class (light lane = one CoS spot-check; full gate = verification-agent structured verdict + CoS read-back; auto-promote on external effects), batched multi-package verification, per-spawn turn/token budgets, clock-loop stall tripwire, two-tier load convention (portable doc governs routine sessions; installed skill loads on demand for complex work), and the gate rule consolidated into `agent-roster/VERIFICATION-GATE.md` (commit 7628bcd: shared criteria C1–C6, structured verdict format, model-family independence record; per-agent files now carry a compact pointer instead of the duplicated ~144-word text in 4–5 files each). | Owner directive: verification in both CoS and agent definitions had raised token charges and stall rates; the owner ratified the optimization workstreams — the levers replace their proposals in place, not beside them. |

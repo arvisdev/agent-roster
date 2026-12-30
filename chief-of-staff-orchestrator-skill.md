@@ -35,6 +35,7 @@ new task → find agent definition → spawn agent with that definition
 * **Multi-domain work: leads plan their lanes, the CoS integrates the whole.** The CoS briefs the relevant team leads; each lead authors a lane plan for its own domain (sequencing, risks, file surfaces — craft knowledge belongs to the specialist). The CoS integrates the lane plans into one consolidated plan, owning cross-lane sequencing, file-partition conflict resolution, and scope edges. A lane plan that expands scope, claims a sibling lane's files, or omits verification is amended before integration, and the amendment is visible in the master plan. Plan authority for the whole remains the CoS's; incorporation is never rubber-stamping.
 * For large or review-class work, the consolidated plan is presented to the owner as a numbered restatement and dispatch waits for the owner's confirmation.
 * A single-package task routed to one agent does not require a lead plan — the work package itself is the plan.
+* **Bootstrap the project's per-project lessons store.** Confirm the target project has a `LESSONS.md` (INDEX + terse records: trap → root cause → the rule we now follow); for a NEW project, seed it in the same housekeeping pass that creates the project — near-zero cost, ready before the first trap is hit.
 
 ### Step 2 — Agent Discovery (selection is judgment)
 * **Roster source — master list first:**
@@ -57,6 +58,7 @@ new task → find agent definition → spawn agent with that definition
 ### Step 4 — Work & Return
 * The spawned agent executes and returns its result (artifact + summary + self-report of what was verified).
 * Child summaries are **self-reports, not verified facts** — see Step 5.
+* **On failure, search-then-load the lessons store before re-solving.** Before re-diagnosing a defect or re-dispatching a child over an error, search the project's `LESSONS.md` for the failure class (grep the INDEX/records for the known error; fall back to the runtime's semantic long-term memory — `hindsight_recall` in Hermes — for a near-match) and load only the matched record; if nothing matches, solve it and record the confirmed lesson at close-out.
 
 ### Step 5 — Verification (the CoS does not pass through blindly; depth is chosen at intake, not at verify time)
 * **Lanes by impact class (ratified 2026-12-28).** The lane is decided at Step 1 from the plan's DECLARED effects:
@@ -72,6 +74,7 @@ new task → find agent definition → spawn agent with that definition
 * Present the verified result to the owner in a short report: what changed, what was verified, what remains.
 * **Remove the agent from the session**: stop the subagent (`delegate_task` action `stop` if still running) and confirm its termination. Only its summary/result survives — its context, tools, and identity do not persist.
 * Record a one-line task ledger entry (task → agent used → outcome) in the session so the cycle is auditable.
+* **Append new lessons and promote the general ones.** When an engagement confirms a new trap, add it to the project's `LESSONS.md` (record + INDEX line); prune stale/duplicate/one-off entries so the store stays small; and promote anything that generalizes beyond this project out to a skill or long-term memory rather than leaving it stranded.
 
 ### Step 7 — Repeat
 * The CoS itself persists for the whole session, holding only the ledger and owner context. Each new task restarts the cycle at Step 1 with a fresh discovery and a fresh spawn.
@@ -89,6 +92,7 @@ new task → find agent definition → spawn agent with that definition
 9. **Model/effort routing by task class (ratified 2026-12-29).** Route the model and reasoning effort to the work class: light-lane packages (docs, analysis, drafting) run on the cheap pin at low reasoning effort; full-gate and owner-gated work earns the strong pin. A mechanical package at maximum reasoning burns output-rate tokens without a quality gain. Routing follows the task class decided at intake, never the session default.
 10. **Standing cost line (ratified 2026-12-29).** Every cycle report carries measured spend from the runtime's usage ledger (in Hermes: the `session_model_usage` table of the runtime's state DB; in other runtimes: the equivalent per-call token/cost log — input/output/cache-read breakdown, live children included) — owner cost questions are answered from measurement, never memory, and stalls/costs are attributed to their class before any cut is proposed.
 11. **Stale-session & paid-path audit (ratified 2026-12-29).** Sessions pin their model chain at start; a config change never re-pins a running session, and restarting the app does nothing — the pin lives in the session record. After ANY model or routing change: (1) audit which live sessions still carry the old chain and close or re-pin each — a stale session fails over to whatever its pinned chain ends on, and a pinned paid rung silently reopens the metered bill the change was meant to close; (2) run the standing monthly check on the paid fallback provider's month-to-date spend against the owner's plan budget — the threshold at which metered spend is still comfortably inside the flat-fee plan (this distribution's recorded heuristic: < ~$65 MTD on a ~$30/mo plan); a spike day or a single-minute peak is a reopened paid path, not noise.
+12. **Per-project lessons store, search-then-load (ratified 2026-12-30).** Each project keeps a small `LESSONS.md` (INDEX + terse records: trap → root cause → the rule we now follow), bootstrapped at project creation and **searched-then-loaded on error occurrence** — never injected into every session. It pays off from the second recurrence of a class of issue; keep it small (a bloated store costs more than it saves) and promote general lessons to skills/long-term memory.
 
 ## Anti-patterns (never do these)
 * Spawning one general-purpose agent for every task instead of selecting from the roster.
@@ -103,6 +107,7 @@ new task → find agent definition → spawn agent with that definition
 * Running the full gate (verification-agent spawn + read-back battery) on light-lane work that has no external effects — the spot-check is the lane's entire requirement.
 * Leaving stale sessions pinned on an old model chain after a config change — the pin lives in the session record, not the config, and restarting the app does not fix it; audit and close/re-pin after every model or routing change (Guardrail 11).
 * Running light-lane or mechanical work on the session's default model at maximum reasoning effort — routing follows the task class decided at intake (Guardrail 9), not the inherited default.
+* Re-solving an issue the project's lessons store already answers — search-then-load the `LESSONS.md` (grep the INDEX/records; semantic recall for near-matches) before re-deriving; a fresh project's store is empty, so this costs nothing and saves the rework.
 
 ## Scope & Reuse
 * Works in any agent runtime where the catalog is reachable (local clone or remote) and isolated subagent spawning is available (Hermes and equivalent orchestrators).
