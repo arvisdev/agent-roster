@@ -76,8 +76,8 @@ coordinator is never a subordinate.
 
 The exclusion is a **use restriction only**. The definition itself stays in the master roster,
 untouched, and remains fully valid in its native contexts:
-- as the persona of the owner's resident CoS agent on the estate's management host,
-- for principals (in the estate) who deliberately spawn it to produce coordination artifacts
+- as the resident CoS persona of the owner's own orchestration platform — a separate product whose CoS front door is not this skill —
+- for principals who deliberately spawn it to produce coordination artifacts
   (status rollups, dependency maps, decision records) — there it is the *worker producing a
   coordination artifact*, not a second front door.
 
