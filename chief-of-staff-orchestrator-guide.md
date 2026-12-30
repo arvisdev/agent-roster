@@ -95,7 +95,7 @@ human whether to pause the task and build the specialized team:
 
 *Why:* agent definitions are durable assets of the owner's organization. The CoS can author the
 content, but only the owner can rule where the asset lives — an agent-picked location would
-scatter the organization's definition estate across whatever path the session happened to like.
+scatter the organization's agent definitions across whatever path the session happened to like.
 Work stays paused (reported blocked, never self-assigned) until the human answers.
 
 ## 5. Guardrails in one line each
