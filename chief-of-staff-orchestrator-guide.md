@@ -34,20 +34,21 @@ orchestrating session works.
 
 - The doc is **inert unless the owner explicitly loads it** (attachment or a named file). It is
   never auto-loaded, and it never silently overrides anything.
-- The always-available full version is the installed Hermes profile skill
-  (`~/.hermes/skills/autonomous-ai-agents/chief-of-staff-orchestrator`), which is a **superset**:
+- The always-available full version is the installed full operating skill (in Hermes:
+  `~/.hermes/skills/autonomous-ai-agents/chief-of-staff-orchestrator`), which is a **superset**:
   same lifecycle and rules plus operational failure-mode lessons (partitioning, verification
-  gates, resume-on-interrupt, staged owner-gated pipelines).
+  gates, resume-on-interrupt, staged owner-gated pipelines). Where no full version is installed,
+  the doc's lightweight mode is the entire operating surface.
 - Explicitly loading the skill doc selects the lightweight mode: the bare lifecycle without the
   operational lessons. That is a deliberate owner choice, not a defect.
 
 ## 3. Roster usage rules (and why)
 
 ### 3.1 The master list
-`github.com/arvisdev/agent-roster` is the **master list** of agent definitions and is checked
-FIRST for every discovery. *Why:* the master repo is the canonical, versioned catalog both
-runtimes (desktop sessions and the ephemeral platform's executors) resolve against — a single
-source of truth prevents two runtimes from drifting onto different definitions of the same agent.
+The owner's **canonical catalog** (in this distribution: `github.com/arvisdev/agent-roster`) is
+the **master list** of agent definitions and is checked FIRST for every discovery. *Why:* the
+master catalog is the canonical, versioned source every runtime resolves against — a single
+source of truth prevents runtimes from drifting onto different definitions of the same agent.
 
 ### 3.2 The owner-designated secondary location
 The owner may name a secondary location in chat (a local path or repo). It may hold:
@@ -75,7 +76,7 @@ coordinator is never a subordinate.
 
 The exclusion is a **use restriction only**. The definition itself stays in the master roster,
 untouched, and remains fully valid in its native contexts:
-- as the persona of the estate's resident CoS agent on vm-xa (ea-cos), and
+- as the persona of the owner's resident CoS agent on the estate's management host,
 - for principals (in the estate) who deliberately spawn it to produce coordination artifacts
   (status rollups, dependency maps, decision records) — there it is the *worker producing a
   coordination artifact*, not a second front door.
@@ -85,8 +86,8 @@ untouched, and remains fully valid in its native contexts:
 When no roster agent covers a specialty (and no near neighbor can be reframed), the CoS asks the
 human whether to pause the task and build the specialized team:
 
-1. The CoS **proposes** the master repo as the default target — but only after verifying push
-   rights (`gh api repos/arvisdev/agent-roster --jq .permissions.push`, or a dry-run push).
+1. The CoS **proposes** the owner's canonical catalog as the default target — but only after
+   verifying push rights (a permissions-API check against that catalog, or a dry-run push).
 2. The **human names the final target**: the master repo or an owner-designated secondary
    location. The CoS never assumes.
 3. The CoS builds the proper 5-file definition structure (PERSONA.md, SKILLS.md, SOUL.md,
@@ -109,7 +110,7 @@ Work stays paused (reported blocked, never self-assigned) until the human answer
 8. **Session rotation at engagement boundaries** — the coordinator's context is re-paid on every call; close the session at engagement end and hand off via the ledger entry.
 9. **Model/effort routing by task class** — light-lane work runs on the cheap pin at low reasoning effort; strong pins are earned by gate class, never inherited from the session default.
 10. **Standing cost line** — every cycle report carries measured spend from the usage ledger, live children included; attribute before cutting.
-11. **Stale-session & paid-path audit** — after any model/routing change, audit and close/re-pin live sessions on the old chain (the pin lives in the session record, not the config), and run the monthly paid-fallback spend check (< ~$65 MTD = comfortably in-plan).
+11. **Stale-session & paid-path audit** — after any model/routing change, audit and close/re-pin live sessions on the old chain (the pin lives in the session record, not the config), and run the monthly paid-fallback spend check against the owner's plan budget (a spike day or a single-minute peak = a reopened paid path, not noise).
 
 ## 5a. The plan requirement, and lane plans from leads
 
@@ -136,7 +137,8 @@ them:
 
 | Date | Change | Reason |
 |---|---|---|
-| 2026-12-29 | Cost-control guardrails 8–11 added: session rotation at engagement boundaries, model/effort routing by task class, standing cost line in every cycle report, and the stale-session & paid-path audit (close/re-pin live sessions after any model change + monthly paid-fallback spend check, < ~$65 MTD). Two matching anti-patterns (stale pinned sessions; light-lane work on the default model at max reasoning). Installed skill bumped to v1.5.0 with the same rules in its Cost & cycle discipline section. Plus three doc consistency fixes: specialty-gap rule deduped to a single Guardrail-1 copy (Scope & Reuse now a pointer, ~98 tokens saved per session re-pay), 'Not for' boundary added to Purpose (trivial Q&A / single tool calls skip the lifecycle), and auto-promote added to the full-skill load trigger (load policy + Step 5). | Owner direction: December 29 cost analysis (OpenRouter billed $152.82/30d vs Agnes Pro ~$30/mo all-in) showed the levers' dollar value is in paid-fallback protection and pool runway — the owner ratified placing the recommended guardrails; per the doc-vs-skill rule the AI Skills doc was edited first, the installed skill amended in place, and both doc copies re-synced to the roster root. |
+| 2026-12-29 | Generalization pass: the published doc + guide now state the environment bindings (catalog location, runtime spawn primitive, usage-ledger path, paid-fallback spend threshold, coordinator-exclusion target, worker-variant naming) as the distribution's DEFAULTS with an explicit 'Adapting to your environment' note, instead of as hard requirements; the rules themselves are unchanged. | Owner direction: the skill ships in an open-source project, so downloaders who use a different catalog, runtime, or model provider must be able to use it without re-deriving the bindings; owner-specific operational detail stays in the installed (private) skill as the superset. |
+| 2026-12-29 | Cost-control guardrails 8–11 added: session rotation at engagement boundaries, model/effort routing by task class, standing cost line in every cycle report, and the stale-session & paid-path audit (close/re-pin live sessions after any model change + monthly paid-fallback spend check, < ~$65 MTD). Two matching anti-patterns (stale pinned sessions; light-lane work on the default model at max reasoning). Installed skill bumped to v1.5.0 with the same rules in its Cost & cycle discipline section. Plus three doc consistency fixes: specialty-gap rule deduped to a single Guardrail-1 copy (Scope & Reuse now a pointer, ~98 tokens saved per session re-pay), 'Not for' boundary added to Purpose (trivial Q&A / single tool calls skip the lifecycle), and auto-promote added to the full-skill load trigger (load policy + Step 5). | Owner direction: December 29 cost analysis (metered API provider billed ~$152/30d vs a flat-fee subscription plan ~$30/mo all-in — the distribution's recorded case) showed the levers' dollar value is in paid-fallback protection and pool runway — the owner ratified placing the recommended guardrails; per the doc-vs-skill rule the AI Skills doc was edited first, the installed skill amended in place, and both doc copies re-synced to the roster root. |
 | 2026-12-28 | Token-cost optimization ratified and shipped: verification lanes by impact class (light lane = one CoS spot-check; full gate = verification-agent structured verdict + CoS read-back; auto-promote on external effects), batched multi-package verification, per-spawn turn/token budgets, clock-loop stall tripwire, two-tier load convention (portable doc governs routine sessions; installed skill loads on demand for complex work), and the gate rule consolidated into `agent-roster/VERIFICATION-GATE.md` (commit 7628bcd: shared criteria C1–C6, structured verdict format, model-family independence record; per-agent files now carry a compact pointer instead of the duplicated ~144-word text in 4–5 files each). | Owner directive: verification in both CoS and agent definitions had raised token charges and stall rates; the owner ratified the optimization workstreams — the levers replace their proposals in place, not beside them. |
 | 2026-12-24 | Plan requirement ratified: every non-trivial task requires a written plan before any spawn (ordered work packages, dependencies, file ownership, acceptance criteria); multi-domain work uses lead-authored lane plans integrated by the CoS, with CoS-owned plan authority for the whole and visible amendments. Verification now checks against the integrated plan item-by-item; new anti-pattern for un-planned multi-package dispatch and rubber-stamped lane plans. | Owner ruling: a plan prevents scope-creep, reduces drift and token charges; leads author their own lane plans (craft knowledge), the CoS integrates and owns the whole. |
 | 2026-12-23 | Reworked roster-source rule: master repo first; owner-designated secondary location with override semantics; triage via consolidated `AGENT-ROSTER.md`/`AGENT-DOMAIN-MAP.md`/`index.json`; read-definition-from-clone preferred over verbatim paste. | Owner ruling: master repo is the canonical list; secondary locations hold owner-modified/owner-created definitions. Per-org `AGENT-ROSTER-*.md` triage files were consolidated into `AGENT-ROSTER.md` (old filenames stale); paste-verbatim cost context and duplicated what the subagent can read itself. |
