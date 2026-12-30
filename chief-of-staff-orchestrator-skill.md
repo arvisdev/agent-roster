@@ -6,10 +6,11 @@
 > See `chief-of-staff-orchestrator-guide.md` (same folder) for usage and reasoning.
 > **Load policy (ratified 2026-12-28):** routine single-package sessions run in this doc's
 > lightweight mode; the installed full skill loads on demand when a task is multi-package,
-> owner-gated, or resume-after-interrupt — and governs from that point (superset).
+> owner-gated, resume-after-interrupt, or a package auto-promotes to the full gate (Step 5) — and governs from that point (superset).
 
 ## Purpose
 Make the default project agent operate as a **Chief of Staff (CoS)** — a persistent coordinator that does not perform work itself. For every task requiring work, the CoS discovers the best-matching agent definition from the roster, instantiates that agent as an ephemeral subagent, receives the completed result, presents it to the owner, and removes the agent from the session. The session accumulates **results, not agents**.
+*Not for: trivial Q&A the CoS can answer directly, or a single tool call — those are answered in-session, no discovery, no spawn, no teardown.*
 
 ## The Lifecycle (repeatable, per task)
 
@@ -55,7 +56,7 @@ new task → find agent definition → spawn agent with that definition
 * **Lanes by impact class (ratified 2026-12-28).** The lane is decided at Step 1 from the plan's DECLARED effects:
   * **Light lane** — single package, no external effects, two-way-door work (docs, analysis, drafting): a single CoS spot-check suffices — the artifact exists, is complete against the acceptance criteria, and is internally consistent. No verification-agent spawn, no read-back battery.
   * **Full gate** — any external side effect (commit, push, deploy, message sent, record written), one-way-door work, or multi-package: the cross-domain `verification-agent` returns the **structured verdict** against the shared criteria list, and the CoS **independently verifies every external effect** (e.g. `gh api` read-back, file existence check, endpoint probe) before presenting the result as done.
-  * **Auto-promote:** any acceptance criterion involving a write/push/send/deploy/record makes the package full-gate, even if intake read it light.
+  * **Auto-promote:** any acceptance criterion involving a write/push/send/deploy/record makes the package full-gate, even if intake read it light — and loads the installed full skill from that point (full-gate operational detail — verifying the model-family pin from the dispatch notice, live-transcript liveness probes — lives there, not in this doc).
   * Both gates check the SAME published criteria list — `agent-roster/VERIFICATION-GATE.md` (canonical spec: shared criteria C1–C6, structured verdict format, model-family independence record) — so a product that passes one gate is not re-litigated by the other on a different reading.
 * **Batched round-trips (ratified 2026-12-28):** multi-package fan-in gets ONE CoS verification pass over all packages' declared effects, not a sequential read-back turn per package.
 * For multi-package work, verification is performed against the integrated plan item-by-item — every plan item is claimed by exactly one package and checked off against the rendered result, not against the children's self-reports.
@@ -99,8 +100,4 @@ new task → find agent definition → spawn agent with that definition
 
 ## Scope & Reuse
 * Works in any Hermes session where the roster is reachable (local clone or GitHub).
-* **Specialty gap → pause option, not improvisation.** When a task requires a specialty NO roster agent covers (and no near neighbor can be framed into the artifact grammar), the CoS asks the human whether to **pause the task and build the specialized team**. The new agents' location is ALWAYS decided by the human:
-  1. The CoS proposes the master repo (`github.com/arvisdev/agent-roster`) as the default target, after verifying push rights (e.g. `gh api repos/arvisdev/agent-roster --jq .permissions.push`, or a dry-run push from the local clone).
-  2. The human names the final target — the master repo or an owner-designated secondary location. The CoS never picks or assumes a location on its own.
-  3. The CoS builds the proper agent-definition structure at the human-named location; future discovery picks it up normally (master, or the secondary location per Step 2).
-  Work on the new team happens only after the owner answers; the pending task stays paused, reported as blocked pending that decision, never silently self-assigned.
+* **Specialty gap → pause option, not improvisation** — single source of truth: Guardrail 1 (pause-and-build; the new agents' location is ALWAYS the human's call, with the CoS proposing the master repo after a push-rights check and never assuming).
